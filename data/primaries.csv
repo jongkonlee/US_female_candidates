@@ -16204,7 +16204,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2026-H-CT-04,2026,H,CT,4,0,party,R,contested,2,0,2,0,0,,Michael Goldstein,M,74.3,0.0,,74.3,0,Wikipedia
 2026-H-CT-05,2026,H,CT,5,0,party,D,uncontested,1,1,0,0,1,F,Jahana Hayes,F,,1.0,,,0,
 2026-H-CT-05,2026,H,CT,5,0,party,R,contested,2,0,2,0,0,,Chris Shea,M,81.0,0.0,,81.0,0,Wikipedia
-2026-H-DE-00,2026,H,DE,0,0,party,D,uncontested,1,1,0,0,0,,Sarah McBride,F,,1.0,,,0,
+2026-H-DE-00,2026,H,DE,0,0,party,D,uncontested,1,1,0,0,1,F,Sarah McBride,F,,1.0,,,0,
 2026-H-DE-00,2026,H,DE,0,0,party,R,contested,3,0,3,0,0,,Joseph Arminio,M,47.9,0.0,,47.9,0,Wikipedia
 2026-H-FL-01,2026,H,FL,1,0,party,D,uncontested,1,1,0,0,0,,Gay Valimont,F,,1.0,,,0,
 2026-H-FL-01,2026,H,FL,1,0,party,R,contested,3,0,3,0,1,M,Jimmy Patronis,M,71.1,0.0,,71.1,0,Wikipedia

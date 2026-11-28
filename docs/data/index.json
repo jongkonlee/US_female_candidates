@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T23:31:38Z",
+ "generated": "2026-11-28T23:24:22Z",
  "years": [
   1990,
   1992,
@@ -279,7 +279,7 @@
    "year": 2026,
    "chamber": "H",
    "source": "Wikipedia",
-   "rows": 2500,
+   "rows": 2505,
    "races": 435
   },
   {
@@ -1699,8 +1699,8 @@
    "year": 2026,
    "chamber": "H",
    "races": 435,
-   "decided": 381,
-   "women_won": 126,
+   "decided": 395,
+   "women_won": 128,
    "D": {
     "primaries": 372,
     "with_woman": 232,
@@ -1714,8 +1714,8 @@
     "candidates": 1198,
     "nominees": 434,
     "women_nominees": 195,
-    "seats": 238,
-    "women_seats": 108
+    "seats": 240,
+    "women_seats": 109
    },
    "R": {
     "primaries": 364,
@@ -1730,8 +1730,8 @@
     "candidates": 974,
     "nominees": 418,
     "women_nominees": 71,
-    "seats": 143,
-    "women_seats": 18
+    "seats": 155,
+    "women_seats": 19
    }
   },
   {
@@ -1775,7 +1775,7 @@
   }
  ],
  "counts": {
-  "candidates": 43731,
+  "candidates": 43736,
   "primaries": 16965,
   "races": 8928
  },
