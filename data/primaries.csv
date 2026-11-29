@@ -16285,7 +16285,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2026-H-GA-11,2026,H,GA,11,0,party,R,runoff,7,3,4,0,0,,John Cowan,M,65.0,0.0,19.0,42.6,1,Wikipedia
 2026-H-GA-12,2026,H,GA,12,0,party,D,runoff,5,4,1,0,0,,Ceretta Smith,F,55.8,1.0,32.8,10.7,1,Wikipedia
 2026-H-GA-12,2026,H,GA,12,0,party,R,contested,2,1,1,0,1,M,Rick Allen,M,83.4,0.0,16.6,83.4,1,Wikipedia
-2026-H-GA-13,2026,H,GA,13,0,party,D,contested,7,2,5,0,0,,Jasmine Clark,F,56.1,1.0,56.1,11.6,1,Wikipedia
+2026-H-GA-13,2026,H,GA,13,0,party,D,contested,6,2,4,0,0,,Jasmine Clark,F,56.1,1.0,56.1,11.6,1,Wikipedia
 2026-H-GA-13,2026,H,GA,13,0,party,R,uncontested,1,0,1,0,0,,Jonathan Chavez,M,100.0,0.0,,100.0,0,Wikipedia
 2026-H-GA-14,2026,H,GA,14,0,party,D,uncontested,1,0,1,0,0,,Shawn Harris,M,100.0,0.0,,100.0,0,Wikipedia
 2026-H-GA-14,2026,H,GA,14,0,party,R,contested,8,2,6,0,1,M,Clay Fuller,M,81.3,0.0,1.7,81.3,1,Wikipedia
@@ -16390,14 +16390,14 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2026-H-LA-06,2026,H,LA,6,0,party,D,uncontested,3,2,1,0,0,,Chauna Banks,F,,1.0,,,1,
 2026-H-LA-06,2026,H,LA,6,0,party,R,uncontested,6,1,5,0,0,,Blake Miguez,M,,0.0,,,1,
 2026-H-MA-01,2026,H,MA,1,0,party,D,contested,2,0,2,0,1,M,Richard Neal,M,54.0,0.0,,54.0,0,Wikipedia
-2026-H-MA-02,2026,H,MA,2,0,party,D,uncontested,1,0,1,0,1,M,Jim McGovern,M,99.6,0.0,,99.6,0,Wikipedia
+2026-H-MA-02,2026,H,MA,2,0,party,D,uncontested,2,0,2,0,1,M,Jim McGovern,M,99.6,0.0,,99.6,0,Wikipedia
 2026-H-MA-03,2026,H,MA,3,0,party,D,uncontested,1,1,0,0,1,F,Lori Trahan,F,99.2,1.0,99.2,,0,Wikipedia
 2026-H-MA-03,2026,H,MA,3,0,party,R,uncontested,1,0,1,0,0,,Gary Grossi,M,99.0,0.0,,99.0,0,Wikipedia
 2026-H-MA-04,2026,H,MA,4,0,party,D,contested,2,0,2,0,1,M,Jake Auchincloss,M,73.1,0.0,,73.1,0,Wikipedia
 2026-H-MA-04,2026,H,MA,4,0,party,R,uncontested,1,0,1,0,0,,Tom Stalcup,M,99.4,0.0,,99.4,0,Wikipedia
 2026-H-MA-05,2026,H,MA,5,0,party,D,contested,3,1,2,0,1,F,Katherine Clark,F,73.6,1.0,73.6,19.7,1,Wikipedia
 2026-H-MA-06,2026,H,MA,6,0,party,D,contested,6,2,2,2,0,,Dan Koh,M,40.9,0.0,29.4,40.9,1,Wikipedia
-2026-H-MA-06,2026,H,MA,6,0,party,R,uncontested,1,0,1,0,0,,Micah Jones,M,99.2,0.0,,99.2,0,Wikipedia
+2026-H-MA-06,2026,H,MA,6,0,party,R,uncontested,2,0,2,0,0,,Micah Jones,M,99.2,0.0,,99.2,0,Wikipedia
 2026-H-MA-07,2026,H,MA,7,0,party,D,uncontested,1,1,0,0,1,F,Ayanna Pressley,F,98.4,1.0,98.4,,0,Wikipedia
 2026-H-MA-08,2026,H,MA,8,0,party,D,contested,2,0,2,0,1,M,Stephen Lynch,M,55.6,0.0,,55.6,0,Wikipedia
 2026-H-MA-08,2026,H,MA,8,0,party,R,uncontested,1,0,1,0,0,,Robert Burke,M,99.0,0.0,,99.0,0,Wikipedia
