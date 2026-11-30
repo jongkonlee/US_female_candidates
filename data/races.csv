@@ -8456,7 +8456,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2024-S-WI-00,2024,S,WI,0,0,party,5,1,D,F,0,Tammy Baldwin;Ron Johnson,1.0,1,1.0,1.0,1.0,0.0,Tammy Baldwin,F,Eric Hovde,M,F-M,Tammy Baldwin,D,F,1.0,50.43387051209112,,-0.25,32.92,77.8,5.9,8.4,3.1,34.6,77488.0,Wikipedia,,,,
 2024-S-WV-00,2024,S,WV,0,0,party,3,0,,,1,"Shelley Moore Capito;Joe Manchin, III",1.0,1,0.0,1.0,0.0,0.0,Glenn Elliott,M,Jim Justice,M,M-M,Jim Justice,R,M,0.0,28.76111897143538,,-20.96,55.35,88.9,3.1,2.3,0.7,24.4,60798.0,Wikipedia,,,,
 2024-S-WY-00,2024,S,WY,0,0,party,2,1,R,M,0,John Barrasso;Cynthia M. Lummis,1.0,1,0.0,0.0,0.0,0.0,Scott Morrow,M,John Barrasso,M,M-M,John Barrasso,R,M,0.0,24.309828530012016,,-23.23,37.98,80.5,0.7,11.1,0.9,32.3,75532.0,Wikipedia,,,,
-2026-H-AK-00,2026,H,AK,0,0,top4,4,1,R,M,0,Nicholas J. Begich III,0.0,1,1.0,0.0,0.0,0.0,Eric Hafner,M,Nick Begich III,M,M-M,Nick Begich III,R,M,0.0,13.322091062394604,,,,,,,,,,Wikipedia overview,1.0,1.0,6.0,6.0
+2026-H-AK-00,2026,H,AK,0,0,top4,2,1,R,M,0,Nicholas J. Begich III,0.0,1,1.0,0.0,0.0,0.0,,,Nick Begich III,M,R only,Nick Begich III,R,M,0.0,,,,,,,,,,,Wikipedia overview,1.0,1.0,6.0,6.0
 2026-H-AL-01,2026,H,AL,1,0,party,2,0,,,1,Barry Moore,0.0,0,0.0,0.0,0.0,0.0,Clyde Jones,M,Jerry Carl,M,M-M,Jerry Carl,R,M,0.0,40.92858836462398,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
 2026-H-AL-02,2026,H,AL,2,0,party,2,1,D,M,0,Shomari Figures,0.0,0,0.0,0.0,0.0,0.0,Shomari Figures,M,Rhett Marques,M,M-M,Shomari Figures,D,M,0.0,53.79539802871168,,,,,,,,,,Wikipedia,1.0,1.0,6.0,6.0
 2026-H-AL-03,2026,H,AL,3,0,party,2,1,R,M,0,Mike Rogers,0.0,0,0.0,1.0,0.0,0.0,Lee McInnis,M,Mike Rogers,M,M-M,Mike Rogers,R,M,0.0,36.07759086488239,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
@@ -8653,7 +8653,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2026-H-MD-07,2026,H,MD,7,0,party,2,1,D,M,0,Kweisi Mfume,0.0,0,0.0,0.0,0.0,0.0,Kweisi Mfume,M,Scott Collier,M,M-M,Kweisi Mfume,D,M,0.0,85.45808539227247,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
 2026-H-MD-08,2026,H,MD,8,0,party,3,1,D,M,0,Jamie Raskin,0.0,0,0.0,2.0,0.0,1.0,Jamie Raskin,M,Cheryl Riley,F,M-F,Jamie Raskin,D,M,0.0,85.13414815660946,,,,,,,,,,Wikipedia,1.0,1.0,4.0,3.0
 2026-H-ME-01,2026,H,ME,1,0,party,2,1,D,F,0,Chellie Pingree,1.0,1,1.0,0.0,1.0,0.0,Chellie Pingree,F,Ronald Russell,M,F-M,Chellie Pingree,D,F,1.0,65.9591106554483,,,,,,,,,,Wikipedia,1.0,0.0,4.0,3.0
-2026-H-ME-02,2026,H,ME,2,0,party,2,0,,,1,Jared F. Golden,0.0,0,1.0,0.0,0.0,0.0,Matthew Dunlap,M,Paul LePage,M,M-M,Paul LePage,R,M,0.0,,,,,,,,,,,Wikipedia overview,1.0,1.0,2.0,2.0
+2026-H-ME-02,2026,H,ME,2,0,party,2,0,,,1,Jared F. Golden,0.0,0,1.0,0.0,0.0,0.0,Matthew Dunlap,M,Paul LePage,M,M-M,Paul LePage,R,M,0.0,49.2,,,,,,,,,,Wikipedia overview,1.0,1.0,2.0,2.0
 2026-H-MI-01,2026,H,MI,1,0,party,7,1,R,M,0,Jack Bergman,0.0,0,1.0,0.0,1.0,0.0,Callie Barr,F,Jack Bergman,M,F-M,Jack Bergman,R,M,0.0,45.133361051265574,,,,,,,,,,Wikipedia,0.0,0.0,3.0,2.0
 2026-H-MI-02,2026,H,MI,2,0,party,4,1,R,M,0,John R. Moolenaar,0.0,0,0.0,0.0,0.0,0.0,Benjamin Ambrose,M,John Moolenaar,M,M-M,John Moolenaar,R,M,0.0,37.54906038920063,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
 2026-H-MI-03,2026,H,MI,3,0,party,3,1,D,F,0,Hillary J. Scholten,1.0,1,1.0,1.0,1.0,1.0,Hillary Scholten,F,Terri DeBoer,F,F-F,Hillary Scholten,D,F,1.0,58.00428049579212,,,,,,,,,,Wikipedia,1.0,0.0,4.0,3.0
@@ -8780,114 +8780,114 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2026-H-OR-04,2026,H,OR,4,0,party,3,1,D,F,0,Val T. Hoyle,1.0,1,2.0,1.0,1.0,1.0,Val Hoyle,F,Monique DeSpain,F,F-F,Val Hoyle,D,F,1.0,55.66044856100013,,,,,,,,,,Wikipedia,1.0,0.0,3.0,1.0
 2026-H-OR-05,2026,H,OR,5,0,party,3,1,D,F,0,Janelle S. Bynum,1.0,2,2.0,1.0,1.0,1.0,Janelle Bynum,F,Patti Adair,F,F-F,Janelle Bynum,D,F,1.0,55.18939255784462,,,,,,,,,,Wikipedia,2.0,1.0,3.0,2.0
 2026-H-OR-06,2026,H,OR,6,0,party,2,1,D,F,0,Andrea Salinas,1.0,1,1.0,0.0,1.0,0.0,Andrea Salinas,F,David Russ,M,F-M,Andrea Salinas,D,F,1.0,58.51394397680722,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
-2026-H-PA-01,2026,H,PA,1,0,party,2,1,R,M,0,Brian K. Fitzpatrick,0.0,0,1.0,0.0,0.0,0.0,Bob Harvie,M,Brian Fitzpatrick,M,M-M,,,,,52.87751857698486,,,,,,,,,,Wikipedia,0.0,0.0,5.0,5.0
-2026-H-PA-02,2026,H,PA,2,0,party,2,1,D,M,0,Brendan F. Boyle,0.0,0,0.0,1.0,0.0,1.0,Brendan Boyle,M,Jessica Arriaga,F,M-F,,,,,80.87231223886681,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
-2026-H-PA-03,2026,H,PA,3,0,party,2,0,,,1,Dwight Evans,0.0,0,1.0,,0.0,,Chris Rabb,M,,,D only,,,,,,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
-2026-H-PA-04,2026,H,PA,4,0,party,2,1,D,F,0,Madeleine Dean,1.0,1,1.0,1.0,1.0,1.0,Madeleine Dean,F,Aurora Stuski,F,F-F,,,,,67.26455210274403,,,,,,,,,,Wikipedia,2.0,1.0,4.0,3.0
-2026-H-PA-05,2026,H,PA,5,0,party,2,1,D,F,0,Mary Gay Scanlon,1.0,1,1.0,0.0,1.0,0.0,Mary Gay Scanlon,F,Nicholas Manganaro,M,F-M,,,,,72.22129338594262,,,,,,,,,,Wikipedia,1.0,0.0,6.0,5.0
-2026-H-PA-06,2026,H,PA,6,0,party,2,1,D,F,0,Chrissy Houlahan,1.0,1,1.0,0.0,1.0,0.0,Chrissy Houlahan,F,Marty Young,M,F-M,,,,,64.48330113077444,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
-2026-H-PA-07,2026,H,PA,7,0,party,2,1,R,M,0,Ryan Mackenzie,0.0,1,1.0,0.0,0.0,0.0,Bob Brooks,M,Ryan Mackenzie,M,M-M,,,,,56.365965688615105,,,,,,,,,,Wikipedia,1.0,1.0,3.0,3.0
-2026-H-PA-08,2026,H,PA,8,0,party,2,1,R,M,0,"Robert P. Bresnahan, Jr.",0.0,0,1.0,0.0,1.0,0.0,Paige Cognetti,F,Rob Bresnahan,M,F-M,Paige Cognetti,D,F,1.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-PA-09,2026,H,PA,9,0,party,2,1,R,M,0,Daniel Meuser,0.0,0,1.0,0.0,1.0,0.0,Rachel Wallace,F,Dan Meuser,M,F-M,Dan Meuser,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,1.0,1.0
-2026-H-PA-10,2026,H,PA,10,0,party,2,1,R,M,0,Scott Perry,0.0,0,1.0,0.0,1.0,0.0,Janelle Stelson,F,Scott Perry,M,F-M,Janelle Stelson,D,F,1.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,3.0,2.0
-2026-H-PA-11,2026,H,PA,11,0,party,2,1,R,M,0,Lloyd Smucker,0.0,0,1.0,0.0,1.0,0.0,Nancy Mannion,F,Lloyd Smucker,M,F-M,Lloyd Smucker,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,5.0,5.0
-2026-H-PA-12,2026,H,PA,12,0,party,2,1,D,F,0,Summer L. Lee,1.0,1,1.0,0.0,1.0,0.0,Summer Lee,F,James Hayes,M,F-M,Summer Lee,D,F,1.0,,,,,,,,,,,Wikipedia overview,1.0,0.0,1.0,0.0
-2026-H-PA-13,2026,H,PA,13,0,party,2,1,R,M,0,John Joyce,0.0,0,1.0,0.0,1.0,0.0,Beth Farnham,F,John Joyce,M,F-M,John Joyce,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,1.0,0.0
-2026-H-PA-14,2026,H,PA,14,0,party,2,1,R,M,0,Guy Reschenthaler,0.0,0,0.0,0.0,0.0,0.0,Alan Bradstock,M,Guy Reschenthaler,M,M-M,Guy Reschenthaler,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,1.0,1.0
-2026-H-PA-15,2026,H,PA,15,0,party,2,1,R,M,0,Glenn Thompson,0.0,0,0.0,0.0,0.0,0.0,Ray Bilger,M,Glenn Thompson,M,M-M,Glenn Thompson,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,3.0,3.0
-2026-H-PA-16,2026,H,PA,16,0,party,2,1,R,M,0,Mike Kelly,0.0,0,0.0,0.0,0.0,0.0,Justin Wagner,M,Mike Kelly,M,M-M,,,,,46.171833406986494,,,,,,,,,,Wikipedia,1.0,1.0,3.0,3.0
-2026-H-PA-17,2026,H,PA,17,0,party,2,1,D,M,0,Christopher R. Deluzio,0.0,0,0.0,0.0,0.0,0.0,Chris Deluzio,M,Tony Guy,M,M-M,Chris Deluzio,D,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-RI-01,2026,H,RI,1,0,party,3,1,D,M,0,Gabe Amo,0.0,0,0.0,1.0,0.0,1.0,Gabe Amo,M,Kellie Keenan,F,M-F,Gabe Amo,D,M,0.0,71.38397502601457,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-RI-02,2026,H,RI,2,0,party,2,1,D,M,0,Seth Magaziner,0.0,0,0.0,0.0,0.0,0.0,Seth Magaziner,M,Victor Mellor,M,M-M,Seth Magaziner,D,M,0.0,62.086258776329,,,,,,,,,,Wikipedia overview,1.0,1.0,4.0,4.0
+2026-H-PA-01,2026,H,PA,1,0,party,2,1,R,M,0,Brian K. Fitzpatrick,0.0,0,1.0,0.0,0.0,0.0,Bob Harvie,M,Brian Fitzpatrick,M,M-M,Bob Harvie,D,M,0.0,52.87751857698486,,,,,,,,,,Wikipedia,0.0,0.0,5.0,5.0
+2026-H-PA-02,2026,H,PA,2,0,party,2,1,D,M,0,Brendan F. Boyle,0.0,0,0.0,1.0,0.0,1.0,Brendan Boyle,M,Jessica Arriaga,F,M-F,Brendan Boyle,D,M,0.0,80.87231223886681,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-PA-03,2026,H,PA,3,0,party,2,0,,,1,Dwight Evans,0.0,0,1.0,,0.0,,Chris Rabb,M,,,D only,Chris Rabb,D,M,0.0,,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-PA-04,2026,H,PA,4,0,party,2,1,D,F,0,Madeleine Dean,1.0,1,1.0,1.0,1.0,1.0,Madeleine Dean,F,Aurora Stuski,F,F-F,Madeleine Dean,D,F,1.0,67.26455210274403,,,,,,,,,,Wikipedia,2.0,1.0,4.0,3.0
+2026-H-PA-05,2026,H,PA,5,0,party,2,1,D,F,0,Mary Gay Scanlon,1.0,1,1.0,0.0,1.0,0.0,Mary Gay Scanlon,F,Nicholas Manganaro,M,F-M,Mary Gay Scanlon,D,F,1.0,72.22129338594262,,,,,,,,,,Wikipedia,1.0,0.0,6.0,5.0
+2026-H-PA-06,2026,H,PA,6,0,party,2,1,D,F,0,Chrissy Houlahan,1.0,1,1.0,0.0,1.0,0.0,Chrissy Houlahan,F,Marty Young,M,F-M,Chrissy Houlahan,D,F,1.0,64.48330113077444,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
+2026-H-PA-07,2026,H,PA,7,0,party,2,1,R,M,0,Ryan Mackenzie,0.0,1,1.0,0.0,0.0,0.0,Bob Brooks,M,Ryan Mackenzie,M,M-M,Bob Brooks,D,M,0.0,56.365965688615105,,,,,,,,,,Wikipedia,1.0,1.0,3.0,3.0
+2026-H-PA-08,2026,H,PA,8,0,party,2,1,R,M,0,"Robert P. Bresnahan, Jr.",0.0,0,1.0,0.0,1.0,0.0,Paige Cognetti,F,Rob Bresnahan,M,F-M,Paige Cognetti,D,F,1.0,54.476854585765864,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-PA-09,2026,H,PA,9,0,party,2,1,R,M,0,Daniel Meuser,0.0,0,1.0,0.0,1.0,0.0,Rachel Wallace,F,Dan Meuser,M,F-M,Dan Meuser,R,M,0.0,38.56045133238688,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-PA-10,2026,H,PA,10,0,party,2,1,R,M,0,Scott Perry,0.0,0,1.0,0.0,1.0,0.0,Janelle Stelson,F,Scott Perry,M,F-M,Janelle Stelson,D,F,1.0,55.1857429086281,,,,,,,,,,Wikipedia,0.0,0.0,3.0,2.0
+2026-H-PA-11,2026,H,PA,11,0,party,2,1,R,M,0,Lloyd Smucker,0.0,0,1.0,0.0,1.0,0.0,Nancy Mannion,F,Lloyd Smucker,M,F-M,Lloyd Smucker,R,M,0.0,44.61119230401262,,,,,,,,,,Wikipedia,0.0,0.0,5.0,5.0
+2026-H-PA-12,2026,H,PA,12,0,party,2,1,D,F,0,Summer L. Lee,1.0,1,1.0,0.0,1.0,0.0,Summer Lee,F,James Hayes,M,F-M,Summer Lee,D,F,1.0,65.68420000333228,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
+2026-H-PA-13,2026,H,PA,13,0,party,2,1,R,M,0,John Joyce,0.0,0,1.0,0.0,1.0,0.0,Beth Farnham,F,John Joyce,M,F-M,John Joyce,R,M,0.0,32.567833379490565,,,,,,,,,,Wikipedia,0.0,0.0,1.0,0.0
+2026-H-PA-14,2026,H,PA,14,0,party,2,1,R,M,0,Guy Reschenthaler,0.0,0,0.0,0.0,0.0,0.0,Alan Bradstock,M,Guy Reschenthaler,M,M-M,Guy Reschenthaler,R,M,0.0,42.556631973205604,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-PA-15,2026,H,PA,15,0,party,2,1,R,M,0,Glenn Thompson,0.0,0,0.0,0.0,0.0,0.0,Ray Bilger,M,Glenn Thompson,M,M-M,Glenn Thompson,R,M,0.0,36.217836529510336,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-PA-16,2026,H,PA,16,0,party,2,1,R,M,0,Mike Kelly,0.0,0,0.0,0.0,0.0,0.0,Justin Wagner,M,Mike Kelly,M,M-M,Mike Kelly,R,M,0.0,46.171833406986494,,,,,,,,,,Wikipedia,1.0,1.0,3.0,3.0
+2026-H-PA-17,2026,H,PA,17,0,party,2,1,D,M,0,Christopher R. Deluzio,0.0,0,0.0,0.0,0.0,0.0,Chris Deluzio,M,Tony Guy,M,M-M,Chris Deluzio,D,M,0.0,62.96563023243253,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-RI-01,2026,H,RI,1,0,party,3,1,D,M,0,Gabe Amo,0.0,0,0.0,1.0,0.0,1.0,Gabe Amo,M,Kellie Keenan,F,M-F,Gabe Amo,D,M,0.0,71.40255009107469,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-RI-02,2026,H,RI,2,0,party,2,1,D,M,0,Seth Magaziner,0.0,0,0.0,0.0,0.0,0.0,Seth Magaziner,M,Victor Mellor,M,M-M,Seth Magaziner,D,M,0.0,62.0855049862519,,,,,,,,,,Wikipedia,1.0,1.0,4.0,4.0
 2026-H-SC-01,2026,H,SC,1,0,party,3,0,,,1,Nancy Mace,1.0,1,3.0,2.0,1.0,1.0,Nancy Lacore,F,Jenny Costa Honeycutt,F,F-F,Nancy Lacore,D,F,1.0,50.52235596252501,,,,,,,,,,Wikipedia,1.0,1.0,4.0,4.0
 2026-H-SC-02,2026,H,SC,2,0,party,3,1,R,M,0,Joe Wilson,0.0,0,0.0,0.0,0.0,0.0,Zyon Khalifa,M,Joe Wilson,M,M-M,Joe Wilson,R,M,0.0,49.50009567546881,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
 2026-H-SC-03,2026,H,SC,3,0,party,3,1,R,F,0,Sheri Biggs,1.0,1,1.0,1.0,1.0,1.0,Eunice Lehmacher,F,Sheri Biggs,F,F-F,Sheri Biggs,R,F,1.0,35.06895843831066,,,,,,,,,,Wikipedia,1.0,0.0,5.0,4.0
 2026-H-SC-04,2026,H,SC,4,0,party,3,1,R,M,0,William R. Timmons IV,0.0,0,1.0,0.0,1.0,0.0,Courtney McClain,F,William Timmons,M,F-M,William Timmons,R,M,0.0,46.89142204520648,,,,,,,,,,Wikipedia,1.0,1.0,4.0,4.0
 2026-H-SC-05,2026,H,SC,5,0,party,2,0,,,1,Ralph Norman,0.0,0,1.0,0.0,1.0,0.0,Mallory Dittmer,F,Wes Climer,M,F-M,Wes Climer,R,M,0.0,47.15835367980468,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
-2026-H-SC-06,2026,H,SC,6,0,party,2,1,D,M,0,James E. Clyburn,0.0,0,0.0,0.0,0.0,0.0,Jim Clyburn,M,John Peterson,M,M-M,Jim Clyburn,D,M,0.0,69.4406045525758,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
+2026-H-SC-06,2026,H,SC,6,0,party,2,1,D,M,0,James E. Clyburn,0.0,0,0.0,0.0,0.0,0.0,Jim Clyburn,M,John Peterson,M,M-M,Jim Clyburn,D,M,0.0,69.38961596223986,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
 2026-H-SC-07,2026,H,SC,7,0,party,2,1,R,M,0,Russell Fry,0.0,0,0.0,0.0,0.0,0.0,John Vincent,M,Russell Fry,M,M-M,Russell Fry,R,M,0.0,43.254992036434956,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
 2026-H-SD-00,2026,H,SD,0,0,party,2,0,,,1,Dusty Johnson,0.0,0,1.0,0.0,1.0,0.0,Nikki Gronli,F,Marty Jackley,M,F-M,Marty Jackley,R,M,0.0,35.99543172789329,,,,,,,,,,Wikipedia,2.0,2.0,5.0,5.0
-2026-H-TN-01,2026,H,TN,1,0,party,2,1,R,F,0,Diana Harshbarger,1.0,1,1.0,1.0,1.0,1.0,Kristi Burke,F,Diana Harshbarger,F,F-F,Diana Harshbarger,R,F,1.0,,,,,,,,,,,Wikipedia overview,1.0,0.0,4.0,3.0
-2026-H-TN-02,2026,H,TN,2,0,party,2,1,R,M,0,Tim Burchett,0.0,0,1.0,0.0,1.0,0.0,Michaela Barnett,F,Tim Burchett,M,F-M,Tim Burchett,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,2.0,2.0
-2026-H-TN-03,2026,H,TN,3,0,party,2,1,R,M,0,"Charles J. ""Chuck"" Fleischmann",0.0,0,1.0,0.0,1.0,0.0,Anna Golladay,F,Chuck Fleischmann,M,F-M,Chuck Fleischmann,R,M,0.0,,,,,,,,,,,Wikipedia overview,1.0,1.0,6.0,6.0
-2026-H-TN-04,2026,H,TN,4,0,party,2,1,R,M,0,Scott DesJarlais,0.0,0,2.0,0.0,1.0,0.0,Victoria Broderick,F,Scott DesJarlais,M,F-M,Victoria Broderick,D,F,1.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,3.0,2.0
-2026-H-TN-05,2026,H,TN,5,0,party,2,1,R,M,0,Andrew Ogles,0.0,0,3.0,0.0,0.0,0.0,Chaz Molder,M,Charlie Hatcher,M,M-M,Charlie Hatcher,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,2.0,2.0
-2026-H-TN-06,2026,H,TN,6,0,party,2,0,,,1,John W. Rose,0.0,0,2.0,1.0,0.0,0.0,Mike Croley,M,Johnny Garrett,M,M-M,Johnny Garrett,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-TN-07,2026,H,TN,7,0,party,2,1,R,M,0,Matt Van Epps,0.0,0,2.0,0.0,0.0,0.0,Darden Copeland,M,Matt Van Epps,M,M-M,Matt Van Epps,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,1.0,1.0
-2026-H-TN-08,2026,H,TN,8,0,party,2,1,R,M,0,David Kustoff,0.0,0,1.0,0.0,1.0,0.0,Heidi Kuhn,F,David Kustoff,M,F-M,David Kustoff,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,3.0,3.0
-2026-H-TN-09,2026,H,TN,9,0,party,2,0,,,1,Steve Cohen,0.0,0,1.0,1.0,0.0,0.0,Justin Pearson,M,Brent Taylor,M,M-M,Brent Taylor,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-TX-01,2026,H,TX,1,0,party,3,1,R,M,0,Nathaniel Moran,0.0,0,2.0,0.0,1.0,0.0,Yolanda Prince,F,Nathaniel Moran,M,F-M,Nathaniel Moran,R,M,0.0,,,,,,,,,,,Wikipedia;Wikipedia overview,0.0,0.0,1.0,1.0
-2026-H-TX-02,2026,H,TX,2,0,party,2,1,R,M,0,Dan Crenshaw,0.0,0,0.0,0.0,0.0,0.0,Shaun Finnie,M,Steve Toth,M,M-M,Steve Toth,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,3.0,3.0
-2026-H-TX-03,2026,H,TX,3,0,party,2,1,R,M,0,Keith Self,0.0,0,0.0,0.0,0.0,0.0,Evan Hunt,M,Keith Self,M,M-M,Keith Self,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-TX-04,2026,H,TX,4,0,party,2,1,R,M,0,Pat Fallon,0.0,0,0.0,0.0,0.0,0.0,Jason Pearce,M,Pat Fallon,M,M-M,Pat Fallon,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,1.0,1.0
-2026-H-TX-05,2026,H,TX,5,0,party,2,1,R,M,0,Lance Gooden,0.0,0,2.0,0.0,1.0,0.0,Chelsey Hockett,F,Lance Gooden,M,F-M,Lance Gooden,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,4.0,4.0
-2026-H-TX-06,2026,H,TX,6,0,party,2,1,R,M,0,Jake Ellzey,0.0,0,0.0,0.0,0.0,0.0,Danny Minton,M,Jake Ellzey,M,M-M,Jake Ellzey,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-TX-07,2026,H,TX,7,0,party,3,1,D,F,0,Lizzie Fletcher,1.0,1,1.0,2.0,1.0,0.0,Lizzie Fletcher,F,Alexander Hale,M,F-M,Lizzie Fletcher,D,F,1.0,,,,,,,,,,,Wikipedia overview,1.0,0.0,2.0,1.0
-2026-H-TX-08,2026,H,TX,8,0,party,2,0,,,1,Morgan Luttrell,0.0,0,1.0,1.0,1.0,1.0,Laura Jones,F,Jessica Steinmann,F,F-F,Jessica Steinmann,R,F,1.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-TX-09,2026,H,TX,9,0,party,2,0,,,1,Al Green,0.0,0,1.0,3.0,1.0,1.0,Leticia Gutierrez,F,Alex Mealer,F,F-F,,,,,57.55168144397045,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
-2026-H-TX-10,2026,H,TX,10,0,party,2,0,,,1,Michael T. McCaul,0.0,0,2.0,3.0,1.0,0.0,Caitlin Rourk,F,Chris Gober,M,F-M,Chris Gober,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-TX-11,2026,H,TX,11,0,party,2,1,R,M,0,August Pfluger,0.0,0,1.0,0.0,1.0,0.0,Claire Reynolds,F,August Pfluger,M,F-M,August Pfluger,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,1.0,1.0
-2026-H-TX-12,2026,H,TX,12,0,party,2,1,R,M,0,Craig A. Goldman,0.0,1,1.0,0.0,1.0,0.0,Angela Rodriguez Prilliman,F,Craig Goldman,M,F-M,Craig Goldman,R,M,0.0,,,,,,,,,,,Wikipedia overview,1.0,1.0,3.0,3.0
-2026-H-TX-13,2026,H,TX,13,0,party,2,1,R,M,0,Ronny Jackson,0.0,0,0.0,1.0,0.0,0.0,Mark Nair,M,Ronny Jackson,M,M-M,Ronny Jackson,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,1.0,1.0
-2026-H-TX-14,2026,H,TX,14,0,party,2,1,R,M,0,"Randy K. Weber, Sr.",0.0,0,0.0,1.0,0.0,0.0,Thurman Bartie,M,Randy Weber,M,M-M,Randy Weber,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,2.0,2.0
-2026-H-TX-15,2026,H,TX,15,0,party,2,1,R,F,0,Monica De La Cruz,1.0,1,1.0,1.0,0.0,1.0,Bobby Pulido,M,Monica De La Cruz,F,M-F,Bobby Pulido,D,M,0.0,,,,,,,,,,,Wikipedia overview,1.0,0.0,2.0,1.0
-2026-H-TX-16,2026,H,TX,16,0,party,2,1,D,F,0,Veronica Escobar,1.0,1,1.0,2.0,1.0,0.0,Veronica Escobar,F,Adam Bauman,M,F-M,Veronica Escobar,D,F,1.0,,,,,,,,,,,Wikipedia overview,1.0,0.0,3.0,2.0
-2026-H-TX-17,2026,H,TX,17,0,party,2,1,R,M,0,Pete Sessions,0.0,0,1.0,0.0,0.0,0.0,Casey Shepard,M,Pete Sessions,M,M-M,Pete Sessions,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,4.0,4.0
-2026-H-TX-18,2026,H,TX,18,0,party,3,1,D,M,0,Christian D. Menefee,0.0,2,2.0,1.0,0.0,0.0,Christian Menefee,M,Ronald Whitfield,M,M-M,Christian Menefee,D,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,1.0,1.0
-2026-H-TX-19,2026,H,TX,19,0,party,2,0,,,1,Jodey C. Arrington,0.0,0,0.0,0.0,0.0,0.0,Kyle Rable,M,Tom Sell,M,M-M,Tom Sell,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-TX-20,2026,H,TX,20,0,party,2,1,D,M,0,Joaquin Castro,0.0,0,1.0,0.0,0.0,0.0,Joaquin Castro,M,Edgardo Baez,M,M-M,Joaquin Castro,D,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-TX-21,2026,H,TX,21,0,party,2,0,,,1,Chip Roy,0.0,0,2.0,2.0,1.0,0.0,Kristin Hook,F,Mark Teixeira,M,F-M,Mark Teixeira,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,2.0,1.0
-2026-H-TX-22,2026,H,TX,22,0,party,2,0,,,1,Troy E. Nehls,0.0,0,2.0,1.0,1.0,0.0,Marquette Greene-Scott,F,Trever Nehls,M,F-M,Trever Nehls,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,1.0,1.0
-2026-H-TX-23,2026,H,TX,23,0,party,3,1,R,M,0,,,0,2.0,0.0,1.0,0.0,Katy Padilla Stout,F,Brandon Herrera,M,F-M,Katy Padilla Stout,D,F,1.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,1.0,1.0
-2026-H-TX-24,2026,H,TX,24,0,party,2,1,R,F,0,Beth Van Duyne,1.0,1,0.0,1.0,0.0,1.0,Kevin Burge,M,Beth Van Duyne,F,M-F,Beth Van Duyne,R,F,1.0,,,,,,,,,,,Wikipedia overview,1.0,0.0,3.0,2.0
-2026-H-TX-25,2026,H,TX,25,0,party,2,1,R,M,0,Roger Williams,0.0,0,1.0,0.0,1.0,0.0,Dione Sims,F,Roger Williams,M,F-M,Roger Williams,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,3.0,3.0
-2026-H-TX-26,2026,H,TX,26,0,party,3,1,R,M,0,Brandon Gill,0.0,0,0.0,0.0,0.0,0.0,Steven Shook,M,Brandon Gill,M,M-M,Brandon Gill,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,3.0,3.0
-2026-H-TX-27,2026,H,TX,27,0,party,3,1,R,M,0,Michael Cloud,0.0,0,1.0,0.0,1.0,0.0,Tanya Lloyd,F,Michael Cloud,M,F-M,Michael Cloud,R,M,0.0,,,,,,,,,,,Wikipedia;Wikipedia overview,0.0,0.0,1.0,0.0
-2026-H-TX-28,2026,H,TX,28,0,party,3,1,D,M,0,Henry Cuellar,0.0,0,0.0,1.0,0.0,0.0,Henry Cuellar,M,Tano Tijerina,M,M-M,Henry Cuellar,D,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,2.0,2.0
-2026-H-TX-29,2026,H,TX,29,0,party,2,1,D,F,0,Sylvia R. Garcia,1.0,1,1.0,1.0,1.0,1.0,Sylvia Garcia,F,Martha Fierro,F,F-F,Sylvia Garcia,D,F,1.0,,,,,,,,,,,Wikipedia overview,1.0,0.0,2.0,1.0
-2026-H-TX-30,2026,H,TX,30,0,party,2,0,,,1,Jasmine Crockett,1.0,1,1.0,0.0,0.0,0.0,Frederick Haynes III,M,Everett Jackson,M,M-M,Frederick Haynes III,D,M,0.0,,,,,,,,,,,Wikipedia overview,1.0,1.0,1.0,1.0
-2026-H-TX-31,2026,H,TX,31,0,party,3,1,R,M,0,John R. Carter,0.0,0,0.0,1.0,0.0,0.0,Justin Early,M,John Carter,M,M-M,John Carter,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,3.0,3.0
-2026-H-TX-32,2026,H,TX,32,0,party,2,0,,,1,Julie Johnson,1.0,1,0.0,1.0,0.0,0.0,Dan Barrios,M,Jace Yarbrough,M,M-M,Jace Yarbrough,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-TX-33,2026,H,TX,33,0,party,2,1,D,F,0,Marc A. Veasey,0.0,0,1.0,0.0,0.0,0.0,Colin Allred,M,Patrick Gillespie,M,M-M,Colin Allred,D,M,0.0,,,,,,,,,,,Wikipedia overview,1.0,1.0,2.0,2.0
-2026-H-TX-34,2026,H,TX,34,0,party,4,1,D,M,0,Vicente Gonzalez,0.0,0,0.0,1.0,0.0,0.0,Vicente Gonzalez,M,Eric Flores,M,M-M,Vicente Gonzalez,D,M,0.0,,,,,,,,,,,Wikipedia overview,1.0,1.0,1.0,1.0
-2026-H-TX-35,2026,H,TX,35,0,party,2,0,,,1,Greg Casar,0.0,0,2.0,1.0,0.0,0.0,Johnny Garcia,M,Carlos De La Cruz,M,M-M,Johnny Garcia,D,M,0.0,,,,,,,,,,,Wikipedia overview,1.0,1.0,2.0,2.0
-2026-H-TX-36,2026,H,TX,36,0,party,2,1,R,M,0,Brian Babin,0.0,0,1.0,0.0,1.0,0.0,Rhonda Hart,F,Brian Babin,M,F-M,Brian Babin,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,1.0,1.0
-2026-H-TX-37,2026,H,TX,37,0,party,2,1,D,M,0,Lloyd Doggett,0.0,0,1.0,3.0,0.0,1.0,Greg Casar,M,Lauren Peña,F,M-F,Greg Casar,D,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,3.0,3.0
-2026-H-TX-38,2026,H,TX,38,0,party,3,0,,,1,Wesley Hunt,0.0,0,3.0,3.0,1.0,0.0,Melissa McDonough,F,Jon Bonck,M,F-M,Jon Bonck,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,1.0,0.0
-2026-H-UT-01,2026,H,UT,1,0,party,4,0,,,1,Blake D. Moore,0.0,0,1.0,0.0,0.0,0.0,Ben McAdams,M,Riley Owen,M,M-M,Ben McAdams,D,M,0.0,72.98501667754972,,,,,,,,,,Wikipedia,2.0,2.0,5.0,5.0
-2026-H-UT-02,2026,H,UT,2,0,party,5,1,R,M,0,Celeste Maloy,1.0,1,0.0,1.0,0.0,0.0,Peter Crosby,M,Blake Moore,M,M-M,Blake Moore,R,M,0.0,45.71506736885302,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
-2026-H-UT-03,2026,H,UT,3,0,party,4,1,R,F,0,Mike Kennedy,0.0,0,0.0,1.0,0.0,1.0,Kent Udell,M,Celeste Maloy,F,M-F,Celeste Maloy,R,F,1.0,38.21901705734976,,,,,,,,,,Wikipedia,1.0,0.0,2.0,1.0
+2026-H-TN-01,2026,H,TN,1,0,party,7,1,R,F,0,Diana Harshbarger,1.0,1,1.0,1.0,1.0,1.0,Kristi Burke,F,Diana Harshbarger,F,F-F,Diana Harshbarger,R,F,1.0,30.415337353734486,,,,,,,,,,Wikipedia,1.0,0.0,4.0,3.0
+2026-H-TN-02,2026,H,TN,2,0,party,4,1,R,M,0,Tim Burchett,0.0,0,1.0,0.0,1.0,0.0,Michaela Barnett,F,Tim Burchett,M,F-M,Tim Burchett,R,M,0.0,41.62359036756204,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
+2026-H-TN-03,2026,H,TN,3,0,party,7,1,R,M,0,"Charles J. ""Chuck"" Fleischmann",0.0,0,1.0,0.0,1.0,0.0,Anna Golladay,F,Chuck Fleischmann,M,F-M,Chuck Fleischmann,R,M,0.0,41.1189603782645,,,,,,,,,,Wikipedia,1.0,1.0,6.0,6.0
+2026-H-TN-04,2026,H,TN,4,0,party,4,1,R,M,0,Scott DesJarlais,0.0,0,2.0,0.0,1.0,0.0,Victoria Broderick,F,Scott DesJarlais,M,F-M,Victoria Broderick,D,F,1.0,50.073340667400075,,,,,,,,,,Wikipedia,0.0,0.0,3.0,2.0
+2026-H-TN-05,2026,H,TN,5,0,party,4,1,R,M,0,Andrew Ogles,0.0,0,3.0,0.0,0.0,0.0,Chaz Molder,M,Charlie Hatcher,M,M-M,Charlie Hatcher,R,M,0.0,47.4870272866934,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
+2026-H-TN-06,2026,H,TN,6,0,party,4,0,,,1,John W. Rose,0.0,0,2.0,1.0,0.0,0.0,Mike Croley,M,Johnny Garrett,M,M-M,Johnny Garrett,R,M,0.0,48.340003502372646,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-TN-07,2026,H,TN,7,0,party,4,1,R,M,0,Matt Van Epps,0.0,0,2.0,0.0,0.0,0.0,Darden Copeland,M,Matt Van Epps,M,M-M,Matt Van Epps,R,M,0.0,48.895837817080015,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-TN-08,2026,H,TN,8,0,party,8,1,R,M,0,David Kustoff,0.0,0,1.0,0.0,1.0,0.0,Heidi Kuhn,F,David Kustoff,M,F-M,David Kustoff,R,M,0.0,47.311400732729346,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-TN-09,2026,H,TN,9,0,party,4,0,,,1,Steve Cohen,0.0,0,1.0,1.0,0.0,0.0,Justin Pearson,M,Brent Taylor,M,M-M,Brent Taylor,R,M,0.0,49.42659566299453,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-TX-01,2026,H,TX,1,0,party,2,1,R,M,0,Nathaniel Moran,0.0,0,2.0,0.0,1.0,0.0,Yolanda Prince,F,Nathaniel Moran,M,F-M,Nathaniel Moran,R,M,0.0,30.956996794203008,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-TX-02,2026,H,TX,2,0,party,2,1,R,M,0,Dan Crenshaw,0.0,0,0.0,0.0,0.0,0.0,Shaun Finnie,M,Steve Toth,M,M-M,Steve Toth,R,M,0.0,49.01713541024603,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-TX-03,2026,H,TX,3,0,party,2,1,R,M,0,Keith Self,0.0,0,0.0,0.0,0.0,0.0,Evan Hunt,M,Keith Self,M,M-M,Keith Self,R,M,0.0,47.26153750272662,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-TX-04,2026,H,TX,4,0,party,2,1,R,M,0,Pat Fallon,0.0,0,0.0,0.0,0.0,0.0,Jason Pearce,M,Pat Fallon,M,M-M,Pat Fallon,R,M,0.0,43.9574534749375,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-TX-05,2026,H,TX,5,0,party,2,1,R,M,0,Lance Gooden,0.0,0,2.0,0.0,1.0,0.0,Chelsey Hockett,F,Lance Gooden,M,F-M,Lance Gooden,R,M,0.0,48.53377473502072,,,,,,,,,,Wikipedia,0.0,0.0,4.0,4.0
+2026-H-TX-06,2026,H,TX,6,0,party,2,1,R,M,0,Jake Ellzey,0.0,0,0.0,0.0,0.0,0.0,Danny Minton,M,Jake Ellzey,M,M-M,Jake Ellzey,R,M,0.0,47.835384936365536,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-TX-07,2026,H,TX,7,0,party,3,1,D,F,0,Lizzie Fletcher,1.0,1,1.0,2.0,1.0,0.0,Lizzie Fletcher,F,Alexander Hale,M,F-M,Lizzie Fletcher,D,F,1.0,72.00380540385297,,,,,,,,,,Wikipedia,1.0,0.0,2.0,1.0
+2026-H-TX-08,2026,H,TX,8,0,party,2,0,,,1,Morgan Luttrell,0.0,0,1.0,1.0,1.0,1.0,Laura Jones,F,Jessica Steinmann,F,F-F,Jessica Steinmann,R,F,1.0,46.79020963274864,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-TX-09,2026,H,TX,9,0,party,2,0,,,1,Al Green,0.0,0,1.0,3.0,1.0,1.0,Leticia Gutierrez,F,Alex Mealer,F,F-F,Leticia Gutierrez,D,F,1.0,57.55168144397045,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-TX-10,2026,H,TX,10,0,party,2,0,,,1,Michael T. McCaul,0.0,0,2.0,3.0,1.0,0.0,Caitlin Rourk,F,Chris Gober,M,F-M,Chris Gober,R,M,0.0,46.23772301728186,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-TX-11,2026,H,TX,11,0,party,2,1,R,M,0,August Pfluger,0.0,0,1.0,0.0,1.0,0.0,Claire Reynolds,F,August Pfluger,M,F-M,August Pfluger,R,M,0.0,40.498326036569665,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-TX-12,2026,H,TX,12,0,party,2,1,R,M,0,Craig A. Goldman,0.0,1,1.0,0.0,1.0,0.0,Angela Rodriguez Prilliman,F,Craig Goldman,M,F-M,Craig Goldman,R,M,0.0,46.87709180783688,,,,,,,,,,Wikipedia,1.0,1.0,3.0,3.0
+2026-H-TX-13,2026,H,TX,13,0,party,2,1,R,M,0,Ronny Jackson,0.0,0,0.0,1.0,0.0,0.0,Mark Nair,M,Ronny Jackson,M,M-M,Ronny Jackson,R,M,0.0,34.77389586881136,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-TX-14,2026,H,TX,14,0,party,2,1,R,M,0,"Randy K. Weber, Sr.",0.0,0,0.0,1.0,0.0,0.0,Thurman Bartie,M,Randy Weber,M,M-M,Randy Weber,R,M,0.0,45.98570887585692,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
+2026-H-TX-15,2026,H,TX,15,0,party,2,1,R,F,0,Monica De La Cruz,1.0,1,1.0,1.0,0.0,1.0,Bobby Pulido,M,Monica De La Cruz,F,M-F,Bobby Pulido,D,M,0.0,62.32019317659956,,,,,,,,,,Wikipedia,1.0,0.0,2.0,1.0
+2026-H-TX-16,2026,H,TX,16,0,party,2,1,D,F,0,Veronica Escobar,1.0,1,1.0,2.0,1.0,0.0,Veronica Escobar,F,Adam Bauman,M,F-M,Veronica Escobar,D,F,1.0,70.79805394765545,,,,,,,,,,Wikipedia,1.0,0.0,3.0,2.0
+2026-H-TX-17,2026,H,TX,17,0,party,2,1,R,M,0,Pete Sessions,0.0,0,1.0,0.0,0.0,0.0,Casey Shepard,M,Pete Sessions,M,M-M,Pete Sessions,R,M,0.0,46.44724126222468,,,,,,,,,,Wikipedia,0.0,0.0,4.0,4.0
+2026-H-TX-18,2026,H,TX,18,0,party,2,1,D,M,0,Christian D. Menefee,0.0,2,2.0,1.0,0.0,0.0,Christian Menefee,M,Ronald Whitfield,M,M-M,Christian Menefee,D,M,0.0,86.04170471706098,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-TX-19,2026,H,TX,19,0,party,2,0,,,1,Jodey C. Arrington,0.0,0,0.0,0.0,0.0,0.0,Kyle Rable,M,Tom Sell,M,M-M,Tom Sell,R,M,0.0,30.517738204218208,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-TX-20,2026,H,TX,20,0,party,2,1,D,M,0,Joaquin Castro,0.0,0,1.0,0.0,0.0,0.0,Joaquin Castro,M,Edgardo Baez,M,M-M,Joaquin Castro,D,M,0.0,77.6112502207861,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-TX-21,2026,H,TX,21,0,party,2,0,,,1,Chip Roy,0.0,0,2.0,2.0,1.0,0.0,Kristin Hook,F,Mark Teixeira,M,F-M,Mark Teixeira,R,M,0.0,45.473517094748296,,,,,,,,,,Wikipedia,0.0,0.0,2.0,1.0
+2026-H-TX-22,2026,H,TX,22,0,party,2,0,,,1,Troy E. Nehls,0.0,0,2.0,1.0,1.0,0.0,Marquette Greene-Scott,F,Trever Nehls,M,F-M,Trever Nehls,R,M,0.0,48.17877195222533,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-TX-23,2026,H,TX,23,0,party,3,1,R,M,0,,,0,2.0,0.0,1.0,0.0,Katy Padilla Stout,F,Brandon Herrera,M,F-M,Katy Padilla Stout,D,F,1.0,54.255587200024436,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-TX-24,2026,H,TX,24,0,party,2,1,R,F,0,Beth Van Duyne,1.0,1,0.0,1.0,0.0,1.0,Kevin Burge,M,Beth Van Duyne,F,M-F,Beth Van Duyne,R,F,1.0,46.56958512729897,,,,,,,,,,Wikipedia,1.0,0.0,3.0,2.0
+2026-H-TX-25,2026,H,TX,25,0,party,2,1,R,M,0,Roger Williams,0.0,0,1.0,0.0,1.0,0.0,Dione Sims,F,Roger Williams,M,F-M,Roger Williams,R,M,0.0,46.25962534124071,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-TX-26,2026,H,TX,26,0,party,3,1,R,M,0,Brandon Gill,0.0,0,0.0,0.0,0.0,0.0,Steven Shook,M,Brandon Gill,M,M-M,Brandon Gill,R,M,0.0,44.76837494419037,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-TX-27,2026,H,TX,27,0,party,3,1,R,M,0,Michael Cloud,0.0,0,1.0,0.0,1.0,0.0,Tanya Lloyd,F,Michael Cloud,M,F-M,Michael Cloud,R,M,0.0,48.841532724974236,,,,,,,,,,Wikipedia,0.0,0.0,1.0,0.0
+2026-H-TX-28,2026,H,TX,28,0,party,3,1,D,M,0,Henry Cuellar,0.0,0,0.0,1.0,0.0,0.0,Henry Cuellar,M,Tano Tijerina,M,M-M,Henry Cuellar,D,M,0.0,68.9347852536805,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
+2026-H-TX-29,2026,H,TX,29,0,party,2,1,D,F,0,Sylvia R. Garcia,1.0,1,1.0,1.0,1.0,1.0,Sylvia Garcia,F,Martha Fierro,F,F-F,Sylvia Garcia,D,F,1.0,79.94188821535965,,,,,,,,,,Wikipedia,1.0,0.0,2.0,1.0
+2026-H-TX-30,2026,H,TX,30,0,party,2,0,,,1,Jasmine Crockett,1.0,1,1.0,0.0,0.0,0.0,Frederick Haynes III,M,Everett Jackson,M,M-M,Frederick Haynes III,D,M,0.0,82.6431332313217,,,,,,,,,,Wikipedia,1.0,1.0,1.0,1.0
+2026-H-TX-31,2026,H,TX,31,0,party,3,1,R,M,0,John R. Carter,0.0,0,0.0,1.0,0.0,0.0,Justin Early,M,John Carter,M,M-M,John Carter,R,M,0.0,45.464943839652065,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-TX-32,2026,H,TX,32,0,party,2,0,,,1,Julie Johnson,1.0,1,0.0,1.0,0.0,0.0,Dan Barrios,M,Jace Yarbrough,M,M-M,Jace Yarbrough,R,M,0.0,48.544129881261505,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-TX-33,2026,H,TX,33,0,party,3,1,D,F,0,Marc A. Veasey,0.0,0,1.0,0.0,0.0,0.0,Colin Allred,M,Patrick Gillespie,M,M-M,Colin Allred,D,M,0.0,78.56942014496376,,,,,,,,,,Wikipedia,1.0,1.0,2.0,2.0
+2026-H-TX-34,2026,H,TX,34,0,party,4,1,D,M,0,Vicente Gonzalez,0.0,0,0.0,1.0,0.0,0.0,Vicente Gonzalez,M,Eric Flores,M,M-M,Vicente Gonzalez,D,M,0.0,58.30448304948794,,,,,,,,,,Wikipedia,1.0,1.0,1.0,1.0
+2026-H-TX-35,2026,H,TX,35,0,party,2,0,,,1,Greg Casar,0.0,0,2.0,1.0,0.0,0.0,Johnny Garcia,M,Carlos De La Cruz,M,M-M,Johnny Garcia,D,M,0.0,55.42647629455412,,,,,,,,,,Wikipedia,1.0,1.0,2.0,2.0
+2026-H-TX-36,2026,H,TX,36,0,party,2,1,R,M,0,Brian Babin,0.0,0,1.0,0.0,1.0,0.0,Rhonda Hart,F,Brian Babin,M,F-M,Brian Babin,R,M,0.0,46.44396928079972,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-TX-37,2026,H,TX,37,0,party,2,1,D,M,0,Lloyd Doggett,0.0,0,1.0,3.0,0.0,1.0,Greg Casar,M,Lauren Peña,F,M-F,Greg Casar,D,M,0.0,83.75007390958723,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-TX-38,2026,H,TX,38,0,party,3,0,,,1,Wesley Hunt,0.0,0,3.0,3.0,1.0,0.0,Melissa McDonough,F,Jon Bonck,M,F-M,Jon Bonck,R,M,0.0,47.867784046834494,,,,,,,,,,Wikipedia,0.0,0.0,1.0,0.0
+2026-H-UT-01,2026,H,UT,1,0,party,4,0,,,1,Blake D. Moore,0.0,0,1.0,0.0,0.0,0.0,Ben McAdams,M,Riley Owen,M,M-M,Ben McAdams,D,M,0.0,73.24147405850978,,,,,,,,,,Wikipedia,2.0,2.0,5.0,5.0
+2026-H-UT-02,2026,H,UT,2,0,party,5,1,R,M,0,Celeste Maloy,1.0,1,0.0,1.0,0.0,0.0,Peter Crosby,M,Blake Moore,M,M-M,Blake Moore,R,M,0.0,46.14757645398056,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-UT-03,2026,H,UT,3,0,party,6,1,R,F,0,Mike Kennedy,0.0,0,0.0,1.0,0.0,1.0,Kent Udell,M,Celeste Maloy,F,M-F,Celeste Maloy,R,F,1.0,38.90927243229752,,,,,,,,,,Wikipedia,1.0,0.0,2.0,1.0
 2026-H-UT-04,2026,H,UT,4,0,party,4,1,R,M,0,Burgess Owens,0.0,0,0.0,0.0,0.0,0.0,Jonny Larsen,M,Mike Kennedy,M,M-M,Mike Kennedy,R,M,0.0,42.52120216050614,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
-2026-H-VA-01,2026,H,VA,1,0,party,2,1,R,M,0,Robert J. Wittman,0.0,0,3.0,0.0,1.0,0.0,Shannon Taylor,F,Rob Wittman,M,F-M,Shannon Taylor,D,F,1.0,,,,,,,,,,,Wikipedia overview,1.0,1.0,4.0,4.0
-2026-H-VA-02,2026,H,VA,2,0,party,5,1,R,F,0,Jennifer A. Kiggans,1.0,1,2.0,1.0,1.0,1.0,Elaine Luria,F,Jen Kiggans,F,F-F,Elaine Luria,D,F,1.0,,,,,,,,,,,Wikipedia;Wikipedia overview,2.0,0.0,3.0,1.0
-2026-H-VA-03,2026,H,VA,3,0,party,4,1,D,M,0,"Robert C. ""Bobby"" Scott",0.0,0,0.0,0.0,0.0,0.0,Bobby Scott,M,Edwin Rivera,M,M-M,Bobby Scott,D,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,2.0,2.0
-2026-H-VA-04,2026,H,VA,4,0,party,3,1,D,F,0,Jennifer L. McClellan,1.0,1,1.0,0.0,1.0,0.0,Jennifer McClellan,F,Robert Murray,M,F-M,Jennifer McClellan,D,F,1.0,,,,,,,,,,,Wikipedia overview,1.0,0.0,1.0,0.0
-2026-H-VA-05,2026,H,VA,5,0,party,3,1,R,M,0,John J. McGuire III,0.0,0,1.0,1.0,0.0,0.0,Tom Perriello,M,John McGuire,M,M-M,,,,,49.20724676857895,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
-2026-H-VA-06,2026,H,VA,6,0,party,2,1,R,M,0,Ben Cline,0.0,0,1.0,0.0,1.0,0.0,Beth Macy,F,Ben Cline,M,F-M,Ben Cline,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,1.0,1.0
-2026-H-VA-07,2026,H,VA,7,0,party,6,1,D,M,0,Eugene Simon Vindman,0.0,1,0.0,0.0,0.0,0.0,Eugene Vindman,M,Doug Ollivant,M,M-M,Eugene Vindman,D,M,0.0,,,,,,,,,,,Wikipedia overview,1.0,1.0,2.0,2.0
-2026-H-VA-08,2026,H,VA,8,0,party,4,1,D,M,0,"Donald S. Beyer, Jr.",0.0,0,1.0,0.0,0.0,0.0,Don Beyer,M,Tony Sabio,M,M-M,Don Beyer,D,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,3.0,3.0
-2026-H-VA-09,2026,H,VA,9,0,party,2,1,R,M,0,H. Morgan Griffith,0.0,0,1.0,0.0,1.0,0.0,Joy Powers,F,Morgan Griffith,M,F-M,Morgan Griffith,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,2.0,2.0
-2026-H-VA-10,2026,H,VA,10,0,party,3,1,D,M,0,Suhas Subramanyam,0.0,1,0.0,1.0,0.0,0.0,Suhas Subramanyam,M,Dave Beckwith,M,M-M,Suhas Subramanyam,D,M,0.0,,,,,,,,,,,Wikipedia overview,2.0,2.0,6.0,6.0
-2026-H-VA-11,2026,H,VA,11,0,party,3,1,D,M,0,James R. Walkinshaw,0.0,0,0.0,0.0,0.0,0.0,James Walkinshaw,M,Arthur Purves,M,M-M,James Walkinshaw,D,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,2.0,2.0
-2026-H-VT-00,2026,H,VT,0,0,party,6,1,D,F,0,Becca Balint,1.0,1,1.0,0.0,1.0,0.0,Becca Balint,F,Gerald Malloy,M,F-M,Becca Balint,D,F,1.0,67.87598561657168,,,,,,,,,,Wikipedia,1.0,0.0,7.0,6.0
-2026-H-WA-01,2026,H,WA,1,0,top2,2,1,D,F,0,Suzan K. DelBene,1.0,1,2.0,1.0,1.0,1.0,Suzan DelBene,F,Mary Silva,F,F-F,,,,,67.72284276004677,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
-2026-H-WA-02,2026,H,WA,2,0,top2,2,1,D,M,0,Rick Larsen,0.0,0,0.0,0.0,0.0,0.0,Rick Larsen,M,Edwin H. Feller,M,M-M,,,,,66.78835578832992,,,,,,,,,,Wikipedia,0.0,0.0,4.0,4.0
+2026-H-VA-01,2026,H,VA,1,0,party,2,1,R,M,0,Robert J. Wittman,0.0,0,3.0,0.0,1.0,0.0,Shannon Taylor,F,Rob Wittman,M,F-M,Shannon Taylor,D,F,1.0,51.46857964924879,,,,,,,,,,Wikipedia,1.0,1.0,4.0,4.0
+2026-H-VA-02,2026,H,VA,2,0,party,4,1,R,F,0,Jennifer A. Kiggans,1.0,1,2.0,1.0,1.0,1.0,Elaine Luria,F,Jen Kiggans,F,F-F,Elaine Luria,D,F,1.0,54.59659825167208,,,,,,,,,,Wikipedia,2.0,0.0,3.0,1.0
+2026-H-VA-03,2026,H,VA,3,0,party,4,1,D,M,0,"Robert C. ""Bobby"" Scott",0.0,0,0.0,0.0,0.0,0.0,Bobby Scott,M,Edwin Rivera,M,M-M,Bobby Scott,D,M,0.0,75.51593833877992,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
+2026-H-VA-04,2026,H,VA,4,0,party,3,1,D,F,0,Jennifer L. McClellan,1.0,1,1.0,0.0,1.0,0.0,Jennifer McClellan,F,Robert Murray,M,F-M,Jennifer McClellan,D,F,1.0,73.81779304296053,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
+2026-H-VA-05,2026,H,VA,5,0,party,3,1,R,M,0,John J. McGuire III,0.0,0,1.0,1.0,0.0,0.0,Tom Perriello,M,John McGuire,M,M-M,John McGuire,R,M,0.0,49.2085120467804,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-VA-06,2026,H,VA,6,0,party,2,1,R,M,0,Ben Cline,0.0,0,1.0,0.0,1.0,0.0,Beth Macy,F,Ben Cline,M,F-M,Ben Cline,R,M,0.0,44.8681446907818,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-VA-07,2026,H,VA,7,0,party,6,1,D,M,0,Eugene Simon Vindman,0.0,1,0.0,0.0,0.0,0.0,Eugene Vindman,M,Doug Ollivant,M,M-M,Eugene Vindman,D,M,0.0,61.606497627800294,,,,,,,,,,Wikipedia,1.0,1.0,2.0,2.0
+2026-H-VA-08,2026,H,VA,8,0,party,4,1,D,M,0,"Donald S. Beyer, Jr.",0.0,0,1.0,0.0,0.0,0.0,Don Beyer,M,Tony Sabio,M,M-M,Don Beyer,D,M,0.0,81.72058262648423,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-VA-09,2026,H,VA,9,0,party,2,1,R,M,0,H. Morgan Griffith,0.0,0,1.0,0.0,1.0,0.0,Joy Powers,F,Morgan Griffith,M,F-M,Morgan Griffith,R,M,0.0,34.5394880037504,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
+2026-H-VA-10,2026,H,VA,10,0,party,3,1,D,M,0,Suhas Subramanyam,0.0,1,0.0,1.0,0.0,0.0,Suhas Subramanyam,M,Dave Beckwith,M,M-M,Suhas Subramanyam,D,M,0.0,62.92603974346516,,,,,,,,,,Wikipedia,2.0,2.0,6.0,6.0
+2026-H-VA-11,2026,H,VA,11,0,party,3,1,D,M,0,James R. Walkinshaw,0.0,0,0.0,0.0,0.0,0.0,James Walkinshaw,M,Arthur Purves,M,M-M,James Walkinshaw,D,M,0.0,75.5411822546979,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
+2026-H-VT-00,2026,H,VT,0,0,party,6,1,D,F,0,Becca Balint,1.0,1,1.0,0.0,1.0,0.0,Becca Balint,F,Gerald Malloy,M,F-M,Becca Balint,D,F,1.0,67.87348550041662,,,,,,,,,,Wikipedia,1.0,0.0,7.0,6.0
+2026-H-WA-01,2026,H,WA,1,0,top2,2,1,D,F,0,Suzan K. DelBene,1.0,1,2.0,1.0,1.0,1.0,Suzan DelBene,F,Mary Silva,F,F-F,Suzan DelBene,D,F,1.0,67.72284276004677,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
+2026-H-WA-02,2026,H,WA,2,0,top2,2,1,D,M,0,Rick Larsen,0.0,0,0.0,0.0,0.0,0.0,Rick Larsen,M,Edwin H. Feller,M,M-M,Rick Larsen,D,M,0.0,66.78835578832992,,,,,,,,,,Wikipedia,0.0,0.0,4.0,4.0
 2026-H-WA-03,2026,H,WA,3,0,top2,2,1,D,F,0,Marie Gluesenkamp Perez,1.0,1,1.0,0.0,1.0,0.0,Marie Gluesenkamp Perez,F,John Braun,M,F-M,Marie Gluesenkamp Perez,D,F,1.0,54.18785007687127,,,,,,,,,,Wikipedia,4.0,3.0,5.0,4.0
-2026-H-WA-04,2026,H,WA,4,0,top2,2,0,,,1,Dan Newhouse,0.0,0,0.0,2.0,0.0,1.0,John Duresky,M,Amanda McKinney,F,M-F,,,,,46.362541095750544,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
-2026-H-WA-05,2026,H,WA,5,0,top2,2,1,R,M,0,Michael Baumgartner,0.0,1,1.0,0.0,1.0,0.0,Carmela Conroy,F,Michael Baumgartner,M,F-M,,,,,47.68582347676753,,,,,,,,,,Wikipedia,1.0,1.0,6.0,5.0
-2026-H-WA-06,2026,H,WA,6,0,top2,2,1,D,F,0,Emily Randall,1.0,1,1.0,1.0,1.0,1.0,Emily Randall,F,Teresa Fox,F,F-F,,,,,62.59602877249936,,,,,,,,,,Wikipedia,1.0,0.0,3.0,2.0
-2026-H-WA-07,2026,H,WA,7,0,top2,2,1,D,F,0,Pramila Jayapal,1.0,1,2.0,0.0,1.0,0.0,Pramila Jayapal,F,Nirav Sheth,M,F-M,,,,,87.94419506551107,,,,,,,,,,Wikipedia,1.0,0.0,2.0,1.0
-2026-H-WA-08,2026,H,WA,8,0,top2,2,1,D,F,0,Kim Schrier,1.0,1,1.0,1.0,1.0,0.0,Kim Schrier,F,Spencer Meline,M,F-M,,,,,57.295370535936755,,,,,,,,,,Wikipedia,2.0,1.0,7.0,6.0
-2026-H-WA-09,2026,H,WA,9,0,top2,2,1,D,M,0,Adam Smith,0.0,0,1.0,0.0,0.0,0.0,Adam Smith,M,Doug Basler,M,M-M,,,,,76.28947452026941,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
-2026-H-WA-10,2026,H,WA,10,0,top2,2,1,D,F,0,Marilyn Strickland,1.0,1,1.0,0.0,1.0,0.0,Marilyn Strickland,F,Chris D. Chung,M,F-M,,,,,64.41789925089175,,,,,,,,,,Wikipedia,1.0,0.0,3.0,2.0
-2026-H-WI-01,2026,H,WI,1,0,party,2,1,R,M,0,Bryan Steil,0.0,0,0.0,0.0,0.0,0.0,Mitchell Berman,M,Bryan Steil,M,M-M,Mitchell Berman,D,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,3.0,3.0
+2026-H-WA-04,2026,H,WA,4,0,top2,2,0,,,1,Dan Newhouse,0.0,0,0.0,2.0,0.0,1.0,John Duresky,M,Amanda McKinney,F,M-F,Amanda McKinney,R,F,1.0,46.362541095750544,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-WA-05,2026,H,WA,5,0,top2,2,1,R,M,0,Michael Baumgartner,0.0,1,1.0,0.0,1.0,0.0,Carmela Conroy,F,Michael Baumgartner,M,F-M,Michael Baumgartner,R,M,0.0,47.68582347676753,,,,,,,,,,Wikipedia,1.0,1.0,6.0,5.0
+2026-H-WA-06,2026,H,WA,6,0,top2,2,1,D,F,0,Emily Randall,1.0,1,1.0,1.0,1.0,1.0,Emily Randall,F,Teresa Fox,F,F-F,Emily Randall,D,F,1.0,62.59602877249936,,,,,,,,,,Wikipedia,1.0,0.0,3.0,2.0
+2026-H-WA-07,2026,H,WA,7,0,top2,2,1,D,F,0,Pramila Jayapal,1.0,1,2.0,0.0,1.0,0.0,Pramila Jayapal,F,Nirav Sheth,M,F-M,Pramila Jayapal,D,F,1.0,87.94419506551107,,,,,,,,,,Wikipedia,1.0,0.0,2.0,1.0
+2026-H-WA-08,2026,H,WA,8,0,top2,2,1,D,F,0,Kim Schrier,1.0,1,1.0,1.0,1.0,0.0,Kim Schrier,F,Spencer Meline,M,F-M,Kim Schrier,D,F,1.0,57.295370535936755,,,,,,,,,,Wikipedia,2.0,1.0,7.0,6.0
+2026-H-WA-09,2026,H,WA,9,0,top2,2,1,D,M,0,Adam Smith,0.0,0,1.0,0.0,0.0,0.0,Adam Smith,M,Doug Basler,M,M-M,Adam Smith,D,M,0.0,76.28947452026941,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-WA-10,2026,H,WA,10,0,top2,2,1,D,F,0,Marilyn Strickland,1.0,1,1.0,0.0,1.0,0.0,Marilyn Strickland,F,Chris D. Chung,M,F-M,Marilyn Strickland,D,F,1.0,64.41789925089175,,,,,,,,,,Wikipedia,1.0,0.0,3.0,2.0
+2026-H-WI-01,2026,H,WI,1,0,party,2,1,R,M,0,Bryan Steil,0.0,0,0.0,0.0,0.0,0.0,Mitchell Berman,M,Bryan Steil,M,M-M,Mitchell Berman,D,M,0.0,51.955031335452894,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
 2026-H-WI-02,2026,H,WI,2,0,party,1,1,D,M,0,Mark Pocan,0.0,0,0.0,,0.0,,Mark Pocan,M,,,D only,Mark Pocan,D,M,0.0,,,,,,,,,,,Wikipedia overview,1.0,1.0,3.0,3.0
-2026-H-WI-03,2026,H,WI,3,0,party,4,1,R,M,0,Derrick Van Orden,0.0,0,2.0,0.0,1.0,0.0,Rebecca Cooke,F,Derrick Van Orden,M,F-M,Rebecca Cooke,D,F,1.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,2.0,1.0
-2026-H-WI-04,2026,H,WI,4,0,party,3,1,D,F,0,Gwen Moore,1.0,1,2.0,1.0,1.0,0.0,Gwen Moore,F,Tim Rogers,M,F-M,Gwen Moore,D,F,1.0,,,,,,,,,,,Wikipedia overview,1.0,0.0,1.0,0.0
-2026-H-WI-05,2026,H,WI,5,0,party,2,1,R,M,0,Scott Fitzgerald,0.0,0,0.0,0.0,0.0,0.0,Andrew Beck,M,Scott Fitzgerald,M,M-M,Scott Fitzgerald,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-WI-06,2026,H,WI,6,0,party,5,1,R,M,0,Glenn Grothman,0.0,0,1.0,0.0,0.0,0.0,Brad Smith,M,Glenn Grothman,M,M-M,Glenn Grothman,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,2.0,2.0
-2026-H-WI-07,2026,H,WI,7,0,party,2,0,,,1,Thomas P. Tiffany,0.0,0,1.0,2.0,0.0,0.0,Fred Clark,M,Michael Alfonso,M,M-M,Michael Alfonso,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,5.0,5.0
-2026-H-WI-08,2026,H,WI,8,0,party,2,1,R,M,0,Tony Wied,0.0,0,1.0,0.0,0.0,0.0,Rick Crosson,M,Tony Wied,M,M-M,Tony Wied,R,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,5.0,5.0
+2026-H-WI-03,2026,H,WI,3,0,party,4,1,R,M,0,Derrick Van Orden,0.0,0,2.0,0.0,1.0,0.0,Rebecca Cooke,F,Derrick Van Orden,M,F-M,Rebecca Cooke,D,F,1.0,53.38102153694033,,,,,,,,,,Wikipedia,0.0,0.0,2.0,1.0
+2026-H-WI-04,2026,H,WI,4,0,party,3,1,D,F,0,Gwen Moore,1.0,1,2.0,1.0,1.0,0.0,Gwen Moore,F,Tim Rogers,M,F-M,Gwen Moore,D,F,1.0,82.06770746594681,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
+2026-H-WI-05,2026,H,WI,5,0,party,2,1,R,M,0,Scott Fitzgerald,0.0,0,0.0,0.0,0.0,0.0,Andrew Beck,M,Scott Fitzgerald,M,M-M,Scott Fitzgerald,R,M,0.0,40.953699077401545,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-WI-06,2026,H,WI,6,0,party,5,1,R,M,0,Glenn Grothman,0.0,0,1.0,0.0,0.0,0.0,Brad Smith,M,Glenn Grothman,M,M-M,Glenn Grothman,R,M,0.0,45.08874456112593,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
+2026-H-WI-07,2026,H,WI,7,0,party,2,0,,,1,Thomas P. Tiffany,0.0,0,1.0,2.0,0.0,0.0,Fred Clark,M,Michael Alfonso,M,M-M,Michael Alfonso,R,M,0.0,43.5807690723954,,,,,,,,,,Wikipedia,0.0,0.0,5.0,5.0
+2026-H-WI-08,2026,H,WI,8,0,party,2,1,R,M,0,Tony Wied,0.0,0,1.0,0.0,0.0,0.0,Rick Crosson,M,Tony Wied,M,M-M,Tony Wied,R,M,0.0,43.5807690723954,,,,,,,,,,Wikipedia,0.0,0.0,5.0,5.0
 2026-H-WV-01,2026,H,WV,1,0,party,3,1,R,F,0,Carol D. Miller,1.0,1,1.0,1.0,0.0,1.0,Vince George,M,Carol Miller,F,M-F,Carol Miller,R,F,1.0,40.98527196320964,,,,,,,,,,Wikipedia,1.0,0.0,2.0,1.0
 2026-H-WV-02,2026,H,WV,2,0,party,2,1,R,M,0,Riley M. Moore,0.0,0,1.0,0.0,0.0,0.0,Ace Parsi,M,Riley Moore,M,M-M,Riley Moore,R,M,0.0,40.62845042105437,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
 2026-H-WY-00,2026,H,WY,0,0,party,4,0,,,1,Harriet M. Hageman,1.0,1,2.0,1.0,1.0,0.0,Lisa F. Kinney,F,Chuck Gray,M,F-M,Chuck Gray,R,M,0.0,38.175067297874314,,,,,,,,,,Wikipedia,4.0,4.0,6.0,6.0
