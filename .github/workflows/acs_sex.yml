@@ -1,0 +1,36 @@
+name: fetch district ACS by sex
+
+# on demand: employment and education by sex for each House district (ACS 1-year, B23001 and B15002)
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  acs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: read ACS tables
+        run: python pipeline/fetch_acs_sex.py
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/static/acs_sex_cd.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "District ACS by sex"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
