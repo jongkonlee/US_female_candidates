@@ -3,6 +3,11 @@ name: fetch district ACS by sex
 # on demand: employment and education by sex for each House district (ACS 1-year, B23001 and B15002)
 on:
   workflow_dispatch:
+    inputs:
+      probe:
+        description: "only print what the source answers"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,6 +30,7 @@ jobs:
       - name: read ACS tables
         env:
           CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
+          ACS_PROBE: ${{ inputs.probe && '1' || '' }}
         run: python pipeline/fetch_acs_sex.py
       - name: commit
         run: |

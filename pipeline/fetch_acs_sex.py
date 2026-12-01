@@ -124,7 +124,27 @@ def pick(lab, test):
     return [v for v, p in lab.items() if test(p)]
 
 
+def probe():
+    """print what Census Reporter answers for a few releases and request forms (to see which releases it serves)"""
+    import urllib.request
+    tests = [f"https://api.censusreporter.org/1.0/data/show/{r}?table_ids=B15002&geo_ids={g}"
+             for r in ("latest", "acs2023_1yr", "acs2021_1yr", "acs2019_1yr", "acs2017_1yr", "acs2015_1yr", "acs2013_1yr", "acs2011_1yr", "acs2009_1yr")
+             for g in ("500|01000US", "50000US0101")]
+    tests += ["https://api.censusreporter.org/1.0/data/show/latest?table_ids=B15002&geo_ids=04000US01",
+              "https://api.censusreporter.org/1.0/table/B15002"]
+    for u in tests:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": collect.UA}), timeout=60) as r:
+                body = r.read()
+                print("OK", r.status, u, body[:160], flush=True)
+        except Exception as e:  # noqa: BLE001
+            print("FAIL", u, type(e).__name__, str(e)[:120], flush=True)
+
+
 def main():
+    if os.environ.get("ACS_PROBE"):
+        probe()
+        return
     out = []
     for congress, y in YEARS.items():
         e, le = table(y, "B23001")
