@@ -23,6 +23,8 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: read ACS tables
+        env:
+          CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
         run: python pipeline/fetch_acs_sex.py
       - name: commit
         run: |

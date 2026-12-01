@@ -3,8 +3,10 @@ estimates, for the ACS year each Congress's district file uses (data/static/dist
 112 = 2011, ... 118 = 2023, 119 = 2024; the ACS reports districts as drawn for that Congress).
 
 Tables: B23001 (sex by age by employment status, population 16+) and B15002 (sex by educational attainment, population
-25+), read through the Census Bureau's public API without a key (two tables x nine years). Runs in GitHub Actions
-(workflow 'fetch district ACS by sex'), because the workspace cannot reach census.gov.
+25+). The Census Bureau's API now asks for a key, so: with CENSUS_API_KEY set (a repository secret the owner adds;
+this code never prints it) the tables come from api.census.gov; otherwise from Census Reporter's public API
+(api.censusreporter.org, which serves the same ACS tables by release, e.g. acs2017_1yr). Runs in GitHub Actions
+(workflow 'fetch district ACS by sex'), because the workspace cannot reach these sites.
 
 Output: data/static/acs_sex_cd.csv, one row per district and Congress:
   congress, acs_year, state, district (0 = at-large), key ('ST-N', as in the district files),
@@ -40,7 +42,7 @@ def jget(url):
     try:
         return json.loads(data.decode("utf-8"))
     except json.JSONDecodeError:
-        raise SystemExit(f"not JSON from {url} (final {final}, {ctype}): {data[:400]!r}")
+        raise SystemExit(f"not JSON from {url.split('&key=')[0]} (final {final}, {ctype}): {data[:300]!r}")
 
 
 def labels(y, table):
@@ -55,13 +57,60 @@ def labels(y, table):
     return out
 
 
+CR = "https://api.censusreporter.org/1.0/data/show/acs{y}_1yr"
+
+
+def cr_labels(meta):
+    """Census Reporter column metadata (name + indent) -> label parts as in the Census API"""
+    out, stack = {}, []
+    for col, m in meta["columns"].items():
+        lvl = int(m.get("indent") or 0)
+        stack = stack[:lvl] + [str(m["name"]).strip().rstrip(":").strip()]
+        out[col] = list(stack)
+    return out
+
+
+def cr_rows(got, tbl):
+    rows = {}
+    for gid, v in got["data"].items():
+        if not gid.startswith("50000US") or len(gid) != 11:
+            continue
+        rows[(gid[7:9], gid[9:11])] = v[tbl]["estimate"]
+    df = pd.DataFrame.from_dict(rows, orient="index")
+    df.index = pd.MultiIndex.from_tuples(df.index, names=["state", "congressional district"])
+    return df
+
+
+def table_cr(y, tbl):
+    """all districts in one call; if refused (too many geographies), state by state"""
+    try:
+        got = jget(f"{CR.format(y=y)}?table_ids={tbl}&geo_ids=500|01000US")
+        if "error" in got:
+            raise SystemExit(got["error"])
+        return cr_rows(got, tbl), cr_labels(got["tables"][tbl])
+    except SystemExit as e:
+        print(y, tbl, "one call refused:", str(e)[:200], "- state by state", flush=True)
+    parts, lab = [], None
+    for fips in sorted(FIPS):
+        got = jget(f"{CR.format(y=y)}?table_ids={tbl}&geo_ids=500|04000US{fips}")
+        if "error" in got:
+            raise SystemExit(f"{y} {tbl} {fips}: {got['error']}")
+        lab = lab or cr_labels(got["tables"][tbl])
+        parts.append(cr_rows(got, tbl))
+        time.sleep(0.3)
+    return pd.concat(parts), lab
+
+
 def table(y, tbl):
+    if not os.environ.get("CENSUS_API_KEY"):
+        rows, lab = table_cr(y, tbl)
+        return rows.apply(pd.to_numeric, errors="coerce"), lab
     lab = labels(y, tbl)
     cols = sorted(lab)
     rows = None
     for i in range(0, len(cols), 45):  # the API takes up to 50 variables a call
         part = cols[i:i + 45]
-        q = urllib.parse.urlencode({"get": ",".join(part), "for": "congressional district:*", "in": "state:*"})
+        q = urllib.parse.urlencode({"get": ",".join(part), "for": "congressional district:*", "in": "state:*", "key": os.environ["CENSUS_API_KEY"]})
         got = jget(f"{API.format(y=y)}?{q}")
         df = pd.DataFrame(got[1:], columns=got[0])
         df = df.set_index(["state", "congressional district"])
