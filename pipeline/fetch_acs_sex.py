@@ -36,8 +36,11 @@ BA = ("Bachelor's degree", "Master's degree", "Professional school degree", "Doc
 
 
 def jget(url):
-    data, _, _ = collect.get(url, accept="application/json")
-    return json.loads(data.decode("utf-8"))
+    data, final, ctype = collect.get(url, accept="application/json")
+    try:
+        return json.loads(data.decode("utf-8"))
+    except json.JSONDecodeError:
+        raise SystemExit(f"not JSON from {url} (final {final}, {ctype}): {data[:400]!r}")
 
 
 def labels(y, table):
