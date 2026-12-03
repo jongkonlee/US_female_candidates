@@ -8738,7 +8738,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2026-H-NY-08,2026,H,NY,8,0,party,2,1,D,M,0,Hakeem S. Jeffries,0.0,0,0.0,0.0,0.0,0.0,Hakeem Jeffries,M,Lewis Mizrahi,M,M-M,Hakeem Jeffries,D,M,0.0,,,,,,,,,,,Wikipedia;Wikipedia overview,0.0,0.0,0.0,0.0
 2026-H-NY-09,2026,H,NY,9,0,party,2,1,D,F,0,Yvette D. Clarke,1.0,1,1.0,0.0,1.0,0.0,Yvette Clarke,F,Joel Anabilah-Azumah,M,F-M,Yvette Clarke,D,F,1.0,,,,,,,,,,,Wikipedia;Wikipedia overview,1.0,0.0,1.0,0.0
 2026-H-NY-10,2026,H,NY,10,0,party,2,1,D,M,0,Daniel S. Goldman,0.0,0,0.0,1.0,0.0,1.0,Brad Lander,M,Jennifer Moore,F,M-F,,,,,,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
-2026-H-NY-11,2026,H,NY,11,0,party,2,1,R,F,0,Nicole Malliotakis,1.0,1,1.0,1.0,0.0,1.0,Michael DeCillis,M,Nicole Malliotakis,F,M-F,,,,,,,,,,,,,,,Wikipedia;Wikipedia overview,2.0,1.0,5.0,4.0
+2026-H-NY-11,2026,H,NY,11,0,party,2,1,R,F,0,Nicole Malliotakis,1.0,1,1.0,1.0,0.0,1.0,Michael DeCillis,M,Nicole Malliotakis,F,M-F,,,,,44.34997681249034,,,,,,,,,,Wikipedia,2.0,1.0,5.0,4.0
 2026-H-NY-12,2026,H,NY,12,0,party,4,0,,,1,Jerrold Nadler,0.0,0,2.0,1.0,0.0,1.0,Micah Lasher,M,Caroline Shinkle,F,M-F,Micah Lasher,D,M,0.0,,,,,,,,,,,Wikipedia;Wikipedia overview,0.0,0.0,0.0,0.0
 2026-H-NY-13,2026,H,NY,13,0,party,2,1,D,M,0,Adriano Espaillat,0.0,0,1.0,0.0,1.0,0.0,Darializa Avila Chevalier,F,Jomo Williams,M,F-M,,,,,,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
 2026-H-NY-14,2026,H,NY,14,0,party,2,1,D,F,0,Alexandria Ocasio-Cortez,1.0,1,1.0,0.0,1.0,0.0,Alexandria Ocasio-Cortez,F,Diamant Hysenaj,M,F-M,,,,,,,,,,,,,,,Wikipedia,1.0,0.0,2.0,1.0
@@ -8917,12 +8917,12 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2026-S-NM-00,2026,S,NM,0,0,party,2,1,D,M,0,Martin Heinrich;Ben Ray Luján,0.0,0,0.0,0.0,0.0,0.0,Ben Ray Luján,M,Larry Marker,M,M-M,Ben Ray Luján,D,M,0.0,63.26725250008269,,,,,,,,,,Wikipedia,,,,
 2026-S-OH-00-sp,2026,S,OH,0,1,party,4,1,R,M,0,Bernie Moreno;Jon Husted,0.0,0,0.0,0.0,0.0,0.0,Sherrod Brown,M,Jon Husted,M,M-M,Sherrod Brown,D,M,0.0,52.7103906965486,,,,,,,,,,Wikipedia,,,,
 2026-S-OK-00,2026,S,OK,0,0,party,5,0,,,1,James Lankford;Alan Armstrong,0.0,0,1.0,0.0,1.0,0.0,N'Kiyla Jasmine Thomas,F,Kevin Hern,M,F-M,Kevin Hern,R,M,0.0,40.71978224576656,,,,,,,,,,Wikipedia,,,,
-2026-S-OR-00,2026,S,OR,0,0,party,4,1,D,M,0,Jeff Merkley;Ron Wyden,0.0,0,0.0,2.0,0.0,0.0,Jeff Merkley,M,David Brock Smith,M,M-M,Jeff Merkley,D,M,0.0,60.17085580048593,,,,,,,,,,Wikipedia,,,,
+2026-S-OR-00,2026,S,OR,0,0,party,4,1,D,M,0,Jeff Merkley;Ron Wyden,0.0,0,0.0,2.0,0.0,0.0,Jeff Merkley,M,David Brock Smith,M,M-M,Jeff Merkley,D,M,0.0,60.1645922458741,,,,,,,,,,Wikipedia,,,,
 2026-S-RI-00,2026,S,RI,0,0,party,3,1,D,M,0,Sheldon Whitehouse;Jack Reed,0.0,0,0.0,0.0,0.0,0.0,Jack Reed,M,Raymond McKay,M,M-M,Jack Reed,D,M,0.0,69.53513632188026,,,,,,,,,,Wikipedia,,,,
 2026-S-SC-00,2026,S,SC,0,0,party,4,1,R,M,0,Tim Scott;Darline Graham,1.0,1,1.0,1.0,1.0,0.0,Annie Andrews,F,Darline Graham,F,F-F,Annie Andrews,D,F,1.0,52.29962849265001,,,,,,,,,,Wikipedia,,,,
 2026-S-SC-00-sp,2026,S,SC,0,1,party,0,1,R,F,0,Tim Scott;Darline Graham,1.0,1,,2.0,,1.0,,,,,,,,,,,,,,,,,,,,,,,,
 2026-S-SD-00,2026,S,SD,0,0,party,2,1,R,M,0,John Thune;Mike Rounds,0.0,0,,0.0,,0.0,,,Mike Rounds,M,R only,Mike Rounds,R,M,0.0,,,,,,,,,,,Wikipedia,,,,
-2026-S-TN-00,2026,S,TN,0,0,party,10,1,R,M,0,Marsha Blackburn;Bill Hagerty,1.0,1,4.0,0.0,1.0,0.0,Marquita Bradshaw,F,Bill Hagerty,M,F-M,Bill Hagerty,R,M,0.0,43.79231859228502,,,,,,,,,,Wikipedia,,,,
+2026-S-TN-00,2026,S,TN,0,0,party,10,1,R,M,0,Marsha Blackburn;Bill Hagerty,1.0,1,4.0,0.0,1.0,0.0,Marquita Bradshaw,F,Bill Hagerty,M,F-M,Bill Hagerty,R,M,0.0,43.80024307644177,,,,,,,,,,Wikipedia,,,,
 2026-S-TX-00,2026,S,TX,0,0,party,3,1,R,M,0,John Cornyn;Ted Cruz,0.0,1,1.0,2.0,0.0,0.0,James Talarico,M,Ken Paxton,M,M-M,James Talarico,D,M,0.0,56.168295767362935,,,,,,,,,,Wikipedia,,,,
 2026-S-VA-00,2026,S,VA,0,0,party,2,1,D,M,0,Mark R. Warner;Tim Kaine,0.0,0,0.0,1.0,0.0,0.0,Mark Warner,M,Bert Mizusawa,M,M-M,Mark Warner,D,M,0.0,61.76566594853716,,,,,,,,,,Wikipedia,,,,
 2026-S-WV-00,2026,S,WV,0,0,party,3,1,R,F,0,Shelley Moore Capito;James C. Justice,1.0,1,1.0,2.0,1.0,1.0,Rachel Fetty Anderson,F,Shelley Moore Capito,F,F-F,Shelley Moore Capito,R,F,1.0,39.42891914228886,,,,,,,,,,Wikipedia,,,,
