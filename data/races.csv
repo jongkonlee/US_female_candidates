@@ -162,9 +162,9 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1990-H-LA-03,1990,H,LA,3,0,jungle,3,1,D,M,0,William Tauzin,0.0,0,0.0,,0.0,,Wilbert Tauzin,M,,,D only,Wilbert Tauzin,D,M,0.0,,44.28,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
 1990-H-LA-04,1990,H,LA,4,0,jungle,2,1,R,M,0,James McCrery,0.0,0,0.0,0.0,0.0,0.0,Foster L Campbell,M,Jim Mccrery,M,M-M,Jim Mccrery,R,M,0.0,45.3,40.79,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
 1990-H-LA-05,1990,H,LA,5,0,jungle,4,1,D,M,0,Thomas Huckaby,0.0,0,0.0,0.0,0.0,0.0,Jerry Huckaby,M,Bradley T Roark,M,M-M,Jerry Huckaby,D,M,0.0,88.68832731648615,36.59,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-1990-H-LA-06,1990,H,LA,6,0,jungle,1,0,,,1,Richard Baker,0.0,0,,0.0,,0.0,,,Richard Baker,M,R only,Richard Baker,R,M,0.0,,39.48,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1990-H-LA-06,1990,H,LA,6,0,jungle,1,1,R,M,0,Richard Baker,0.0,0,,0.0,,0.0,,,Richard Baker,M,R only,Richard Baker,R,M,0.0,,39.48,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1990-H-LA-07,1990,H,LA,7,0,jungle,3,1,D,M,0,James Hayes,0.0,0,0.0,0.0,0.0,0.0,James A Hayes,M,David Thibodaux,M,M-M,James A Hayes,D,M,0.0,60.16684045881126,49.84,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-1990-H-LA-08,1990,H,LA,8,0,jungle,3,0,,,1,Clyde Holloway,0.0,1,0.0,0.0,0.0,0.0,Cleo Fields,M,Clyde Holloway,M,M-M,Clyde Holloway,R,M,0.0,34.41860465116279,53.73,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
+1990-H-LA-08,1990,H,LA,8,0,jungle,3,1,R,M,0,Clyde Holloway,0.0,1,0.0,0.0,0.0,0.0,Cleo Fields,M,Clyde Holloway,M,M-M,Clyde Holloway,R,M,0.0,34.41860465116279,53.73,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
 1990-H-MA-01,1990,H,MA,1,0,party,2,1,R,M,0,Silvio Conte,0.0,0,0.0,0.0,0.0,0.0,John R Arden,M,Silvio O Conte,M,M-M,Silvio O Conte,R,M,0.0,22.438374348499426,58.3,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1990-H-MA-02,1990,H,MA,2,0,party,1,1,D,M,0,Richard E. Neal,0.0,0,0.0,,0.0,,Richard E Neal,M,,,D only,Richard E Neal,D,M,0.0,,52.67,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1990-H-MA-03,1990,H,MA,3,0,party,1,1,D,M,0,Joseph Early,0.0,0,0.0,,0.0,,Joseph D Early,M,,,D only,Joseph D Early,D,M,0.0,,49.48,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
@@ -362,7 +362,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1990-H-SC-05,1990,H,SC,5,0,party,1,1,D,M,0,John Spratt,0.0,0,0.0,,0.0,,John Spratt,M,,,D only,John Spratt,D,M,0.0,,40.19,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1990-H-SC-06,1990,H,SC,6,0,party,1,1,D,M,0,Robert Tallon,0.0,0,0.0,,0.0,,Robert M Tallon,M,,,D only,Robert M Tallon,D,M,0.0,,44.02,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1990-H-SD-00,1990,H,SD,0,0,party,2,1,D,M,0,,,0,0.0,0.0,0.0,0.0,Tim Johnson,M,Don Frankenfeld,M,M-M,Tim Johnson,D,M,0.0,67.55357600914115,46.81,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1990-H-TN-01,1990,H,TN,1,0,party,1,0,,,1,James Quillen,0.0,0,,0.0,,0.0,,,James H Quillen,M,R only,James H Quillen,R,M,0.0,,31.67,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1990-H-TN-01,1990,H,TN,1,0,party,1,1,R,M,0,James Quillen,0.0,0,,0.0,,0.0,,,James H Quillen,M,R only,James H Quillen,R,M,0.0,,31.67,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1990-H-TN-02,1990,H,TN,2,0,party,2,1,R,M,0,"John J. Duncan, Jr.",0.0,0,,0.0,,0.0,,,John J Jr Duncan,M,R only,John J Jr Duncan,R,M,0.0,,35.84,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1990-H-TN-03,1990,H,TN,3,0,party,4,1,D,F,0,Marilyn Lloyd,1.0,1,1.0,0.0,1.0,0.0,Marilyn Lloyd,F,Grady L Rhoden,M,F-M,Marilyn Lloyd,D,F,1.0,57.401435556017894,37.68,,,,,,,,,MEDSL,1.0,0.0,1.0,0.0
 1990-H-TN-04,1990,H,TN,4,0,party,3,1,D,M,0,Jim Cooper,0.0,0,0.0,0.0,0.0,0.0,Jim Cooper,M,Claiborne Sanders,M,M-M,Jim Cooper,D,M,0.0,69.47633716045925,42.23,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
@@ -480,7 +480,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1992-H-AR-01,1992,H,AR,1,0,party,2,1,D,M,0,William Alexander,0.0,0,1.0,0.0,1.0,0.0,Blanche Lincoln,F,Terry Hayes,M,F-M,Blanche Lincoln,D,F,1.0,69.82948603018079,64.9,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-AR-02,1992,H,AR,2,0,party,2,1,D,M,0,Raymond Thornton,0.0,0,0.0,0.0,0.0,0.0,Ray Thornton,M,Dennis Scott,M,M-M,Ray Thornton,D,M,0.0,74.1638107637227,60.57,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-AR-03,1992,H,AR,3,0,party,3,0,,,1,John Hammerschmidt,0.0,0,0.0,0.0,0.0,0.0,John Vanwinkle,M,Tim Hutchinson,M,M-M,Tim Hutchinson,R,M,0.0,48.45312050026741,50.41,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1992-H-AR-04,1992,H,AR,4,0,party,2,0,,,1,Beryl Anthony,0.0,0,0.0,0.0,0.0,0.0,W J Mccuen,M,Jay Dickey,M,M-M,Jay Dickey,R,M,0.0,47.663330662677666,64.57,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1992-H-AR-04,1992,H,AR,4,0,party,2,1,D,M,0,Beryl Anthony,0.0,0,0.0,0.0,0.0,0.0,W J Mccuen,M,Jay Dickey,M,M-M,Jay Dickey,R,M,0.0,47.663330662677666,64.57,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-AZ-01,1992,H,AZ,1,0,party,3,1,R,M,0,John Rhodes,0.0,0,0.0,0.0,0.0,0.0,Sam Coopersmith,M,John J Rhodes,M,M-M,Sam Coopersmith,D,M,0.0,53.49980354277856,45.48,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-AZ-02,1992,H,AZ,2,0,party,3,1,D,M,0,Ed Pastor,0.0,0,0.0,0.0,0.0,0.0,Ed Pastor,M,Don Shooter,M,M-M,Ed Pastor,D,M,0.0,68.732853353543,64.11,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-AZ-03,1992,H,AZ,3,0,party,3,1,R,M,0,Robert Stump,0.0,0,0.0,1.0,0.0,0.0,Roger Hartstone,M,Bob Stump,M,M-M,Bob Stump,R,M,0.0,35.85671844221268,43.93,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
@@ -603,7 +603,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1992-H-IL-06,1992,H,IL,6,0,party,2,1,R,M,0,Henry Hyde,0.0,0,0.0,0.0,0.0,0.0,Barry W Watkins,M,Henry J Hyde,M,M-M,Henry J Hyde,R,M,0.0,34.49424374751886,41.5,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-IL-07,1992,H,IL,7,0,party,4,1,D,F,0,Cardiss Collins,1.0,0,1.0,0.0,1.0,0.0,Cardiss Collins,F,Norman G. Boccio,M,F-M,Cardiss Collins,D,F,1.0,83.7979070119226,83.88,,,,,,,,,MEDSL,1.0,0.0,1.0,0.0
 1992-H-IL-08,1992,H,IL,8,0,party,3,1,R,M,0,Daniel Rostenkowski,0.0,0,1.0,0.0,1.0,0.0,Sheila A. Smith,F,Philip M Crane,M,F-M,Philip M Crane,R,M,0.0,42.048180161007565,39.13,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1992-H-IL-09,1992,H,IL,9,0,party,3,0,,,1,Sidney Yates,0.0,0,0.0,0.0,0.0,0.0,Sidney Yates,M,Herbert Sohn,M,M-M,Sidney Yates,D,M,0.0,71.55931875872851,69.42,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1992-H-IL-09,1992,H,IL,9,0,party,3,1,D,M,0,Sidney Yates,0.0,0,0.0,0.0,0.0,0.0,Sidney Yates,M,Herbert Sohn,M,M-M,Sidney Yates,D,M,0.0,71.55931875872851,69.42,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-IL-10,1992,H,IL,10,0,party,2,1,R,M,0,John Porter,0.0,0,0.0,2.0,0.0,0.0,Michael J. Kennedy,M,John Porter,M,M-M,John Porter,R,M,0.0,35.49017163279724,49.04,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1992-H-IL-11,1992,H,IL,11,0,party,2,1,D,M,0,Frank Annunzio,0.0,0,0.0,0.0,0.0,0.0,George Sangmeister,M,Robert T Herbolsheimer,M,M-M,George Sangmeister,D,M,0.0,55.65824038939843,54.62,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-IL-12,1992,H,IL,12,0,party,2,1,D,M,0,Philip Crane,0.0,0,0.0,0.0,0.0,0.0,Jerry Costello,M,Mike Starr,M,M-M,Jerry Costello,D,M,0.0,71.24456996669157,65.49,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
@@ -636,12 +636,12 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1992-H-KY-05,1992,H,KY,5,0,party,2,1,R,M,0,Harold Rogers,0.0,0,1.0,0.0,0.0,0.0,John D Hays,M,Harold Rogers,M,M-M,Harold Rogers,R,M,0.0,45.38066014264389,53.35,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-KY-06,1992,H,KY,6,0,party,2,0,,,1,Larry Hopkins,0.0,0,0.0,0.0,0.0,0.0,Scott Baesler,M,Charles W Ellinger,M,M-M,Scott Baesler,D,M,0.0,60.69623907371022,49.17,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-LA-01,1992,H,LA,1,0,jungle,6,1,R,M,0,Robert Livingston,0.0,0,,2.0,,0.0,,,Bob Livingston,M,R only,Bob Livingston,R,M,0.0,,35.86,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-1992-H-LA-02,1992,H,LA,2,0,jungle,3,0,,,1,William Jefferson,0.0,0,1.0,,0.0,,William J Jefferson,M,,,D only,William J Jefferson,D,M,0.0,,26.24,,,,,,,,,Wikipedia overview,1.0,1.0,1.0,1.0
+1992-H-LA-02,1992,H,LA,2,0,jungle,3,1,D,M,0,William Jefferson,0.0,0,1.0,,0.0,,William J Jefferson,M,,,D only,William J Jefferson,D,M,0.0,,26.24,,,,,,,,,Wikipedia overview,1.0,1.0,1.0,1.0
 1992-H-LA-03,1992,H,LA,3,0,jungle,2,1,D,M,0,William Tauzin,0.0,0,0.0,0.0,0.0,0.0,W J Tauzin,M,Paul O Boynton,M,M-M,W J Tauzin,D,M,0.0,81.7,52.13,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
 1992-H-LA-04,1992,H,LA,4,0,jungle,2,0,,,1,James McCrery,0.0,0,1.0,0.0,0.0,0.0,Cleo Fields,M,,,D only,Cleo Fields,D,M,0.0,,73.45,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-LA-05,1992,H,LA,5,0,jungle,2,1,D,M,0,Thomas Huckaby,0.0,0,0.0,0.0,0.0,0.0,Jerry Huckaby,M,Jim Mccrery,M,M-M,Jim Mccrery,R,M,0.0,36.981279251170044,42.78,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-LA-06,1992,H,LA,6,0,jungle,2,1,R,M,0,Richard Baker,0.0,0,0.0,0.0,0.0,0.0,,,Richard H Baker,M,R only,Richard H Baker,R,M,0.0,,40.38,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1992-H-LA-07,1992,H,LA,7,0,jungle,3,0,,,1,James Hayes,0.0,0,0.0,0.0,0.0,0.0,James A Hayes,M,Fredric Hayes,M,M-M,James A Hayes,D,M,0.0,77.90821771611526,55.17,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
+1992-H-LA-07,1992,H,LA,7,0,jungle,3,1,D,M,0,James Hayes,0.0,0,0.0,0.0,0.0,0.0,James A Hayes,M,Fredric Hayes,M,M-M,James A Hayes,D,M,0.0,77.90821771611526,55.17,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
 1992-H-MA-01,1992,H,MA,1,0,party,5,1,D,M,0,John W. Olver,0.0,0,0.0,0.0,0.0,0.0,John Oliver,M,Patrick Larkin,M,M-M,John Oliver,D,M,0.0,54.26335097256878,64.33,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-MA-02,1992,H,MA,2,0,party,3,1,D,M,0,Richard E. Neal,0.0,0,1.0,0.0,0.0,0.0,Richard E Neal,M,Anthony W Ravosa,M,M-M,Richard E Neal,D,M,0.0,63.0811018701024,61.49,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-MA-03,1992,H,MA,3,0,party,4,1,D,M,0,Joseph Early,0.0,0,0.0,1.0,0.0,0.0,Joseph D Early,M,Peter Blute,M,M-M,Peter Blute,R,M,0.0,46.784991500040476,59.2,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
@@ -881,7 +881,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1992-H-VA-09,1992,H,VA,9,0,party,2,1,D,M,0,Frederick Boucher,0.0,0,0.0,0.0,0.0,0.0,Fredrick C Boucher,M,L Garrett Weddle,M,M-M,Fredrick C Boucher,D,M,0.0,63.087343623532085,51.41,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-VA-10,1992,H,VA,10,0,party,3,1,R,M,0,Frank R. Wolf,0.0,0,0.0,0.0,0.0,0.0,Raymond Vickery,M,Frank Wolf,M,M-M,Frank Wolf,R,M,0.0,34.40471109577472,40.01,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-VA-11,1992,H,VA,11,0,party,4,0,,,1,,,0,1.0,0.0,1.0,0.0,Leslie Byrne,F,Henry Butler,M,F-M,Leslie Byrne,D,F,1.0,52.54336350792256,49.71,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1992-H-VT-00,1992,H,VT,0,0,party,6,0,,,1,Bernard Sanders,0.0,0,0.0,0.0,0.0,0.0,Lewis Young,M,Timothy Philbin,M,M-M,Bernie Sanders,O,,,20.405751969225133,60.25,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
+1992-H-VT-00,1992,H,VT,0,0,party,6,1,O,,0,Bernard Sanders,0.0,0,0.0,0.0,0.0,0.0,Lewis Young,M,Timothy Philbin,M,M-M,Bernie Sanders,O,,,20.405751969225133,60.25,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1992-H-WA-01,1992,H,WA,1,0,blanket,4,0,,,1,John Miller,0.0,0,1.0,0.0,1.0,0.0,Maria Cantwell,F,Gary Nelson,M,F-M,Maria Cantwell,D,F,1.0,56.65046566771079,55.95,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1992-H-WA-02,1992,H,WA,2,0,blanket,4,1,D,M,0,Allan Swift,0.0,0,0.0,0.0,0.0,0.0,Al Swift,M,Jack Metcalf,M,M-M,Al Swift,D,M,0.0,55.370949237650265,55.44,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1992-H-WA-03,1992,H,WA,3,0,blanket,2,1,D,F,0,Jolene Unsoeld,1.0,0,1.0,0.0,1.0,0.0,Jolene Unsoeld,F,Pat Fiske,M,F-M,Jolene Unsoeld,D,F,1.0,55.97260629455126,55.9,,,,,,,,,MEDSL,1.0,0.0,1.0,0.0
@@ -953,7 +953,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1994-H-AR-03,1994,H,AR,3,0,party,2,1,R,M,0,Tim Hutchinson,0.0,0,1.0,0.0,1.0,0.0,Berta L Seitz,F,Tim Hutchinson,M,F-M,Tim Hutchinson,R,M,0.0,32.284031447754884,50.41,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-AR-04,1994,H,AR,4,0,party,2,1,R,M,0,Jay Dickey,0.0,0,0.0,0.0,0.0,0.0,Jay Bradford,M,Jay Dickey,M,M-M,Jay Dickey,R,M,0.0,48.19384147027642,64.57,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-AZ-01,1994,H,AZ,1,0,party,3,1,R,M,0,Samuel Coppersmith,0.0,0,0.0,3.0,0.0,0.0,Chuck Blanchard,M,Matt Salmon,M,M-M,Matt Salmon,R,M,0.0,41.06770091349425,45.48,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1994-H-AZ-02,1994,H,AZ,2,0,party,3,0,,,1,Ed Pastor,0.0,0,0.0,0.0,0.0,0.0,Ed Pastor,M,Robert Macdonald,M,M-M,Ed Pastor,D,M,0.0,65.61654750172981,64.11,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1994-H-AZ-02,1994,H,AZ,2,0,party,3,1,D,M,0,Ed Pastor,0.0,0,0.0,0.0,0.0,0.0,Ed Pastor,M,Robert Macdonald,M,M-M,Ed Pastor,D,M,0.0,65.61654750172981,64.11,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-AZ-03,1994,H,AZ,3,0,party,2,1,R,M,0,Robert Stump,0.0,0,0.0,0.0,0.0,0.0,Howard Sprague,M,Bob Stump,M,M-M,Bob Stump,R,M,0.0,29.87387561193238,43.93,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-AZ-04,1994,H,AZ,4,0,party,3,0,,,1,Jon Kyl,0.0,0,1.0,1.0,1.0,0.0,Carol Cure,F,John Shadegg,M,F-M,John Shadegg,R,M,0.0,37.41004107811277,42.23,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-AZ-05,1994,H,AZ,5,0,party,3,1,R,M,0,James Kolbe,0.0,0,0.0,0.0,0.0,0.0,Gary Auerbach,M,Jim Kolbe,M,M-M,Jim Kolbe,R,M,0.0,29.789152383188544,52.65,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
@@ -991,7 +991,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1994-H-CA-31,1994,H,CA,31,0,party,2,1,D,M,0,Matthew Martínez,0.0,0,1.0,0.0,0.0,0.0,Matthew Martinez,M,John Flores,M,M-M,Matthew Martinez,D,M,0.0,59.13510477728246,61.54,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-CA-32,1994,H,CA,32,0,party,3,1,D,M,0,Julian Dixon,0.0,0,0.0,0.0,0.0,0.0,Julian Dixon,M,Ernie Farhat,M,M-M,Julian Dixon,D,M,0.0,81.54017652882112,86.04,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-CA-33,1994,H,CA,33,0,party,2,1,D,F,0,Lucille Roybal-Allard,1.0,1,1.0,,1.0,,Lucille Roybal-Allard,F,,,D only,Lucille Roybal-Allard,D,F,1.0,,72.74,,,,,,,,,MEDSL,1.0,0.0,1.0,0.0
-1994-H-CA-34,1994,H,CA,34,0,party,3,0,,,1,Esteban Torres,0.0,0,0.0,0.0,0.0,0.0,Esteban Torres,M,Albert J Nunez,M,M-M,Esteban Torres,D,M,0.0,64.38621596878417,62.08,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1994-H-CA-34,1994,H,CA,34,0,party,3,1,D,M,0,Esteban Torres,0.0,0,0.0,0.0,0.0,0.0,Esteban Torres,M,Albert J Nunez,M,M-M,Esteban Torres,D,M,0.0,64.38621596878417,62.08,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-CA-35,1994,H,CA,35,0,party,2,1,D,F,0,Maxine Waters,1.0,1,1.0,0.0,1.0,0.0,Maxine Waters,F,Nate Truman,M,F-M,Maxine Waters,D,F,1.0,78.12745307928353,85.75,,,,,,,,,MEDSL,1.0,0.0,1.0,0.0
 1994-H-CA-36,1994,H,CA,36,0,party,4,1,D,F,0,Jane Harman,1.0,1,1.0,1.0,1.0,1.0,Jane Harman,F,Susan Brooks,F,F-F,Jane Harman,D,F,1.0,50.21703569863043,53.72,,,,,,,,,MEDSL,1.0,0.0,2.0,1.0
 1994-H-CA-37,1994,H,CA,37,0,party,2,1,D,M,0,Walter Tucker,0.0,0,0.0,,0.0,,Walter R Tucker,M,,,D only,Walter R Tucker,D,M,0.0,,82.43,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
@@ -1055,7 +1055,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1994-H-GA-07,1994,H,GA,7,0,party,2,1,D,M,0,George Darden,0.0,0,0.0,1.0,0.0,0.0,George Darden,M,Bob Barr,M,M-M,Bob Barr,R,M,0.0,48.07385440423191,45.28,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-GA-08,1994,H,GA,8,0,party,2,0,,,1,James Rowland,0.0,0,0.0,0.0,0.0,0.0,Craig Mathis,M,Saxby Chambliss,M,M-M,Saxby Chambliss,R,M,0.0,37.34851292666382,46.99,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-GA-09,1994,H,GA,9,0,party,2,1,D,M,0,Nathan Deal,0.0,0,0.0,1.0,0.0,0.0,Nathan Deal,M,Robert Castello,M,M-M,Nathan Deal,D,M,0.0,57.891349030450655,41.96,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1994-H-GA-10,1994,H,GA,10,0,party,2,0,,,1,Clete Johnson,0.0,0,0.0,0.0,0.0,0.0,Don Johnson,M,Charlie Norwood,M,M-M,Charlie Norwood,R,M,0.0,34.75568772022731,45.98,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1994-H-GA-10,1994,H,GA,10,0,party,2,1,D,M,0,Clete Johnson,0.0,0,0.0,0.0,0.0,0.0,Don Johnson,M,Charlie Norwood,M,M-M,Charlie Norwood,R,M,0.0,34.75568772022731,45.98,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-GA-11,1994,H,GA,11,0,party,2,1,D,F,0,Cynthia McKinney,1.0,1,1.0,1.0,1.0,0.0,Cynthia Mckinney,F,Woodrow Lovett,M,F-M,Cynthia Mckinney,D,F,1.0,65.59540942131943,71.2,,,,,,,,,MEDSL,1.0,0.0,1.0,0.0
 1994-H-HI-01,1994,H,HI,1,0,party,4,1,D,M,0,Neil Abercrombie,0.0,0,0.0,1.0,0.0,0.0,Neil Abercrombie,M,Orson Swindle,M,M-M,Neil Abercrombie,D,M,0.0,55.289799681404155,54.84,,,,,,,,,MEDSL,1.0,1.0,1.0,1.0
 1994-H-HI-02,1994,H,HI,2,0,party,3,1,D,F,0,Patsy Mink,1.0,1,1.0,0.0,1.0,0.0,Patsy Mink,F,Robert Garner,M,F-M,Patsy Mink,D,F,1.0,74.36619213253488,58.64,,,,,,,,,MEDSL,1.0,0.0,1.0,0.0
@@ -1078,7 +1078,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1994-H-IL-10,1994,H,IL,10,0,party,2,1,R,M,0,John Porter,0.0,0,0.0,1.0,0.0,0.0,Andrew M. Krupp,M,John Porter,M,M-M,John Porter,R,M,0.0,24.949207904621918,49.04,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1994-H-IL-11,1994,H,IL,11,0,party,2,0,,,1,George Sangmeister,0.0,0,0.0,0.0,0.0,0.0,Frank Giglio,M,Gerald Weller,M,M-M,Gerald Weller,R,M,0.0,39.37253337157322,54.62,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-IL-12,1994,H,IL,12,0,party,2,1,D,M,0,Jerry F. Costello,0.0,0,0.0,1.0,0.0,1.0,Jerry Costello,M,Jan Morris,F,M-F,Jerry Costello,D,M,0.0,65.91964111566217,65.49,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1994-H-IL-13,1994,H,IL,13,0,party,2,0,,,1,Harris Fawell,0.0,0,0.0,0.0,0.0,0.0,William A. Riley,M,Harris Fawell,M,M-M,Harris Fawell,R,M,0.0,26.884326053840407,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1994-H-IL-13,1994,H,IL,13,0,party,2,1,R,M,0,Harris Fawell,0.0,0,0.0,0.0,0.0,0.0,William A. Riley,M,Harris Fawell,M,M-M,Harris Fawell,R,M,0.0,26.884326053840407,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-IL-14,1994,H,IL,14,0,party,2,1,R,M,0,J. Hastert,0.0,0,0.0,0.0,0.0,0.0,Steve Denari,M,J Dennis Hastert,M,M-M,J Dennis Hastert,R,M,0.0,23.519900065928727,44.02,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-IL-15,1994,H,IL,15,0,party,2,1,R,M,0,Thomas Ewing,0.0,0,0.0,0.0,0.0,0.0,Paul Alexander,M,Thomas Ewing,M,M-M,Thomas Ewing,R,M,0.0,31.8497974719998,52.32,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-IL-16,1994,H,IL,16,0,party,2,1,R,M,0,Donald A. Manzullo,0.0,0,0.0,0.0,0.0,0.0,Pete Sullivan,M,Donald Manzullo,M,M-M,Donald Manzullo,R,M,0.0,29.363635268174534,46.61,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
@@ -1198,7 +1198,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1994-H-NJ-06,1994,H,NJ,6,0,party,5,1,D,M,0,"Frank Pallone, Jr.",0.0,0,0.0,0.0,0.0,0.0,Frank Pallone,M,Mike Herson,M,M-M,Frank Pallone,D,M,0.0,61.661893501792534,52.97,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-NJ-07,1994,H,NJ,7,0,party,4,1,R,M,0,Bob Franks,0.0,0,1.0,0.0,1.0,0.0,Karen Carroll,F,Bob Franks,M,F-M,Bob Franks,R,M,0.0,39.39464564997393,47.98,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-NJ-08,1994,H,NJ,8,0,party,3,1,D,M,0,Herbert Klein,0.0,0,0.0,0.0,0.0,0.0,Herbert Klein,M,Bill Martini,M,M-M,Bill Martini,R,M,0.0,49.34138191225612,51.77,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1994-H-NJ-09,1994,H,NJ,9,0,party,4,0,,,1,Robert Torricelli,0.0,0,0.0,0.0,0.0,0.0,Robert Torricelli,M,Peter J. Russo,M,M-M,Robert Torricelli,D,M,0.0,63.42753830050433,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1994-H-NJ-09,1994,H,NJ,9,0,party,4,1,D,M,0,Robert Torricelli,0.0,0,0.0,0.0,0.0,0.0,Robert Torricelli,M,Peter J. Russo,M,M-M,Robert Torricelli,D,M,0.0,63.42753830050433,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-NJ-10,1994,H,NJ,10,0,party,4,1,D,M,0,Donald Payne,0.0,0,0.0,0.0,0.0,0.0,Donald Payne,M,Jim Ford,M,M-M,Donald Payne,D,M,0.0,77.61321323820023,77.8,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-NJ-11,1994,H,NJ,11,0,party,4,1,R,M,0,,,0,0.0,0.0,0.0,0.0,Frank Herbert,M,Dean Gallo,M,M-M,Dean Gallo,R,M,0.0,28.1959130498262,38.86,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1994-H-NJ-12,1994,H,NJ,12,0,party,3,1,R,M,0,Richard Zimmer,0.0,0,0.0,0.0,0.0,0.0,Joseph Youssouf,M,Dick Zimmer,M,M-M,Dick Zimmer,R,M,0.0,30.77079531212208,48.17,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
@@ -1230,7 +1230,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1994-H-NY-20,1994,H,NY,20,0,party,3,1,R,M,0,Benjamin Gilman,0.0,0,0.0,0.0,0.0,0.0,Gregory Julian,M,Benjamin Gilman,M,M-M,Benjamin Gilman,R,M,0.0,30.31347181765009,52.06,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-NY-21,1994,H,NY,21,0,party,3,1,D,M,0,Michael McNulty,0.0,0,0.0,0.0,0.0,0.0,Michael Mcnulty,M,Joseph Gomez,M,M-M,Michael Mcnulty,D,M,0.0,68.25429810343155,58.6,,,,,,,,,MEDSL,0.0,0.0,2.0,2.0
 1994-H-NY-22,1994,H,NY,22,0,party,2,1,R,M,0,Gerald Solomon,0.0,0,0.0,0.0,0.0,0.0,L Robert Lawrence,M,Gerald Solomon,M,M-M,Gerald Solomon,R,M,0.0,26.568458103836,46.24,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1994-H-NY-23,1994,H,NY,23,0,party,3,0,,,1,Sherwood Boehlert,0.0,0,0.0,0.0,0.0,0.0,Charles W. Skeele Jr.,M,Sherwood Boehlert,M,M-M,Sherwood Boehlert,R,M,0.0,24.678106394307566,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
+1994-H-NY-23,1994,H,NY,23,0,party,3,1,R,M,0,Sherwood Boehlert,0.0,0,0.0,0.0,0.0,0.0,Charles W. Skeele Jr.,M,Sherwood Boehlert,M,M-M,Sherwood Boehlert,R,M,0.0,24.678106394307566,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1994-H-NY-24,1994,H,NY,24,0,party,2,1,R,M,0,John McHugh,0.0,0,0.0,0.0,0.0,0.0,Danny Francis,M,John Mchugh,M,M-M,John Mchugh,R,M,0.0,21.44734271507528,49.63,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1994-H-NY-25,1994,H,NY,25,0,party,2,1,R,M,0,James Walsh,0.0,0,1.0,0.0,1.0,0.0,Rhea Jezer,F,James Walsh,M,F-M,James Walsh,R,M,0.0,42.392392392392395,53.15,,,,,,,,,MEDSL,0.0,0.0,2.0,1.0
 1994-H-NY-26,1994,H,NY,26,0,party,3,1,D,M,0,Maurice D. Hinchey,0.0,0,0.0,0.0,0.0,0.0,Maurice Hinchey,M,Bob Moppert,M,M-M,Maurice Hinchey,D,M,0.0,50.328878019985666,55.98,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
@@ -1246,7 +1246,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1994-H-OH-05,1994,H,OH,5,0,party,2,1,R,M,0,Paul Gillmor,0.0,0,0.0,0.0,0.0,0.0,Jarrod Tudor,M,Paul Gillmor,M,M-M,Paul Gillmor,R,M,0.0,26.636755320872073,44.63,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-OH-06,1994,H,OH,6,0,party,2,1,D,M,0,Ted Strickland,0.0,0,0.0,0.0,0.0,0.0,Ted Strickland,M,Frank Cremeans,M,M-M,Frank Cremeans,R,M,0.0,49.05037850874255,49.65,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-OH-07,1994,H,OH,7,0,party,1,1,R,M,0,David Hobson,0.0,0,,0.0,,0.0,,,David Hobson,M,R only,David Hobson,R,M,0.0,,42.78,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1994-H-OH-08,1994,H,OH,8,0,party,1,0,,,1,John A. Boehner,0.0,0,,0.0,,0.0,,,John Boehner,M,R only,John Boehner,R,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1994-H-OH-08,1994,H,OH,8,0,party,1,1,R,M,0,John A. Boehner,0.0,0,,0.0,,0.0,,,John Boehner,M,R only,John Boehner,R,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-OH-09,1994,H,OH,9,0,party,2,1,D,F,0,Marcy Kaptur,1.0,1,1.0,0.0,1.0,0.0,Marcy Kaptur,F,R Randy Whitman,M,F-M,Marcy Kaptur,D,F,1.0,75.33883981248206,59.2,,,,,,,,,MEDSL,1.0,0.0,1.0,0.0
 1994-H-OH-10,1994,H,OH,10,0,party,3,1,R,M,0,Martin Hoke,0.0,0,2.0,0.0,0.0,0.0,Francis Gaul,M,Martin Hoke,M,M-M,Martin Hoke,R,M,0.0,42.68465909090909,53.65,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1994-H-OH-11,1994,H,OH,11,0,party,2,1,D,M,0,Louis Stokes,0.0,0,0.0,0.0,0.0,0.0,Louis Stokes,M,James Sykora,M,M-M,Louis Stokes,D,M,0.0,77.21480479972959,81.77,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
@@ -1352,7 +1352,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1994-H-VA-09,1994,H,VA,9,0,party,2,1,D,M,0,Frederick Boucher,0.0,0,0.0,0.0,0.0,0.0,Fredrick Boucher,M,S H Fast,M,M-M,Fredrick Boucher,D,M,0.0,58.78326257506757,51.41,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-VA-10,1994,H,VA,10,0,party,3,1,R,M,0,Frank R. Wolf,0.0,0,,0.0,,0.0,,,Frank Wolf,M,R only,Frank Wolf,R,M,0.0,,40.01,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-VA-11,1994,H,VA,11,0,party,3,1,D,F,0,Leslie Byrne,1.0,1,1.0,0.0,1.0,0.0,Leslie Byrne,F,Thomas Davis,M,F-M,Thomas Davis,R,M,0.0,46.12988152698552,49.71,,,,,,,,,MEDSL,1.0,0.0,1.0,0.0
-1994-H-VT-00,1994,H,VT,0,0,party,5,0,,,1,Bernard Sanders,0.0,0,,0.0,,0.0,,,John Carroll,M,R only,Bernie Sanders,O,,,,60.25,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
+1994-H-VT-00,1994,H,VT,0,0,party,5,1,O,,0,Bernard Sanders,0.0,0,,0.0,,0.0,,,John Carroll,M,R only,Bernie Sanders,O,,,,60.25,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1994-H-WA-01,1994,H,WA,1,0,blanket,2,1,D,F,0,Maria Cantwell,1.0,1,1.0,0.0,1.0,0.0,Maria Cantwell,F,Rick White,M,F-M,Rick White,R,M,0.0,48.34484034027864,55.95,,,,,,,,,MEDSL,1.0,0.0,2.0,1.0
 1994-H-WA-02,1994,H,WA,2,0,blanket,2,0,,,1,Allan Swift,0.0,0,2.0,0.0,1.0,0.0,Harriet Spanel,F,Jack Metcalf,M,F-M,Jack Metcalf,R,M,0.0,45.33547723965277,55.44,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1994-H-WA-03,1994,H,WA,3,0,blanket,3,1,D,F,0,Jolene Unsoeld,1.0,1,1.0,1.0,1.0,1.0,Jolene Unsoeld,F,Linda Smith,F,F-F,Linda Smith,R,F,1.0,46.13953788424527,55.9,,,,,,,,,MEDSL,1.0,0.0,1.0,0.0
@@ -1693,7 +1693,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1996-H-NY-13,1996,H,NY,13,0,party,4,1,R,F,0,Susan Molinari,1.0,1,0.0,1.0,0.0,1.0,Tyrone G Butler,M,Susan Molinari,F,M-F,Susan Molinari,R,F,1.0,36.05609446350888,56.18,,,,,,,,,MEDSL,1.0,0.0,2.0,1.0
 1996-H-NY-14,1996,H,NY,14,0,party,5,1,D,F,0,Carolyn B. Maloney,1.0,1,1.0,0.0,1.0,0.0,Carolyn B Maloney,F,Jeffrey E Livingston,M,F-M,Carolyn B Maloney,D,F,1.0,75.32578002036848,75.52,,,,,,,,,MEDSL,1.0,0.0,2.0,1.0
 1996-H-NY-15,1996,H,NY,15,0,party,4,1,D,M,0,Charles B. Rangel,0.0,0,0.0,0.0,0.0,0.0,Charles B Rangel,M,Edward R Adams,M,M-M,Charles B Rangel,D,M,0.0,95.03458518635951,94.66,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
-1996-H-NY-16,1996,H,NY,16,0,party,3,0,,,1,José E. Serrano,0.0,0,0.0,0.0,0.0,0.0,Jose E Serrano,M,Rodney Torres,M,M-M,Jose E Serrano,D,M,0.0,97.07656989618674,96.05,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1996-H-NY-16,1996,H,NY,16,0,party,3,1,D,M,0,José E. Serrano,0.0,0,0.0,0.0,0.0,0.0,Jose E Serrano,M,Rodney Torres,M,M-M,Jose E Serrano,D,M,0.0,97.07656989618674,96.05,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1996-H-NY-17,1996,H,NY,17,0,party,3,1,D,M,0,Eliot L. Engel,0.0,0,0.0,0.0,0.0,0.0,Eliot L Engel,M,Denis Mccarthy,M,M-M,Eliot L Engel,D,M,0.0,86.43784295820923,88.73,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1996-H-NY-18,1996,H,NY,18,0,party,4,1,D,F,0,Nita M. Lowey,1.0,1,1.0,0.0,1.0,0.0,Nita M Lowey,F,Kerry J Katsorhis,M,F-M,Nita M Lowey,D,F,1.0,66.52033700845898,62.39,,,,,,,,,MEDSL,1.0,0.0,1.0,0.0
 1996-H-NY-19,1996,H,NY,19,0,party,4,1,R,F,0,Sue Kelly,1.0,1,0.0,1.0,0.0,1.0,Richard S Klein,M,Sue W Kelly,F,M-F,Sue W Kelly,R,F,1.0,45.97605094463368,54.2,,,,,,,,,MEDSL,1.0,0.0,1.0,0.0
@@ -1807,21 +1807,21 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1996-H-TX-27,1996,H,TX,27,0,party,3,1,D,M,0,Solomon Ortiz,0.0,0,1.0,0.0,0.0,0.0,Solomon P Ortiz,M,Joe Gardner,M,M-M,Solomon P Ortiz,D,M,0.0,65.63776851814394,60.32,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1996-H-TX-28,1996,H,TX,28,0,party,3,1,D,M,0,Frank Tejeda,0.0,0,0.0,0.0,0.0,0.0,Frank Tejeda,M,Mark L Cude,M,M-M,Frank Tejeda,D,M,0.0,76.31201546359611,66.3,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1996-H-TX-29,1996,H,TX,29,0,party,3,1,D,M,0,Gene Green,0.0,0,0.0,0.0,0.0,0.0,Gene Green,M,Jack Rodriguez,M,M-M,Gene Green,D,M,0.0,68.51173833932455,64.76,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1996-H-TX-30,1996,H,TX,30,0,party,8,0,,,1,Eddie Bernice Johnson,1.0,1,1.0,1.0,1.0,0.0,Eddie Bernice Johnson,F,John Hendry,M,F-M,Eddie Bernice Johnson,D,F,1.0,74.91837304429097,73.33,,,,,,,,,MEDSL,1.0,0.0,2.0,1.0
+1996-H-TX-30,1996,H,TX,30,0,party,8,1,D,F,0,Eddie Bernice Johnson,1.0,1,1.0,1.0,1.0,0.0,Eddie Bernice Johnson,F,John Hendry,M,F-M,Eddie Bernice Johnson,D,F,1.0,74.91837304429097,73.33,,,,,,,,,MEDSL,1.0,0.0,2.0,1.0
 1996-H-UT-01,1996,H,UT,1,0,party,3,1,R,M,0,James Hansen,0.0,0,0.0,0.0,0.0,0.0,Gregory J Sanders,M,James V Hansen,M,M-M,James V Hansen,R,M,0.0,30.494647949924072,33.15,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1996-H-UT-02,1996,H,UT,2,0,party,4,0,,,1,Enid Greene Waldholtz,1.0,2,1.0,0.0,0.0,0.0,Ross Anderson,M,Merrill Cook,M,M-M,Merrill Cook,R,M,0.0,43.55471973454479,46.38,,,,,,,,,MEDSL,2.0,2.0,2.0,2.0
 1996-H-UT-03,1996,H,UT,3,0,party,5,1,D,M,0,William Orton,0.0,0,0.0,0.0,0.0,0.0,Bill Orton,M,Christopher B Cannon,M,M-M,Christopher B Cannon,R,M,0.0,48.03275961604321,33.54,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1996-H-VA-01,1996,H,VA,1,0,party,1,1,R,M,0,Herbert Bateman,0.0,0,0.0,0.0,0.0,0.0,,,Herbert H Bateman,M,R only,Herbert H Bateman,R,M,0.0,,43.39,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
-1996-H-VA-02,1996,H,VA,2,0,party,2,0,,,1,Owen Pickett,0.0,0,0.0,0.0,0.0,0.0,Owen B. Pickett,M,John Tate,M,M-M,Owen B. Pickett,D,M,0.0,64.84392647175537,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1996-H-VA-03,1996,H,VA,3,0,party,2,0,,,1,"Robert C. ""Bobby"" Scott",0.0,0,0.0,1.0,0.0,1.0,Bobby Scott,M,Elsie Holland,F,M-F,Bobby Scott,D,M,0.0,82.14414339539007,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1996-H-VA-04,1996,H,VA,4,0,party,2,0,,,1,Norman Sisisky,0.0,0,0.0,0.0,0.0,0.0,Norman Sisisky,M,Tony Zevgolis,M,M-M,Norman Sisisky,D,M,0.0,78.62839855414113,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1996-H-VA-02,1996,H,VA,2,0,party,2,1,D,M,0,Owen Pickett,0.0,0,0.0,0.0,0.0,0.0,Owen B. Pickett,M,John Tate,M,M-M,Owen B. Pickett,D,M,0.0,64.84392647175537,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1996-H-VA-03,1996,H,VA,3,0,party,2,1,D,M,0,"Robert C. ""Bobby"" Scott",0.0,0,0.0,1.0,0.0,1.0,Bobby Scott,M,Elsie Holland,F,M-F,Bobby Scott,D,M,0.0,82.14414339539007,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1996-H-VA-04,1996,H,VA,4,0,party,2,1,D,M,0,Norman Sisisky,0.0,0,0.0,0.0,0.0,0.0,Norman Sisisky,M,Tony Zevgolis,M,M-M,Norman Sisisky,D,M,0.0,78.62839855414113,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1996-H-VA-05,1996,H,VA,5,0,party,3,0,,,1,Lewis Payne,0.0,0,0.0,0.0,0.0,0.0,Virgil Goode,M,George Landrith,M,M-M,Virgil Goode,D,M,0.0,62.93307251349429,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1996-H-VA-06,1996,H,VA,6,0,party,3,0,,,1,Bob Goodlatte,0.0,0,0.0,0.0,0.0,0.0,Jeffrey Grey,M,Bob Goodlatte,M,M-M,Bob Goodlatte,R,M,0.0,31.520908843900113,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1996-H-VA-07,1996,H,VA,7,0,party,3,0,,,1,Tom Bliley,0.0,0,0.0,0.0,0.0,0.0,Roderic Slayton,M,Thomas J. Bliley Jr.,M,M-M,Thomas J. Bliley Jr.,R,M,0.0,21.26053560307245,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1996-H-VA-08,1996,H,VA,8,0,party,5,0,,,1,James P. Moran,0.0,0,0.0,0.0,0.0,0.0,Jim Moran,M,John Otey,M,M-M,Jim Moran,D,M,0.0,70.23366037179109,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1996-H-VA-09,1996,H,VA,9,0,party,3,0,,,1,Frederick Boucher,0.0,0,0.0,0.0,0.0,0.0,Rick Boucher,M,Patrick Muldoon,M,M-M,Rick Boucher,D,M,0.0,67.91885634079895,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1996-H-VA-10,1996,H,VA,10,0,party,3,0,,,1,Frank R. Wolf,0.0,0,0.0,0.0,0.0,0.0,Bob Weinberg,M,Frank Wolf,M,M-M,Frank Wolf,R,M,0.0,25.894111929810737,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1996-H-VA-11,1996,H,VA,11,0,party,3,0,,,1,Thomas Davis,0.0,1,0.0,0.0,0.0,0.0,Tom Horton,M,Tom Davis,M,M-M,Tom Davis,R,M,0.0,34.995479225518714,,,,,,,,,,MEDSL,1.0,1.0,1.0,1.0
+1996-H-VA-06,1996,H,VA,6,0,party,3,1,R,M,0,Bob Goodlatte,0.0,0,0.0,0.0,0.0,0.0,Jeffrey Grey,M,Bob Goodlatte,M,M-M,Bob Goodlatte,R,M,0.0,31.520908843900113,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1996-H-VA-07,1996,H,VA,7,0,party,3,1,R,M,0,Tom Bliley,0.0,0,0.0,0.0,0.0,0.0,Roderic Slayton,M,Thomas J. Bliley Jr.,M,M-M,Thomas J. Bliley Jr.,R,M,0.0,21.26053560307245,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1996-H-VA-08,1996,H,VA,8,0,party,5,1,D,M,0,James P. Moran,0.0,0,0.0,0.0,0.0,0.0,Jim Moran,M,John Otey,M,M-M,Jim Moran,D,M,0.0,70.23366037179109,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1996-H-VA-09,1996,H,VA,9,0,party,3,1,D,M,0,Frederick Boucher,0.0,0,0.0,0.0,0.0,0.0,Rick Boucher,M,Patrick Muldoon,M,M-M,Rick Boucher,D,M,0.0,67.91885634079895,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1996-H-VA-10,1996,H,VA,10,0,party,3,1,R,M,0,Frank R. Wolf,0.0,0,0.0,0.0,0.0,0.0,Bob Weinberg,M,Frank Wolf,M,M-M,Frank Wolf,R,M,0.0,25.894111929810737,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1996-H-VA-11,1996,H,VA,11,0,party,3,1,R,M,0,Thomas Davis,0.0,1,0.0,0.0,0.0,0.0,Tom Horton,M,Tom Davis,M,M-M,Tom Davis,R,M,0.0,34.995479225518714,,,,,,,,,,MEDSL,1.0,1.0,1.0,1.0
 1996-H-VT-00,1996,H,VT,0,0,party,7,1,O,M,0,Bernard Sanders,0.0,0,1.0,1.0,0.0,1.0,Jack Long,M,Susan W Sweetser,F,M-F,Bernard Sanders,O,M,0.0,22.302084210723343,63.18,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1996-H-WA-01,1996,H,WA,1,0,blanket,2,1,R,M,0,Richard White,0.0,1,0.0,0.0,0.0,0.0,Jeff Coopersmith,M,Rick White,M,M-M,Rick White,R,M,0.0,46.259299221988755,57.64,,,,,,,,,MEDSL,1.0,1.0,2.0,2.0
 1996-H-WA-02,1996,H,WA,2,0,blanket,3,1,R,M,0,Jack Metcalf,0.0,0,1.0,0.0,0.0,0.0,Kevin Quigley,M,Jack Metcalf,M,M-M,Jack Metcalf,R,M,0.0,49.61052295428546,54.36,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
@@ -2084,7 +2084,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1998-H-MI-09,1998,H,MI,9,0,party,3,1,D,M,0,Dale E. Kildee,0.0,0,0.0,0.0,0.0,0.0,Dale E Kildee,M,Tom Mcmillin,M,M-M,Dale E Kildee,D,M,0.0,57.15237997171023,58.04,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1998-H-MI-10,1998,H,MI,10,0,party,4,1,D,M,0,David Bonior,0.0,0,0.0,0.0,0.0,0.0,David E Bonior,M,Brian Palmer,M,M-M,David E Bonior,D,M,0.0,53.63491570388122,54.85,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1998-H-MI-11,1998,H,MI,11,0,party,3,1,R,M,0,Joseph Knollenberg,0.0,0,0.0,0.0,0.0,0.0,Travis Reeds,M,Joseph K Knollenberg,M,M-M,Joseph K Knollenberg,R,M,0.0,34.535850905972204,50.52,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-1998-H-MI-12,1998,H,MI,12,0,party,4,0,,,1,Sander M. Levin,0.0,0,0.0,1.0,0.0,1.0,Sander Levin,M,Leslie Touma,F,M-F,Sander Levin,D,M,0.0,57.065513392255305,58.34,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1998-H-MI-12,1998,H,MI,12,0,party,4,1,D,M,0,Sander M. Levin,0.0,0,0.0,1.0,0.0,1.0,Sander Levin,M,Leslie Touma,F,M-F,Sander Levin,D,M,0.0,57.065513392255305,58.34,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1998-H-MI-13,1998,H,MI,13,0,party,4,1,D,F,0,Lynn Rivers,1.0,1,1.0,0.0,1.0,0.0,Lynn Rivers,F,Tom Hickey,M,F-M,Lynn Rivers,D,F,1.0,59.39214206331754,63.05,,,,,,,,,MEDSL,1.0,0.0,1.0,0.0
 1998-H-MI-14,1998,H,MI,14,0,party,4,1,D,M,0,"John Conyers, Jr.",0.0,0,0.0,1.0,0.0,1.0,John Conyers,M,Vendella Collins,F,M-F,John Conyers,D,M,0.0,88.67058352812349,89.02,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1998-H-MI-15,1998,H,MI,15,0,party,5,1,D,F,0,Carolyn Kilpatrick,1.0,2,1.0,1.0,1.0,1.0,Carolyn Kilpatrick,F,Chrysanthea Boyd-Fields,F,F-F,Carolyn Kilpatrick,D,F,1.0,89.3907087405017,88.79,,,,,,,,,MEDSL,2.0,1.0,2.0,1.0
@@ -2141,7 +2141,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 1998-H-NJ-09,1998,H,NJ,9,0,party,5,1,D,M,0,Steven R. Rothman,0.0,0,0.0,0.0,0.0,0.0,Steven R Rothman,M,Steve Lonegan,M,M-M,Steven R Rothman,D,M,0.0,65.63562275866529,65.83,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1998-H-NJ-10,1998,H,NJ,10,0,party,4,1,D,M,0,Donald Payne,0.0,0,0.0,0.0,0.0,0.0,Donald M Payne,M,William Stanley Wnuck,M,M-M,Donald M Payne,D,M,0.0,88.50864165644303,86.25,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 1998-H-NJ-11,1998,H,NJ,11,0,party,5,1,R,M,0,Rodney P. Frelinghuysen,0.0,0,0.0,0.0,0.0,0.0,John P Scollo,M,Rodney Frelinghuysen,M,M-M,Rodney Frelinghuysen,R,M,0.0,30.44047701109809,46.13,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
-1998-H-NJ-12,1998,H,NJ,12,0,party,6,0,,,1,Michael Pappas,0.0,0,0.0,0.0,0.0,0.0,Rush Holt,M,Michael Pappas,M,M-M,Rush Holt,D,M,0.0,51.4762251806686,53.47,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+1998-H-NJ-12,1998,H,NJ,12,0,party,6,1,R,M,0,Michael Pappas,0.0,0,0.0,0.0,0.0,0.0,Rush Holt,M,Michael Pappas,M,M-M,Rush Holt,D,M,0.0,51.4762251806686,53.47,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1998-H-NJ-13,1998,H,NJ,13,0,party,5,1,D,M,0,Robert Menendez,0.0,0,0.0,1.0,0.0,1.0,Robert Menendez,M,Leon Theresa De,F,M-F,Robert Menendez,D,M,0.0,82.79029238251121,76.77,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 1998-H-NM-01,1998,H,NM,1,0,party,3,1,R,F,0,Heather Wilson,1.0,1,0.0,2.0,0.0,1.0,Phillip J Maloof,M,Heather A Wilson,F,M-F,Heather A Wilson,R,F,1.0,46.371366422780305,52.78,,,,,,,,,MEDSL,1.0,0.0,2.0,1.0
 1998-H-NM-02,1998,H,NM,2,0,party,2,1,R,M,0,Joseph Skeen,0.0,0,2.0,0.0,1.0,0.0,E Shirley Baca,F,Joseph R Skeen,M,F-M,Joseph R Skeen,R,M,0.0,42.07444526904196,50.93,,,,,,,,,MEDSL,0.0,0.0,1.0,0.0
@@ -2425,12 +2425,12 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2000-H-CO-04,2000,H,CO,4,0,party,4,1,R,M,0,Bob Schaffer,0.0,0,,0.0,,0.0,,,Bob Schaffer,M,R only,Bob Schaffer,R,M,0.0,,45.58,,,,,,,,,MEDSL,0.0,0.0,2.0,2.0
 2000-H-CO-05,2000,H,CO,5,0,party,3,1,R,M,0,Joel Hefley,0.0,0,,0.0,,0.0,,,Joel Hefley,M,R only,Joel Hefley,R,M,0.0,,35.81,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 2000-H-CO-06,2000,H,CO,6,0,party,4,1,R,M,0,Thomas Tancredo,0.0,0,0.0,0.0,0.0,0.0,Kenneth Toltz,M,Tom Tancredo,M,M-M,Tom Tancredo,R,M,0.0,43.880021271698325,46.49,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
-2000-H-CT-01,2000,H,CT,1,0,party,2,0,,,1,John B. Larson,0.0,1,0.0,0.0,0.0,0.0,John B. Larson,M,Bob Backlund,M,M-M,John B. Larson,D,M,0.0,71.91604776984138,,,,,,,,,,MEDSL,1.0,1.0,1.0,1.0
-2000-H-CT-02,2000,H,CT,2,0,party,2,0,,,1,Sam Gejdenson,0.0,0,0.0,0.0,0.0,0.0,Sam Gejdenson,M,Rob Simmons,M,M-M,Rob Simmons,R,M,0.0,49.36697653829128,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-CT-03,2000,H,CT,3,0,party,3,0,,,1,Rosa L. DeLauro,1.0,1,1.0,1.0,1.0,1.0,Rosa DeLauro,F,June Gold,F,F-F,Rosa DeLauro,D,F,1.0,72.32642073870576,,,,,,,,,,MEDSL,1.0,0.0,2.0,1.0
-2000-H-CT-04,2000,H,CT,4,0,party,4,0,,,1,Christopher Shays,0.0,0,1.0,0.0,1.0,0.0,Stephanie Sanchez,F,Chris Shays,M,F-M,Chris Shays,R,M,0.0,41.48369322339376,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-CT-05,2000,H,CT,5,0,party,3,0,,,1,James Maloney,0.0,0,0.0,0.0,0.0,0.0,Jim Maloney,M,Mark Nielsen,M,M-M,Jim Maloney,D,M,0.0,54.76673988423336,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
-2000-H-CT-06,2000,H,CT,6,0,party,4,0,,,1,Nancy Johnson,1.0,1,0.0,1.0,0.0,1.0,Paul Valenti,M,Nancy Johnson,F,M-F,Nancy Johnson,R,F,1.0,34.435070653240196,,,,,,,,,,MEDSL,1.0,0.0,2.0,1.0
+2000-H-CT-01,2000,H,CT,1,0,party,2,1,D,M,0,John B. Larson,0.0,1,0.0,0.0,0.0,0.0,John B. Larson,M,Bob Backlund,M,M-M,John B. Larson,D,M,0.0,71.91604776984138,,,,,,,,,,MEDSL,1.0,1.0,1.0,1.0
+2000-H-CT-02,2000,H,CT,2,0,party,2,1,D,M,0,Sam Gejdenson,0.0,0,0.0,0.0,0.0,0.0,Sam Gejdenson,M,Rob Simmons,M,M-M,Rob Simmons,R,M,0.0,49.36697653829128,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-CT-03,2000,H,CT,3,0,party,3,1,D,F,0,Rosa L. DeLauro,1.0,1,1.0,1.0,1.0,1.0,Rosa DeLauro,F,June Gold,F,F-F,Rosa DeLauro,D,F,1.0,72.32642073870576,,,,,,,,,,MEDSL,1.0,0.0,2.0,1.0
+2000-H-CT-04,2000,H,CT,4,0,party,4,1,R,M,0,Christopher Shays,0.0,0,1.0,0.0,1.0,0.0,Stephanie Sanchez,F,Chris Shays,M,F-M,Chris Shays,R,M,0.0,41.48369322339376,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-CT-05,2000,H,CT,5,0,party,3,1,D,M,0,James Maloney,0.0,0,0.0,0.0,0.0,0.0,Jim Maloney,M,Mark Nielsen,M,M-M,Jim Maloney,D,M,0.0,54.76673988423336,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
+2000-H-CT-06,2000,H,CT,6,0,party,4,1,R,F,0,Nancy Johnson,1.0,1,0.0,1.0,0.0,1.0,Paul Valenti,M,Nancy Johnson,F,M-F,Nancy Johnson,R,F,1.0,34.435070653240196,,,,,,,,,,MEDSL,1.0,0.0,2.0,1.0
 2000-H-DE-00,2000,H,DE,0,0,party,4,1,R,M,0,Michael Castle,0.0,0,0.0,0.0,0.0,0.0,Michael Miller,M,Michael Catle,M,M-M,Michael Catle,R,M,0.0,31.298311627228053,58.62,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 2000-H-FL-01,2000,H,FL,1,0,party,1,1,R,M,0,Joe Scarborough,0.0,0,,0.0,,0.0,,,Joe Scarborough,M,R only,Joe Scarborough,R,M,0.0,,34.45,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 2000-H-FL-02,2000,H,FL,2,0,party,2,1,D,M,0,Allen Boyd,0.0,0,0.0,0.0,0.0,0.0,Allen Boyd,M,Doug Dodd,M,M-M,Allen Boyd,D,M,0.0,72.11628512472167,53.6,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
@@ -2488,7 +2488,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2000-H-IL-11,2000,H,IL,11,0,party,2,1,R,M,0,Gerald Weller,0.0,0,0.0,0.0,0.0,0.0,James Stevenson,M,Jerry Weller,M,M-M,Jerry Weller,R,M,0.0,43.63496246843985,57.27,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 2000-H-IL-12,2000,H,IL,12,0,party,1,1,D,M,0,Jerry F. Costello,0.0,0,0.0,,0.0,,Jerry Costello,M,,,D only,Jerry Costello,D,M,0.0,,62.36,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 2000-H-IL-13,2000,H,IL,13,0,party,2,1,R,F,0,Judy Biggert,1.0,1,0.0,1.0,0.0,1.0,Thomas Mason,M,Judy Biggert,F,M-F,Judy Biggert,R,F,1.0,33.82257258114226,45.27,,,,,,,,,MEDSL,1.0,0.0,2.0,1.0
-2000-H-IL-14,2000,H,IL,14,0,party,2,0,,,1,J. Hastert,0.0,0,0.0,0.0,0.0,0.0,Vern DelJonson,M,Dennis Hastert,M,M-M,Dennis Hastert,R,M,0.0,26.013118561352027,46.43,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-IL-14,2000,H,IL,14,0,party,2,1,R,M,0,J. Hastert,0.0,0,0.0,0.0,0.0,0.0,Vern DelJonson,M,Dennis Hastert,M,M-M,Dennis Hastert,R,M,0.0,26.013118561352027,46.43,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 2000-H-IL-15,2000,H,IL,15,0,party,2,0,,,1,Thomas Ewing,0.0,0,1.0,0.0,0.0,0.0,Michael Kelleher,M,Tim Johnson,M,M-M,Tim Johnson,R,M,0.0,46.77460253061845,50.27,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 2000-H-IL-16,2000,H,IL,16,0,party,2,1,R,M,0,Donald A. Manzullo,0.0,0,0.0,0.0,0.0,0.0,Charles Hendrickson,M,Donald Manzullo,M,M-M,Donald Manzullo,R,M,0.0,33.25691595961866,47.1,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 2000-H-IL-17,2000,H,IL,17,0,party,2,1,D,M,0,Lane Evans,0.0,0,0.0,0.0,0.0,0.0,Lane Evans,M,Mark Baker,M,M-M,Lane Evans,D,M,0.0,54.897719880504006,57.27,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
@@ -2515,13 +2515,13 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2000-H-KY-04,2000,H,KY,4,0,party,4,1,D,M,0,Kenneth Lucas,0.0,0,0.0,0.0,0.0,0.0,Ken Lucas,M,Don Bell,M,M-M,Ken Lucas,D,M,0.0,55.49544783193351,45.22,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 2000-H-KY-05,2000,H,KY,5,0,party,2,1,R,M,0,Harold Rogers,0.0,0,1.0,0.0,1.0,0.0,Sidney Bailey,F,Harold Rogers,M,F-M,Harold Rogers,R,M,0.0,26.449174959062855,52.17,,,,,,,,,MEDSL,0.0,0.0,1.0,0.0
 2000-H-KY-06,2000,H,KY,6,0,party,4,1,R,M,0,Ernest Fletcher,0.0,0,0.0,0.0,0.0,0.0,Scotty Baesler,M,Ernie Fletcher,M,M-M,Ernie Fletcher,R,M,0.0,39.70978923664702,51.81,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-LA-01,2000,H,LA,1,0,jungle,5,0,,,1,David Vitter,0.0,0,0.0,0.0,,,Michael Armato,M,David Vitter,M,M-M,David Vitter,R,M,0.0,13.526030888240237,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
-2000-H-LA-02,2000,H,LA,2,0,jungle,1,0,,,1,William Jefferson,0.0,0,0.0,,,,William J. Jefferson,M,,,D only,William J. Jefferson,D,M,0.0,,,,,,,,,,,MEDSL,1.0,1.0,2.0,2.0
-2000-H-LA-03,2000,H,LA,3,0,jungle,4,0,,,1,William Tauzin,0.0,0,,0.0,,,,,Billy Tauzin,M,R only,Billy Tauzin,R,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-LA-04,2000,H,LA,4,0,jungle,4,0,,,1,James McCrery,0.0,0,0.0,0.0,,,Phillip Green,M,Jim McCrery,M,M-M,Jim McCrery,R,M,0.0,26.22114771647482,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-LA-05,2000,H,LA,5,0,jungle,4,0,,,1,John Cooksey,0.0,0,0.0,0.0,,,Roger Beall,M,John Cooksey,M,M-M,John Cooksey,R,M,0.0,25.74212947433993,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-LA-06,2000,H,LA,6,0,jungle,3,0,,,1,Richard Baker,0.0,0,1.0,0.0,,,Kathy Rogillio,F,Richard Baker,M,F-M,Richard Baker,R,M,0.0,30.354582494144953,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
-2000-H-LA-07,2000,H,LA,7,0,jungle,2,0,,,1,Christopher John,0.0,0,0.0,,,,Chris John,M,,,D only,Chris John,D,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-LA-01,2000,H,LA,1,0,jungle,5,1,R,M,0,David Vitter,0.0,0,0.0,0.0,,,Michael Armato,M,David Vitter,M,M-M,David Vitter,R,M,0.0,13.526030888240237,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
+2000-H-LA-02,2000,H,LA,2,0,jungle,1,1,D,M,0,William Jefferson,0.0,0,0.0,,,,William J. Jefferson,M,,,D only,William J. Jefferson,D,M,0.0,,,,,,,,,,,MEDSL,1.0,1.0,2.0,2.0
+2000-H-LA-03,2000,H,LA,3,0,jungle,4,1,R,M,0,William Tauzin,0.0,0,,0.0,,,,,Billy Tauzin,M,R only,Billy Tauzin,R,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-LA-04,2000,H,LA,4,0,jungle,4,1,R,M,0,James McCrery,0.0,0,0.0,0.0,,,Phillip Green,M,Jim McCrery,M,M-M,Jim McCrery,R,M,0.0,26.22114771647482,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-LA-05,2000,H,LA,5,0,jungle,4,1,R,M,0,John Cooksey,0.0,0,0.0,0.0,,,Roger Beall,M,John Cooksey,M,M-M,John Cooksey,R,M,0.0,25.74212947433993,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-LA-06,2000,H,LA,6,0,jungle,3,1,R,M,0,Richard Baker,0.0,0,1.0,0.0,,,Kathy Rogillio,F,Richard Baker,M,F-M,Richard Baker,R,M,0.0,30.354582494144953,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
+2000-H-LA-07,2000,H,LA,7,0,jungle,2,1,D,M,0,Christopher John,0.0,0,0.0,,,,Chris John,M,,,D only,Chris John,D,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 2000-H-MA-01,2000,H,MA,1,0,party,3,1,D,M,0,John W. Olver,0.0,0,0.0,0.0,0.0,0.0,John Olver,M,Peter Abair,M,M-M,John Olver,D,M,0.0,69.71455619353378,70.32,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 2000-H-MA-02,2000,H,MA,2,0,party,1,1,D,M,0,Richard E. Neal,0.0,0,0.0,,0.0,,Richard Neal,M,,,D only,Richard Neal,D,M,0.0,,69.0,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 2000-H-MA-03,2000,H,MA,3,0,party,1,1,D,M,0,James P. McGovern,0.0,0,0.0,,0.0,,James Mcgovern,M,,,D only,James Mcgovern,D,M,0.0,,66.85,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
@@ -2534,8 +2534,8 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2000-H-MA-10,2000,H,MA,10,0,party,2,1,D,M,0,William Delahunt,0.0,0,0.0,0.0,0.0,0.0,Bill Delahunt,M,Eric Bleicken,M,M-M,Bill Delahunt,D,M,0.0,74.29551045218399,62.52,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 2000-H-MD-01,2000,H,MD,1,0,party,3,1,R,M,0,Wayne Gilchrest,0.0,0,0.0,0.0,0.0,0.0,Bennett Bozman,M,Wayne Gilchrest,M,M-M,Wayne Gilchrest,R,M,0.0,35.511772623529644,47.57,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 2000-H-MD-02,2000,H,MD,2,0,party,2,1,R,M,0,Robert Ehrlich,0.0,1,0.0,0.0,0.0,0.0,Kenneth Bosley,M,Robert Ehrlich,M,M-M,Robert Ehrlich,R,M,0.0,31.36342145018009,44.42,,,,,,,,,MEDSL,1.0,1.0,2.0,2.0
-2000-H-MD-03,2000,H,MD,3,0,party,3,0,,,1,Benjamin L. Cardin,0.0,0,0.0,0.0,0.0,0.0,Benjamin Cardin,M,Colin Harby,M,M-M,Benjamin Cardin,D,M,0.0,75.88115103013791,63.19,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-MD-04,2000,H,MD,4,0,party,2,0,,,1,Albert Wynn,0.0,0,0.0,0.0,0.0,0.0,Albert Wynn,M,John Kimble,M,M-M,Albert Wynn,D,M,0.0,87.36165022748321,83.24,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
+2000-H-MD-03,2000,H,MD,3,0,party,3,1,D,M,0,Benjamin L. Cardin,0.0,0,0.0,0.0,0.0,0.0,Benjamin Cardin,M,Colin Harby,M,M-M,Benjamin Cardin,D,M,0.0,75.88115103013791,63.19,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-MD-04,2000,H,MD,4,0,party,2,1,D,M,0,Albert Wynn,0.0,0,0.0,0.0,0.0,0.0,Albert Wynn,M,John Kimble,M,M-M,Albert Wynn,D,M,0.0,87.36165022748321,83.24,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 2000-H-MD-05,2000,H,MD,5,0,party,2,1,D,M,0,Steny H. Hoyer,0.0,0,0.0,0.0,0.0,0.0,Steny Hoyer,M,Tim Hutchins,M,M-M,Steny Hoyer,D,M,0.0,65.12477962781587,55.36,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 2000-H-MD-06,2000,H,MD,6,0,party,3,1,R,M,0,Roscoe G. Bartlett,0.0,0,0.0,0.0,0.0,0.0,Donald Dearmon,M,Roscoe Bartlett,M,M-M,Roscoe Bartlett,R,M,0.0,39.29147465437788,42.38,,,,,,,,,MEDSL,1.0,1.0,1.0,1.0
 2000-H-MD-07,2000,H,MD,7,0,party,2,1,D,M,0,Elijah E. Cummings,0.0,0,0.0,0.0,0.0,0.0,Elijah Cummings,M,Kenneth Konder,M,M-M,Elijah Cummings,D,M,0.0,87.1469523332835,84.33,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
@@ -2747,30 +2747,30 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2000-H-TX-28,2000,H,TX,28,0,party,2,1,D,M,0,Ciro Rodriguez,0.0,0,0.0,,0.0,,Ciro Rodriguez,M,,,D only,Ciro Rodriguez,D,M,0.0,,66.3,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 2000-H-TX-29,2000,H,TX,29,0,party,3,1,D,M,0,Gene Green,0.0,0,0.0,0.0,0.0,0.0,Gene Green,M,Joe Vu,M,M-M,Gene Green,D,M,0.0,74.0914142695872,64.76,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 2000-H-TX-30,2000,H,TX,30,0,party,2,1,D,F,0,Eddie Bernice Johnson,1.0,1,1.0,,1.0,,Eddie Johnson,F,,,D only,Eddie Johnson,D,F,1.0,,73.33,,,,,,,,,MEDSL,1.0,0.0,4.0,3.0
-2000-H-UT-01,2000,H,UT,1,0,party,5,0,,,1,James Hansen,0.0,0,1.0,0.0,1.0,0.0,Kathleen McConkie Collinwood,F,James V. Hansen,M,F-M,James V. Hansen,R,M,0.0,28.285680247796044,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
+2000-H-UT-01,2000,H,UT,1,0,party,5,1,R,M,0,James Hansen,0.0,0,1.0,0.0,1.0,0.0,Kathleen McConkie Collinwood,F,James V. Hansen,M,F-M,James V. Hansen,R,M,0.0,28.285680247796044,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 2000-H-UT-02,2000,H,UT,2,0,party,5,0,,,1,Merrill Cook,0.0,2,0.0,0.0,0.0,0.0,Jim Matheson,M,Derek Smith,M,M-M,Jim Matheson,D,M,0.0,57.51720308564856,,,,,,,,,,MEDSL,2.0,2.0,3.0,3.0
-2000-H-UT-03,2000,H,UT,3,0,party,5,0,,,1,Christopher Cannon,0.0,0,0.0,0.0,0.0,0.0,Donald Dunn,M,Chris Cannon,M,M-M,Chris Cannon,R,M,0.0,38.923469163479716,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
+2000-H-UT-03,2000,H,UT,3,0,party,5,1,R,M,0,Christopher Cannon,0.0,0,0.0,0.0,0.0,0.0,Donald Dunn,M,Chris Cannon,M,M-M,Chris Cannon,R,M,0.0,38.923469163479716,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 2000-H-VA-01,2000,H,VA,1,0,party,4,0,,,1,,,0,0.0,1.0,0.0,1.0,Lawrence Davies,M,Jo Ann Davis,F,M-F,Jo Ann Davis,R,F,1.0,39.15647877528212,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 2000-H-VA-02,2000,H,VA,2,0,party,2,0,,,1,Owen Pickett,0.0,0,1.0,0.0,1.0,0.0,Jody Wagner,F,Ed Schrock,M,F-M,Ed Schrock,R,M,0.0,47.99982995366237,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-VA-03,2000,H,VA,3,0,party,1,0,,,1,"Robert C. ""Bobby"" Scott",0.0,0,0.0,,0.0,,Bobby Scott,M,,,D only,Bobby Scott,D,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
-2000-H-VA-04,2000,H,VA,4,0,party,1,0,,,1,Norman Sisisky,0.0,0,0.0,,0.0,,Norman Sisisky,M,,,D only,Norman Sisisky,D,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-VA-05,2000,H,VA,5,0,party,3,0,,,1,Virgil Goode,0.0,0,0.0,,0.0,,John Boyd,M,,,D only,Virgil Goode,O,,,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-VA-06,2000,H,VA,6,0,party,1,0,,,1,Bob Goodlatte,0.0,0,,0.0,,0.0,,,Bob Goodlatte,M,R only,Bob Goodlatte,R,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-VA-03,2000,H,VA,3,0,party,1,1,D,M,0,"Robert C. ""Bobby"" Scott",0.0,0,0.0,,0.0,,Bobby Scott,M,,,D only,Bobby Scott,D,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
+2000-H-VA-04,2000,H,VA,4,0,party,1,1,D,M,0,Norman Sisisky,0.0,0,0.0,,0.0,,Norman Sisisky,M,,,D only,Norman Sisisky,D,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-VA-05,2000,H,VA,5,0,party,3,1,O,,0,Virgil Goode,0.0,0,0.0,,0.0,,John Boyd,M,,,D only,Virgil Goode,O,,,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-VA-06,2000,H,VA,6,0,party,1,1,R,M,0,Bob Goodlatte,0.0,0,,0.0,,0.0,,,Bob Goodlatte,M,R only,Bob Goodlatte,R,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 2000-H-VA-07,2000,H,VA,7,0,party,2,0,,,1,Tom Bliley,0.0,0,0.0,0.0,0.0,0.0,Warren Stewart,M,Eric Cantor,M,M-M,Eric Cantor,R,M,0.0,33.01088018582203,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-VA-08,2000,H,VA,8,0,party,4,0,,,1,James P. Moran,0.0,0,0.0,1.0,0.0,1.0,Jim Moran,M,Demaris H. Miller,F,M-F,Jim Moran,D,M,0.0,65.0364443035969,,,,,,,,,,MEDSL,0.0,0.0,1.0,0.0
-2000-H-VA-09,2000,H,VA,9,0,party,2,0,,,1,Frederick Boucher,0.0,0,0.0,0.0,0.0,0.0,Rick Boucher,M,Michael Osborne,M,M-M,Rick Boucher,D,M,0.0,69.8536248304314,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-VA-10,2000,H,VA,10,0,party,3,0,,,1,Frank R. Wolf,0.0,0,,0.0,,0.0,,,Frank Wolf,M,R only,Frank Wolf,R,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-VA-11,2000,H,VA,11,0,party,4,0,,,1,Thomas Davis,0.0,1,0.0,0.0,0.0,0.0,Mike Corrigan,M,Tom Davis,M,M-M,Tom Davis,R,M,0.0,35.68740645713064,,,,,,,,,,MEDSL,1.0,1.0,1.0,1.0
-2000-H-VT-00,2000,H,VT,0,0,party,6,0,,,1,Bernard Sanders,0.0,0,0.0,1.0,0.0,1.0,Pete Diamondstone,M,Karenann Kerin,F,M-F,Bernie Sanders,O,,,22.30062037521489,63.18,,,,,,,,,MEDSL,0.0,0.0,2.0,2.0
-2000-H-WA-01,2000,H,WA,1,0,blanket,3,0,,,1,Jay Inslee,0.0,1,0.0,0.0,0.0,0.0,Jay Inslee,M,Dan McDonald,M,M-M,Jay Inslee,D,M,0.0,56.12243060332874,,,,,,,,,,MEDSL,1.0,1.0,2.0,2.0
+2000-H-VA-08,2000,H,VA,8,0,party,4,1,D,M,0,James P. Moran,0.0,0,0.0,1.0,0.0,1.0,Jim Moran,M,Demaris H. Miller,F,M-F,Jim Moran,D,M,0.0,65.0364443035969,,,,,,,,,,MEDSL,0.0,0.0,1.0,0.0
+2000-H-VA-09,2000,H,VA,9,0,party,2,1,D,M,0,Frederick Boucher,0.0,0,0.0,0.0,0.0,0.0,Rick Boucher,M,Michael Osborne,M,M-M,Rick Boucher,D,M,0.0,69.8536248304314,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-VA-10,2000,H,VA,10,0,party,3,1,R,M,0,Frank R. Wolf,0.0,0,,0.0,,0.0,,,Frank Wolf,M,R only,Frank Wolf,R,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-VA-11,2000,H,VA,11,0,party,4,1,R,M,0,Thomas Davis,0.0,1,0.0,0.0,0.0,0.0,Mike Corrigan,M,Tom Davis,M,M-M,Tom Davis,R,M,0.0,35.68740645713064,,,,,,,,,,MEDSL,1.0,1.0,1.0,1.0
+2000-H-VT-00,2000,H,VT,0,0,party,6,1,O,,0,Bernard Sanders,0.0,0,0.0,1.0,0.0,1.0,Pete Diamondstone,M,Karenann Kerin,F,M-F,Bernie Sanders,O,,,22.30062037521489,63.18,,,,,,,,,MEDSL,0.0,0.0,2.0,2.0
+2000-H-WA-01,2000,H,WA,1,0,blanket,3,1,D,M,0,Jay Inslee,0.0,1,0.0,0.0,0.0,0.0,Jay Inslee,M,Dan McDonald,M,M-M,Jay Inslee,D,M,0.0,56.12243060332874,,,,,,,,,,MEDSL,1.0,1.0,2.0,2.0
 2000-H-WA-02,2000,H,WA,2,0,blanket,4,0,,,1,Jack Metcalf,0.0,0,0.0,0.0,0.0,0.0,Rick Larsen,M,John Koster,M,M-M,Rick Larsen,D,M,0.0,52.12548484234402,,,,,,,,,,MEDSL,0.0,0.0,2.0,2.0
-2000-H-WA-03,2000,H,WA,3,0,blanket,3,0,,,1,Brian Baird,0.0,2,0.0,0.0,0.0,0.0,Brian Baird,M,Trent Matson,M,M-M,Brian Baird,D,M,0.0,58.12409538844066,,,,,,,,,,MEDSL,2.0,2.0,2.0,2.0
-2000-H-WA-04,2000,H,WA,4,0,blanket,3,0,,,1,Doc Hastings,0.0,0,0.0,0.0,0.0,0.0,Jim Davis,M,Doc Hastings,M,M-M,Doc Hastings,R,M,0.0,37.94120704891615,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-WA-05,2000,H,WA,5,0,blanket,3,0,,,1,George Nethercutt,0.0,0,0.0,0.0,0.0,0.0,Tom Keefe,M,George Nethercutt,M,M-M,George Nethercutt,R,M,0.0,40.4163960602463,,,,,,,,,,MEDSL,0.0,0.0,2.0,2.0
-2000-H-WA-06,2000,H,WA,6,0,blanket,3,0,,,1,Norman D. Dicks,0.0,0,0.0,0.0,0.0,0.0,Norm Dicks,M,Bob Lawrence,M,M-M,Norm Dicks,D,M,0.0,67.54388121343233,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
-2000-H-WA-07,2000,H,WA,7,0,blanket,3,0,,,1,Jim McDermott,0.0,0,0.0,,0.0,,Jim McDermott,M,,,D only,Jim McDermott,D,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
-2000-H-WA-08,2000,H,WA,8,0,blanket,3,0,,,1,Jennifer Dunn,1.0,1,1.0,1.0,1.0,1.0,Heidi Behrens-Benedict,F,Jennifer Dunn,F,F-F,Jennifer Dunn,R,F,1.0,36.41372801432344,,,,,,,,,,MEDSL,1.0,0.0,2.0,0.0
-2000-H-WA-09,2000,H,WA,9,0,blanket,3,0,,,1,Adam Smith,0.0,0,0.0,0.0,0.0,0.0,Adam Smith,M,Chris Vance,M,M-M,Adam Smith,D,M,0.0,63.82681959117511,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-WA-03,2000,H,WA,3,0,blanket,3,1,D,M,0,Brian Baird,0.0,2,0.0,0.0,0.0,0.0,Brian Baird,M,Trent Matson,M,M-M,Brian Baird,D,M,0.0,58.12409538844066,,,,,,,,,,MEDSL,2.0,2.0,2.0,2.0
+2000-H-WA-04,2000,H,WA,4,0,blanket,3,1,R,M,0,Doc Hastings,0.0,0,0.0,0.0,0.0,0.0,Jim Davis,M,Doc Hastings,M,M-M,Doc Hastings,R,M,0.0,37.94120704891615,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-WA-05,2000,H,WA,5,0,blanket,3,1,R,M,0,George Nethercutt,0.0,0,0.0,0.0,0.0,0.0,Tom Keefe,M,George Nethercutt,M,M-M,George Nethercutt,R,M,0.0,40.4163960602463,,,,,,,,,,MEDSL,0.0,0.0,2.0,2.0
+2000-H-WA-06,2000,H,WA,6,0,blanket,3,1,D,M,0,Norman D. Dicks,0.0,0,0.0,0.0,0.0,0.0,Norm Dicks,M,Bob Lawrence,M,M-M,Norm Dicks,D,M,0.0,67.54388121343233,,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
+2000-H-WA-07,2000,H,WA,7,0,blanket,3,1,D,M,0,Jim McDermott,0.0,0,0.0,,0.0,,Jim McDermott,M,,,D only,Jim McDermott,D,M,0.0,,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
+2000-H-WA-08,2000,H,WA,8,0,blanket,3,1,R,F,0,Jennifer Dunn,1.0,1,1.0,1.0,1.0,1.0,Heidi Behrens-Benedict,F,Jennifer Dunn,F,F-F,Jennifer Dunn,R,F,1.0,36.41372801432344,,,,,,,,,,MEDSL,1.0,0.0,2.0,0.0
+2000-H-WA-09,2000,H,WA,9,0,blanket,3,1,D,M,0,Adam Smith,0.0,0,0.0,0.0,0.0,0.0,Adam Smith,M,Chris Vance,M,M-M,Adam Smith,D,M,0.0,63.82681959117511,,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
 2000-H-WI-01,2000,H,WI,1,0,party,2,1,R,M,0,Paul D. Ryan,0.0,0,0.0,0.0,0.0,0.0,Jeffrey Thomas,M,Paul Ryan,M,M-M,Paul Ryan,R,M,0.0,33.353095907271005,56.97,,,,,,,,,MEDSL,0.0,0.0,1.0,1.0
 2000-H-WI-02,2000,H,WI,2,0,party,2,1,D,F,0,Tammy Baldwin,1.0,1,1.0,0.0,1.0,0.0,Tammy Baldwin,F,John Sharpless,M,F-M,Tammy Baldwin,D,F,1.0,51.39895526234733,62.5,,,,,,,,,MEDSL,1.0,0.0,3.0,2.0
 2000-H-WI-03,2000,H,WI,3,0,party,2,1,D,M,0,Ron Kind,0.0,0,0.0,1.0,0.0,1.0,Ron Kind,M,Susan Tully,F,M-F,Ron Kind,D,M,0.0,63.96592023476844,59.35,,,,,,,,,MEDSL,0.0,0.0,0.0,0.0
@@ -3216,7 +3216,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2002-H-TX-29,2002,H,TX,29,0,party,2,1,D,M,0,Gene Green,0.0,0,0.0,,0.0,,Gene Green,M,,,D only,Gene Green,D,M,0.0,,60.6,,,,,,,,,FEC,0.0,0.0,0.0,0.0
 2002-H-TX-30,2002,H,TX,30,0,party,3,1,D,F,0,Eddie Bernice Johnson,1.0,0,1.0,0.0,1.0,0.0,Eddie Bernice Johnson,F,Ron Bush,M,F-M,Eddie Bernice Johnson,D,F,1.0,75.43171048058257,69.1,,,,,,,,,FEC,1.0,0.0,4.0,3.0
 2002-H-TX-31,2002,H,TX,31,0,party,5,0,,,1,,,0,0.0,0.0,0.0,0.0,David Bagley,M,John R. Carter,M,M-M,John R. Carter,R,M,0.0,28.36990092398179,28.400000000000006,,,,,,,,,FEC,0.0,0.0,0.0,0.0
-2002-H-TX-32,2002,H,TX,32,0,party,4,0,,,1,,,0,1.0,0.0,1.0,0.0,Pauline K. Dixon,F,Pete Sessions,M,F-M,Pete Sessions,R,M,0.0,30.931969788852747,35.1,,,,,,,,,FEC,0.0,0.0,1.0,1.0
+2002-H-TX-32,2002,H,TX,32,0,party,4,1,R,M,0,,,0,1.0,0.0,1.0,0.0,Pauline K. Dixon,F,Pete Sessions,M,F-M,Pete Sessions,R,M,0.0,30.931969788852747,35.1,,,,,,,,,FEC,0.0,0.0,1.0,1.0
 2002-H-UT-01,2002,H,UT,1,0,party,6,0,,,1,James Hansen,0.0,0,0.0,0.0,0.0,0.0,Dave Thomas,M,Rob Bishop,M,M-M,Rob Bishop,R,M,0.0,37.694233302351044,,,,,,,,,,FEC,0.0,0.0,2.0,2.0
 2002-H-UT-02,2002,H,UT,2,0,party,4,1,D,M,0,Jim Matheson,0.0,0,0.0,0.0,0.0,0.0,Jim Matheson,M,John Swallow,M,M-M,Jim Matheson,D,M,0.0,50.37314620691537,,,,,,,,,,FEC,0.0,0.0,1.0,1.0
 2002-H-UT-03,2002,H,UT,3,0,party,4,1,R,M,0,Christopher Cannon,0.0,0,1.0,0.0,1.0,0.0,Nancy Jane Woodside,F,Chris Cannon,M,F-M,Chris Cannon,R,M,0.0,30.063254821745616,,,,,,,,,,FEC,0.0,0.0,1.0,1.0
@@ -3231,7 +3231,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2002-H-VA-09,2002,H,VA,9,0,party,2,1,D,M,0,Frederick Boucher,0.0,0,0.0,0.0,0.0,0.0,"Frederick C. ""Rick"" Boucher",M,Jay K. Katzen,M,M-M,"Frederick C. ""Rick"" Boucher",D,M,0.0,65.7734750346695,,,,,,,,,,FEC,0.0,0.0,0.0,0.0
 2002-H-VA-10,2002,H,VA,10,0,party,2,1,R,M,0,Frank R. Wolf,0.0,0,0.0,0.0,0.0,0.0,John B. Stevens Jr.,M,Frank R. Wolf,M,M-M,Frank R. Wolf,R,M,0.0,28.171841790545354,,,,,,,,,,FEC,0.0,0.0,0.0,0.0
 2002-H-VA-11,2002,H,VA,11,0,party,2,1,R,M,0,Thomas Davis,0.0,0,,0.0,,0.0,,,Thomas M. Davis III,M,R only,Thomas M. Davis III,R,M,0.0,,,,,,,,,,,FEC,0.0,0.0,1.0,1.0
-2002-H-VT-00,2002,H,VT,0,0,party,5,0,,,1,Bernard Sanders,0.0,0,0.0,1.0,,0.0,,,"William ""Bill"" Meub",M,R only,Bernie Sanders,O,,,,55.45,,,,,,,,,FEC,0.0,0.0,3.0,3.0
+2002-H-VT-00,2002,H,VT,0,0,party,5,1,O,,0,Bernard Sanders,0.0,0,0.0,1.0,,0.0,,,"William ""Bill"" Meub",M,R only,Bernie Sanders,O,,,,55.45,,,,,,,,,FEC,0.0,0.0,3.0,3.0
 2002-H-WA-01,2002,H,WA,1,0,blanket,3,1,D,M,0,Jay Inslee,0.0,0,0.0,0.0,0.0,0.0,Jay Inslee,M,Joe Marine,M,M-M,Jay Inslee,D,M,0.0,57.39273479120448,55.51,,,,,,,,,FEC,1.0,1.0,2.0,2.0
 2002-H-WA-02,2002,H,WA,2,0,blanket,4,1,D,M,0,Rick Larsen,0.0,0,0.0,1.0,0.0,1.0,Rick Larsen,M,Norma Smith,F,M-F,Rick Larsen,D,M,0.0,52.242873438040334,50.74,,,,,,,,,FEC,0.0,0.0,2.0,2.0
 2002-H-WA-03,2002,H,WA,3,0,blanket,2,1,D,M,0,Brian Baird,0.0,0,0.0,0.0,0.0,0.0,Brian Baird,M,Joseph Zarelli,M,M-M,Brian Baird,D,M,0.0,61.689658561312584,49.1,,,,,,,,,FEC,2.0,2.0,2.0,2.0
@@ -3960,7 +3960,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2006-H-MI-04,2006,H,MI,4,0,party,4,1,R,M,0,Dave Camp,0.0,0,0.0,0.0,0.0,0.0,Mike Huckleberry,M,Dave Camp,M,M-M,Dave Camp,R,M,0.0,38.51694768748487,44.57,,,,,,,,,FEC,0.0,0.0,2.0,2.0
 2006-H-MI-05,2006,H,MI,5,0,party,4,1,D,M,0,Dale E. Kildee,0.0,0,0.0,0.0,0.0,0.0,Dale E. Kildee,M,Eric J. Klammer,M,M-M,Dale E. Kildee,D,M,0.0,74.29049751621419,59.18,,,,,,,,,FEC,0.0,0.0,2.0,2.0
 2006-H-MI-06,2006,H,MI,6,0,party,3,1,R,M,0,Fred Upton,0.0,0,0.0,0.0,0.0,0.0,Kim Clark,M,Fred Upton,M,M-M,Fred Upton,R,M,0.0,38.501447406567635,46.65,,,,,,,,,FEC,0.0,0.0,1.0,1.0
-2006-H-MI-07,2006,H,MI,7,0,party,5,0,,,1,John Schwarz,0.0,0,1.0,0.0,1.0,0.0,Sharon Marie Renier,F,Tim Walberg,M,F-M,Tim Walberg,R,M,0.0,47.93990119695506,45.25,,,,,,,,,FEC,0.0,0.0,3.0,2.0
+2006-H-MI-07,2006,H,MI,7,0,party,5,1,R,M,0,John Schwarz,0.0,0,1.0,0.0,1.0,0.0,Sharon Marie Renier,F,Tim Walberg,M,F-M,Tim Walberg,R,M,0.0,47.93990119695506,45.25,,,,,,,,,FEC,0.0,0.0,3.0,2.0
 2006-H-MI-08,2006,H,MI,8,0,party,4,1,R,M,0,Mike Rogers,0.0,0,0.0,0.0,0.0,0.0,Jim Marcinkowski,M,Mike Rogers,M,M-M,Mike Rogers,R,M,0.0,43.71205395498024,45.74,,,,,,,,,FEC,1.0,1.0,3.0,3.0
 2006-H-MI-09,2006,H,MI,9,0,party,4,1,R,M,0,Joseph Knollenberg,0.0,0,1.0,1.0,1.0,0.0,Nancy Skinner,F,Joe Knollenberg,M,F-M,Joe Knollenberg,R,M,0.0,47.26491611421799,49.15,,,,,,,,,FEC,0.0,0.0,0.0,0.0
 2006-H-MI-10,2006,H,MI,10,0,party,5,1,R,F,0,Candice S. Miller,1.0,1,0.0,1.0,0.0,1.0,Robert Denison,M,Candice S. Miller,F,M-F,Candice S. Miller,R,F,1.0,32.108234348520064,43.19,,,,,,,,,FEC,1.0,0.0,1.0,0.0
@@ -4800,7 +4800,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2010-H-FL-18,2010,H,FL,18,0,party,2,1,R,F,0,Ileana Ros-Lehtinen,1.0,1,0.0,1.0,0.0,1.0,Rolando A. Banciella,M,Ileana Ros-Lehtinen,F,M-F,Ileana Ros-Lehtinen,R,F,1.0,31.1147750597261,51.0,-2.71,1.04,24.2,6.2,67.0,1.4,30.1,40010.0,FEC,1.0,0.0,3.0,2.0
 2010-H-FL-19,2010,H,FL,19,0,party,3,1,D,M,0,Theodore E. Deutch,0.0,0,0.0,0.0,0.0,0.0,Ted Deutch,M,Joe Budd,M,M-M,Ted Deutch,D,M,0.0,62.65587129027515,65.0,13.29,0.26,62.2,12.4,20.8,2.5,31.3,45737.0,FEC,0.0,0.0,1.0,1.0
 2010-H-FL-20,2010,H,FL,20,0,party,5,1,D,F,0,Debbie Wasserman Schultz,1.0,1,1.0,2.0,1.0,1.0,Debbie Wasserman Schultz,F,Karen Harrington,F,F-F,Debbie Wasserman Schultz,D,F,1.0,61.21956849215219,63.0,11.27,0.04,50.6,12.2,32.4,3.3,36.9,52713.0,FEC,1.0,0.0,2.0,1.0
-2010-H-FL-21,2010,H,FL,21,0,party,1,0,,,1,Lincoln Diaz-Balart,0.0,0,,0.0,,0.0,,,Mario Diaz-Balart,M,R only,Mario Diaz-Balart,R,M,0.0,,49.0,-4.96,0.0,13.1,6.1,77.3,2.7,26.7,43127.0,FEC,0.0,0.0,0.0,0.0
+2010-H-FL-21,2010,H,FL,21,0,party,1,1,R,M,0,Lincoln Diaz-Balart,0.0,0,,0.0,,0.0,,,Mario Diaz-Balart,M,R only,Mario Diaz-Balart,R,M,0.0,,49.0,-4.96,0.0,13.1,6.1,77.3,2.7,26.7,43127.0,FEC,0.0,0.0,0.0,0.0
 2010-H-FL-22,2010,H,FL,22,0,party,2,1,D,M,0,Ron Klein,0.0,0,0.0,0.0,0.0,0.0,Ron Klein,M,Allen West,M,M-M,Allen West,R,M,0.0,45.63636862465363,52.0,-0.46,0.44,72.6,6.6,16.5,2.6,39.3,57929.0,FEC,0.0,0.0,2.0,2.0
 2010-H-FL-23,2010,H,FL,23,0,party,2,1,D,M,0,Alcee L. Hastings,0.0,0,0.0,0.0,0.0,0.0,Alcee L. Hastings,M,Bernard Sansaricq,M,M-M,Alcee L. Hastings,D,M,0.0,79.11606578115116,83.0,28.79,1.68,21.2,55.9,19.6,1.6,17.1,34974.0,FEC,0.0,0.0,0.0,0.0
 2010-H-FL-24,2010,H,FL,24,0,party,3,1,D,F,0,Suzanne Kosmas,1.0,1,1.0,2.0,1.0,1.0,Suzanne Kosmas,F,"Sandra ""Sandy"" Adams",F,F-F,"Sandra ""Sandy"" Adams",R,F,1.0,40.33505365104771,49.0,-4.46,7.8,69.8,8.0,17.3,2.8,28.8,49434.0,FEC,1.0,0.0,1.0,0.0
@@ -6900,7 +6900,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2018-H-OR-04,2018,H,OR,4,0,party,4,1,D,M,0,Peter A. DeFazio,0.0,0,0.0,1.0,0.0,0.0,Peter A. DeFazio,M,Art Robinson,M,M-M,Peter A. DeFazio,D,M,0.0,57.79455256366234,50.04999923706055,-0.39,28.23,83.2,0.9,8.5,2.3,28.1,55886.0,FEC,0.0,0.0,1.0,1.0
 2018-H-OR-05,2018,H,OR,5,0,party,4,1,D,M,0,Kurt Schrader,0.0,0,0.0,0.0,0.0,0.0,Kurt Schrader,M,Mark Callahan,M,M-M,Kurt Schrader,D,M,0.0,56.814108806767436,52.27000045776367,0.83,15.74,73.5,0.8,17.7,2.8,32.0,68757.0,FEC,1.0,1.0,4.0,4.0
 2018-H-PA-01,2018,H,PA,1,0,party,2,1,R,M,0,Robert A. Brady,0.0,0,1.0,0.0,0.0,0.0,Scott Wallace,M,Brian Fitzpatrick,M,M-M,Brian Fitzpatrick,R,M,0.0,48.740441118502844,51.040000915527344,-0.35,7.82,81.9,4.4,5.5,6.2,42.6,93474.0,FEC,0.0,0.0,3.0,3.0
-2018-H-PA-02,2018,H,PA,2,0,party,2,0,,,1,Dwight Evans,0.0,0,1.0,0.0,0.0,0.0,Brendan F. Boyle,M,David Torres,M,M-M,Brendan F. Boyle,D,M,0.0,79.01694210375182,74.54000091552734,24.1,0.0,37.3,23.2,27.9,8.8,22.6,46248.0,FEC,0.0,0.0,0.0,0.0
+2018-H-PA-02,2018,H,PA,2,0,party,2,1,D,M,0,Dwight Evans,0.0,0,1.0,0.0,0.0,0.0,Brendan F. Boyle,M,David Torres,M,M-M,Brendan F. Boyle,D,M,0.0,79.01694210375182,74.54000091552734,24.1,0.0,37.3,23.2,27.9,8.8,22.6,46248.0,FEC,0.0,0.0,0.0,0.0
 2018-H-PA-03,2018,H,PA,3,0,party,2,1,D,M,0,Mike Kelly,0.0,0,0.0,0.0,0.0,0.0,Dwight Evans,M,Bryan E. Leib,M,M-M,Dwight Evans,D,M,0.0,93.38077968291898,92.8499984741211,41.39,0.0,31.1,55.5,4.3,5.6,40.6,49897.0,FEC,0.0,0.0,1.0,1.0
 2018-H-PA-04,2018,H,PA,4,0,party,2,0,,,1,Scott Perry,0.0,0,2.0,0.0,1.0,0.0,Madeleine Dean,F,Dan David,M,F-M,Madeleine Dean,D,F,1.0,63.52243754335703,60.060001373291016,7.89,4.01,75.6,9.5,5.7,6.7,48.5,91030.0,FEC,1.0,1.0,3.0,3.0
 2018-H-PA-05,2018,H,PA,5,0,party,2,0,,,1,Glenn Thompson,0.0,0,6.0,1.0,1.0,1.0,Mary Gay Scanlon,F,Pearl Kim,F,F-F,Mary Gay Scanlon,D,F,1.0,65.18866871886425,64.54000091552734,13.09,0.37,60.8,25.3,4.5,7.0,39.2,71880.0,FEC,0.0,0.0,1.0,1.0
@@ -7796,7 +7796,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2022-H-NY-07,2022,H,NY,7,0,party,2,1,D,F,0,Nydia M. Velázquez,1.0,0,1.0,0.0,1.0,0.0,Nydia M. Velazquez,F,Juan Pagan,M,F-M,Nydia M. Velazquez,D,F,1.0,80.68683730667928,,29.34,0.0,38.1,10.5,32.9,13.2,49.4,91286.0,FEC,1.0,0.0,4.0,3.0
 2022-H-NY-08,2022,H,NY,8,0,party,2,1,D,M,0,Hakeem S. Jeffries,0.0,0,1.0,0.0,0.0,0.0,Hakeem S. Jeffries,M,Yuri Dashevsky,M,M-M,Hakeem S. Jeffries,D,M,0.0,71.72413293856188,,24.51,0.0,28.8,39.5,17.2,8.0,34.5,59764.0,FEC,0.0,0.0,0.0,0.0
 2022-H-NY-09,2022,H,NY,9,0,party,2,1,D,F,0,Yvette D. Clarke,1.0,0,1.0,,1.0,,Yvette D. Clarke,F,,,D only,Yvette D. Clarke,D,F,1.0,,,23.68,0.0,31.7,40.2,12.4,8.1,40.4,72091.0,FEC,1.0,0.0,1.0,0.0
-2022-H-NY-10,2022,H,NY,10,0,party,3,0,,,1,Jerrold Nadler,0.0,0,6.0,1.0,0.0,1.0,Daniel Goldman,M,Benine A. Hamdan,F,M-F,Daniel Goldman,D,M,0.0,84.67728327357098,,33.71,0.0,49.4,5.8,19.7,19.6,62.2,116821.0,FEC,0.0,0.0,1.0,1.0
+2022-H-NY-10,2022,H,NY,10,0,party,3,1,D,M,0,Jerrold Nadler,0.0,0,6.0,1.0,0.0,1.0,Daniel Goldman,M,Benine A. Hamdan,F,M-F,Daniel Goldman,D,M,0.0,84.67728327357098,,33.71,0.0,49.4,5.8,19.7,19.6,62.2,116821.0,FEC,0.0,0.0,1.0,1.0
 2022-H-NY-11,2022,H,NY,11,0,party,2,1,R,F,0,Nicole Malliotakis,1.0,0,1.0,1.0,0.0,1.0,Max N. Rose,M,Nicole Malliotakis,F,M-F,Nicole Malliotakis,R,F,1.0,38.23411948262182,,-6.13,0.0,49.8,6.8,18.8,20.9,35.9,88756.0,FEC,2.0,1.0,4.0,3.0
 2022-H-NY-12,2022,H,NY,12,0,party,3,1,D,M,0,Carolyn B. Maloney,1.0,0,2.0,0.0,0.0,0.0,Jerrold L. Nadler,M,Michael K. Zumbluskas,M,M-M,Jerrold L. Nadler,D,M,0.0,81.97483912300102,,33.78,0.0,63.4,4.9,12.5,13.2,81.1,149367.0,FEC,1.0,1.0,3.0,3.0
 2022-H-NY-13,2022,H,NY,13,0,party,1,1,D,M,0,Adriano Espaillat,0.0,0,0.0,,0.0,,Adriano Espaillat,M,,,D only,Adriano Espaillat,D,M,0.0,,,36.56,0.0,16.0,24.1,51.2,5.3,36.9,50491.0,FEC,0.0,0.0,3.0,3.0
@@ -8062,7 +8062,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2024-H-CO-01,2024,H,CO,1,0,party,6,1,D,F,0,Diana DeGette,1.0,1,1.0,0.0,1.0,0.0,Diana DeGette,F,Valdamar Archuleta,M,F-M,Diana DeGette,D,F,1.0,78.00792443485336,,29.44,0.01,53.4,8.8,28.3,3.7,58.7,93102.0,MEDSL,2.0,1.0,5.0,4.0
 2024-H-CO-02,2024,H,CO,2,0,party,6,1,D,M,0,Joe Neguse,0.0,0,0.0,0.0,0.0,0.0,Joe Neguse,M,Marshall Dawson,M,M-M,Joe Neguse,D,M,0.0,70.2601158206924,,20.45,16.05,76.5,1.0,14.1,3.2,63.6,100659.0,MEDSL,0.0,0.0,0.0,0.0
 2024-H-CO-03,2024,H,CO,3,0,party,4,0,,,1,Lauren Boebert,1.0,1,0.0,0.0,0.0,0.0,Adam Frisch,M,Jeff Hurd,M,M-M,Jeff Hurd,R,M,0.0,47.42201209066436,,-4.8,36.57,66.0,0.7,26.6,0.9,35.7,71165.0,MEDSL,1.0,1.0,4.0,4.0
-2024-H-CO-04,2024,H,CO,4,0,party,5,0,,,1,Greg Lopez,0.0,0,1.0,2.0,1.0,1.0,Trisha Calvarese,F,Lauren Boebert,F,F-F,Lauren Boebert,R,F,1.0,43.93598498816698,,-9.4,26.67,72.0,2.1,16.1,4.2,49.4,120070.0,MEDSL,1.0,0.0,2.0,1.0
+2024-H-CO-04,2024,H,CO,4,0,party,5,1,R,F,0,Greg Lopez,0.0,0,1.0,2.0,1.0,1.0,Trisha Calvarese,F,Lauren Boebert,F,F-F,Lauren Boebert,R,F,1.0,43.93598498816698,,-9.4,26.67,72.0,2.1,16.1,4.2,49.4,120070.0,MEDSL,1.0,0.0,2.0,1.0
 2024-H-CO-05,2024,H,CO,5,0,party,7,0,,,1,Doug Lamborn,0.0,0,1.0,0.0,1.0,0.0,River Gassen,F,Jeff Crank,M,F-M,Jeff Crank,R,M,0.0,42.779332516132015,,-4.82,9.26,63.9,5.4,19.7,3.1,43.0,91125.0,MEDSL,0.0,0.0,3.0,3.0
 2024-H-CO-06,2024,H,CO,6,0,party,5,1,D,M,0,Jason Crow,0.0,0,0.0,0.0,0.0,0.0,Jason Crow,M,John Fabbricatore,M,M-M,Jason Crow,D,M,0.0,60.528579107686795,,10.68,0.86,52.9,10.2,24.3,6.2,48.0,103252.0,MEDSL,0.0,0.0,1.0,1.0
 2024-H-CO-07,2024,H,CO,7,0,party,5,1,D,F,0,Brittany Pettersen,1.0,1,1.0,0.0,1.0,0.0,Brittany Pettersen,F,Sergei Matveyuk,M,F-M,Brittany Pettersen,D,F,1.0,57.35045417935035,,7.6,15.6,74.1,1.4,16.1,3.0,52.2,104378.0,MEDSL,1.0,0.0,1.0,0.0
@@ -8092,7 +8092,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2024-H-FL-17,2024,H,FL,17,0,party,3,1,R,M,0,W. Gregory Steube,0.0,0,0.0,0.0,0.0,0.0,Manny Lopez,M,Greg Steube,M,M-M,Greg Steube,R,M,0.0,36.09592180964351,,-11.06,5.12,71.2,4.9,17.5,1.7,35.2,79214.0,MEDSL,0.0,0.0,1.0,1.0
 2024-H-FL-18,2024,H,FL,18,0,party,2,1,R,M,0,Scott Franklin,0.0,0,1.0,0.0,1.0,0.0,Andrea Doria Kale,F,Scott Franklin,M,F-M,Scott Franklin,R,M,0.0,34.69680139904352,,-13.99,19.84,50.5,12.4,32.0,1.5,22.3,64757.0,MEDSL,0.0,0.0,0.0,0.0
 2024-H-FL-19,2024,H,FL,19,0,party,2,1,R,M,0,Byron Donalds,0.0,0,1.0,0.0,1.0,0.0,Kari Lerner,F,Byron Donalds,M,F-M,Byron Donalds,R,M,0.0,33.68354716581759,,-13.66,1.9,66.4,6.3,21.4,1.7,39.3,88378.0,MEDSL,0.0,0.0,2.0,2.0
-2024-H-FL-20,2024,H,FL,20,0,party,1,0,,,1,Sheila Cherfilus-McCormick,1.0,1,1.0,,1.0,,Sheila Cherfilus-McCormick,F,,,D only,Sheila Cherfilus-McCormick,D,F,1.0,,,21.57,0.91,17.6,48.1,27.0,2.8,27.8,70263.0,MEDSL,1.0,0.0,1.0,0.0
+2024-H-FL-20,2024,H,FL,20,0,party,1,1,D,F,0,Sheila Cherfilus-McCormick,1.0,1,1.0,,1.0,,Sheila Cherfilus-McCormick,F,,,D only,Sheila Cherfilus-McCormick,D,F,1.0,,,21.57,0.91,17.6,48.1,27.0,2.8,27.8,70263.0,MEDSL,1.0,0.0,1.0,0.0
 2024-H-FL-21,2024,H,FL,21,0,party,3,1,R,M,0,Brian J. Mast,0.0,0,0.0,0.0,0.0,0.0,Thomas Witkop,M,Brian Mast,M,M-M,Brian Mast,R,M,0.0,38.175631257702,,-7.45,3.54,58.9,13.6,20.6,2.3,37.4,86626.0,MEDSL,0.0,0.0,4.0,4.0
 2024-H-FL-22,2024,H,FL,22,0,party,2,1,D,F,0,Lois Frankel,1.0,1,1.0,1.0,1.0,0.0,Lois Frankel,F,Dan Franzese,M,F-M,Lois Frankel,D,F,1.0,54.95562291471313,,4.32,0.21,47.0,17.7,28.4,2.5,40.5,83106.0,MEDSL,1.0,0.0,2.0,1.0
 2024-H-FL-23,2024,H,FL,23,0,party,2,1,D,M,0,Jared Moskowitz,0.0,0,0.0,2.0,0.0,0.0,Jared Moskowitz,M,Joe Kaufman,M,M-M,Jared Moskowitz,D,M,0.0,52.44512004530919,,2.38,0.0,49.9,14.6,24.2,3.1,46.2,90649.0,MEDSL,0.0,0.0,1.0,1.0

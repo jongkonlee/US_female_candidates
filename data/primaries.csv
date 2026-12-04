@@ -304,11 +304,11 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1990-H-LA-04,1990,H,LA,4,0,jungle,R,jungle,1,0,1,0,1,M,Jim Mccrery,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1990-H-LA-05,1990,H,LA,5,0,jungle,D,jungle,2,0,2,0,1,M,Jerry Huckaby,M,84.19707,0.0,,84.19707,0,Pettigrew-Owen-Wanless
 1990-H-LA-05,1990,H,LA,5,0,jungle,R,jungle,1,0,1,0,0,,Bradley T Roark,M,,0.0,,,0,Pettigrew-Owen-Wanless
-1990-H-LA-06,1990,H,LA,6,0,jungle,R,jungle,1,0,1,0,0,,Richard Baker,M,,0.0,,,0,Pettigrew-Owen-Wanless
+1990-H-LA-06,1990,H,LA,6,0,jungle,R,jungle,1,0,1,0,1,M,Richard Baker,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1990-H-LA-07,1990,H,LA,7,0,jungle,D,jungle,2,0,2,0,1,M,James A Hayes,M,93.34189,0.0,,93.34189,0,Pettigrew-Owen-Wanless
 1990-H-LA-07,1990,H,LA,7,0,jungle,R,jungle,1,0,1,0,0,,David Thibodaux,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1990-H-LA-08,1990,H,LA,8,0,jungle,D,jungle,2,0,2,0,0,,Cleo Fields,M,67.87217,0.0,,67.87217,0,Pettigrew-Owen-Wanless
-1990-H-LA-08,1990,H,LA,8,0,jungle,R,jungle,1,0,1,0,0,,Clyde Holloway,M,,0.0,,,0,Pettigrew-Owen-Wanless
+1990-H-LA-08,1990,H,LA,8,0,jungle,R,jungle,1,0,1,0,1,M,Clyde Holloway,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1990-H-MA-01,1990,H,MA,1,0,party,D,uncontested,1,0,1,0,0,,John R Arden,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1990-H-MA-01,1990,H,MA,1,0,party,R,uncontested,1,0,1,0,1,M,Silvio O Conte,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1990-H-MA-02,1990,H,MA,2,0,party,D,contested,2,0,2,0,1,M,Richard E Neal,M,63.616189999999996,0.0,,63.616189999999996,0,Pettigrew-Owen-Wanless
@@ -678,7 +678,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1990-H-SC-06,1990,H,SC,6,0,party,D,uncontested,1,0,1,0,1,M,Robert M Tallon,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1990-H-SD-00,1990,H,SD,0,0,party,D,uncontested,1,0,1,0,1,M,Tim Johnson,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1990-H-SD-00,1990,H,SD,0,0,party,R,uncontested,1,0,1,0,0,,Don Frankenfeld,M,,0.0,,,0,Pettigrew-Owen-Wanless
-1990-H-TN-01,1990,H,TN,1,0,party,R,uncontested,1,0,1,0,0,,James H Quillen,M,,0.0,,,0,Pettigrew-Owen-Wanless
+1990-H-TN-01,1990,H,TN,1,0,party,R,uncontested,1,0,1,0,1,M,James H Quillen,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1990-H-TN-02,1990,H,TN,2,0,party,R,uncontested,1,0,1,0,1,M,John J Jr Duncan,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1990-H-TN-03,1990,H,TN,3,0,party,D,contested,2,1,1,0,1,F,Marilyn Lloyd,F,85.97229,1.0,85.97229,14.027709999999999,1,Pettigrew-Owen-Wanless
 1990-H-TN-03,1990,H,TN,3,0,party,R,uncontested,1,0,1,0,0,,Grady L Rhoden,M,,0.0,,,0,Pettigrew-Owen-Wanless
@@ -884,7 +884,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1992-H-AR-02,1992,H,AR,2,0,party,R,uncontested,1,0,1,0,0,,Dennis Scott,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1992-H-AR-03,1992,H,AR,3,0,party,D,runoff,4,0,4,0,0,,John Vanwinkle,M,39.99793,0.0,,39.99793,0,Pettigrew-Owen-Wanless
 1992-H-AR-03,1992,H,AR,3,0,party,R,contested,3,0,3,0,0,,Tim Hutchinson,M,52.99911,0.0,,52.99911,0,Pettigrew-Owen-Wanless
-1992-H-AR-04,1992,H,AR,4,0,party,D,contested,3,0,3,0,0,,Beryl F Anthony,M,39.95063,0.0,,39.95063,0,Pettigrew-Owen-Wanless
+1992-H-AR-04,1992,H,AR,4,0,party,D,contested,3,0,3,0,1,M,Beryl F Anthony,M,39.95063,0.0,,39.95063,0,Pettigrew-Owen-Wanless
 1992-H-AR-04,1992,H,AR,4,0,party,R,uncontested,1,0,1,0,0,,Jay Dickey,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1992-H-AZ-01,1992,H,AZ,1,0,party,D,contested,2,0,2,0,0,,Sam Coopersmith,M,73.53623999999999,0.0,,73.53623999999999,0,Pettigrew-Owen-Wanless
 1992-H-AZ-01,1992,H,AZ,1,0,party,R,contested,5,0,5,0,1,M,John J Rhodes,M,32.92114,0.0,,32.92114,0,Pettigrew-Owen-Wanless
@@ -1122,7 +1122,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1992-H-IL-07,1992,H,IL,7,0,party,R,uncontested,1,0,1,0,0,,Norman G. Boccio,M,,0.0,,,0,
 1992-H-IL-08,1992,H,IL,8,0,party,D,uncontested,1,1,0,0,0,,Sheila A. Smith,F,,1.0,,,0,
 1992-H-IL-08,1992,H,IL,8,0,party,R,contested,2,0,2,0,1,M,Philip M Crane,M,55.37995,0.0,,55.37995,0,Pettigrew-Owen-Wanless
-1992-H-IL-09,1992,H,IL,9,0,party,D,contested,3,0,3,0,0,,Sidney Yates,M,64.5076,0.0,,64.5076,0,Pettigrew-Owen-Wanless
+1992-H-IL-09,1992,H,IL,9,0,party,D,contested,3,0,3,0,1,M,Sidney Yates,M,64.5076,0.0,,64.5076,0,Pettigrew-Owen-Wanless
 1992-H-IL-09,1992,H,IL,9,0,party,R,contested,2,0,2,0,0,,Herbert Sohn,M,56.050619999999995,0.0,,56.050619999999995,0,Pettigrew-Owen-Wanless
 1992-H-IL-10,1992,H,IL,10,0,party,D,uncontested,1,0,1,0,0,,Michael J. Kennedy,M,,0.0,,,0,
 1992-H-IL-10,1992,H,IL,10,0,party,R,contested,3,2,1,0,1,M,John Porter,M,60.084950000000006,0.0,39.91505,60.084950000000006,1,CAWP only;Pettigrew-Owen-Wanless
@@ -1187,7 +1187,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1992-H-KY-06,1992,H,KY,6,0,party,D,contested,5,0,5,0,0,,Scott Baesler,M,81.69760000000001,0.0,,81.69760000000001,0,Pettigrew-Owen-Wanless
 1992-H-KY-06,1992,H,KY,6,0,party,R,uncontested,1,0,1,0,0,,Charles W Ellinger,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1992-H-LA-01,1992,H,LA,1,0,jungle,R,jungle,5,2,3,0,1,M,Bob Livingston,M,77.50908,0.0,10.76245,77.50908,1,Pettigrew-Owen-Wanless
-1992-H-LA-02,1992,H,LA,2,0,jungle,D,jungle,2,1,1,0,0,,William J Jefferson,M,82.5991,0.0,17.4009,82.5991,1,Pettigrew-Owen-Wanless
+1992-H-LA-02,1992,H,LA,2,0,jungle,D,jungle,2,1,1,0,1,M,William J Jefferson,M,82.5991,0.0,17.4009,82.5991,1,Pettigrew-Owen-Wanless
 1992-H-LA-03,1992,H,LA,3,0,jungle,D,jungle,1,0,1,0,1,M,W J Tauzin,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1992-H-LA-03,1992,H,LA,3,0,jungle,R,jungle,1,0,1,0,0,,Paul O Boynton,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1992-H-LA-04,1992,H,LA,4,0,jungle,D,jungle,4,1,3,0,0,,Cleo Fields,M,58.91302,0.0,10.58418,58.91302,1,Pettigrew-Owen-Wanless
@@ -1196,7 +1196,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1992-H-LA-05,1992,H,LA,5,0,jungle,R,jungle,2,0,2,0,1,M,Jim Mccrery,M,95.90105,0.0,,95.90105,0,Pettigrew-Owen-Wanless
 1992-H-LA-06,1992,H,LA,6,0,jungle,D,jungle,1,0,1,0,0,,Ned Randolph,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1992-H-LA-06,1992,H,LA,6,0,jungle,R,jungle,2,0,2,0,1,M,Clyde C Holloway,M,52.53631,0.0,,52.53631,0,Pettigrew-Owen-Wanless
-1992-H-LA-07,1992,H,LA,7,0,jungle,D,jungle,1,0,1,0,0,,James A Hayes,M,,0.0,,,0,Pettigrew-Owen-Wanless
+1992-H-LA-07,1992,H,LA,7,0,jungle,D,jungle,1,0,1,0,1,M,James A Hayes,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1992-H-LA-07,1992,H,LA,7,0,jungle,R,jungle,2,0,2,0,0,,Fredric Hayes,M,76.8661,0.0,,76.8661,0,Pettigrew-Owen-Wanless
 1992-H-MA-01,1992,H,MA,1,0,party,D,uncontested,1,0,1,0,1,M,John Oliver,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1992-H-MA-01,1992,H,MA,1,0,party,R,uncontested,1,0,1,0,0,,Patrick Larkin,M,,0.0,,,0,Pettigrew-Owen-Wanless
@@ -1799,7 +1799,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1994-H-AR-04,1994,H,AR,4,0,party,R,uncontested,1,0,1,0,1,M,Jay Dickey,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-AZ-01,1994,H,AZ,1,0,party,D,uncontested,1,0,1,0,0,,Chuck Blanchard,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-AZ-01,1994,H,AZ,1,0,party,R,contested,5,3,2,0,1,M,Matt Salmon,M,38.97108,0.0,22.287409999999998,38.97108,1,Pettigrew-Owen-Wanless
-1994-H-AZ-02,1994,H,AZ,2,0,party,D,contested,2,0,2,0,0,,Ed Pastor,M,73.90648,0.0,,73.90648,0,Pettigrew-Owen-Wanless
+1994-H-AZ-02,1994,H,AZ,2,0,party,D,contested,2,0,2,0,1,M,Ed Pastor,M,73.90648,0.0,,73.90648,0,Pettigrew-Owen-Wanless
 1994-H-AZ-02,1994,H,AZ,2,0,party,R,contested,2,0,2,0,0,,Robert Macdonald,M,61.087469999999996,0.0,,61.087469999999996,0,Pettigrew-Owen-Wanless
 1994-H-AZ-03,1994,H,AZ,3,0,party,D,uncontested,1,0,1,0,0,,Howard Sprague,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-AZ-03,1994,H,AZ,3,0,party,R,uncontested,1,0,1,0,1,M,Bob Stump,M,,0.0,,,0,Pettigrew-Owen-Wanless
@@ -1874,7 +1874,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1994-H-CA-32,1994,H,CA,32,0,party,D,contested,3,0,3,0,1,M,Julian Dixon,M,89.68683,0.0,,89.68683,0,Pettigrew-Owen-Wanless
 1994-H-CA-32,1994,H,CA,32,0,party,R,contested,2,0,2,0,0,,Ernie Farhat,M,67.00310999999999,0.0,,67.00310999999999,0,Pettigrew-Owen-Wanless
 1994-H-CA-33,1994,H,CA,33,0,party,D,contested,2,1,1,0,1,F,Lucille Roybal-Allard,F,78.66212,1.0,78.66212,21.337880000000002,1,Pettigrew-Owen-Wanless
-1994-H-CA-34,1994,H,CA,34,0,party,D,uncontested,1,0,1,0,0,,Esteban Torres,M,,0.0,,,0,Pettigrew-Owen-Wanless
+1994-H-CA-34,1994,H,CA,34,0,party,D,uncontested,1,0,1,0,1,M,Esteban Torres,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-CA-34,1994,H,CA,34,0,party,R,uncontested,1,0,1,0,0,,Albert J Nunez,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-CA-35,1994,H,CA,35,0,party,D,uncontested,1,1,0,0,1,F,Maxine Waters,F,,1.0,,,0,Pettigrew-Owen-Wanless
 1994-H-CA-35,1994,H,CA,35,0,party,R,uncontested,1,0,1,0,0,,Nate Truman,M,,0.0,,,0,Pettigrew-Owen-Wanless
@@ -1989,7 +1989,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1994-H-GA-08,1994,H,GA,8,0,party,R,uncontested,1,0,1,0,0,,Saxby Chambliss,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-GA-09,1994,H,GA,9,0,party,D,uncontested,1,0,1,0,1,M,Nathan Deal,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-GA-09,1994,H,GA,9,0,party,R,contested,2,1,1,0,0,,Robert Castello,M,52.84806,0.0,47.151939999999996,52.84806,1,Pettigrew-Owen-Wanless
-1994-H-GA-10,1994,H,GA,10,0,party,D,uncontested,1,0,1,0,0,,Don Johnson,M,,0.0,,,0,Pettigrew-Owen-Wanless
+1994-H-GA-10,1994,H,GA,10,0,party,D,uncontested,1,0,1,0,1,M,Don Johnson,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-GA-10,1994,H,GA,10,0,party,R,runoff,3,0,3,0,0,,Charlie Norwood,M,37.95733,0.0,,46.8259,0,Pettigrew-Owen-Wanless
 1994-H-GA-11,1994,H,GA,11,0,party,D,uncontested,1,1,0,0,1,F,Cynthia Mckinney,F,,1.0,,,0,Pettigrew-Owen-Wanless
 1994-H-GA-11,1994,H,GA,11,0,party,R,contested,2,1,1,0,0,,Woodrow Lovett,M,58.18879999999999,0.0,41.8112,58.18879999999999,1,Pettigrew-Owen-Wanless
@@ -2035,7 +2035,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1994-H-IL-12,1994,H,IL,12,0,party,D,uncontested,1,0,1,0,1,M,Jerry Costello,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-IL-12,1994,H,IL,12,0,party,R,contested,2,1,1,0,0,,Jan Morris,F,56.01328,1.0,56.01328,43.98672,1,Pettigrew-Owen-Wanless
 1994-H-IL-13,1994,H,IL,13,0,party,D,uncontested,1,0,1,0,0,,William A. Riley,M,,0.0,,,0,
-1994-H-IL-13,1994,H,IL,13,0,party,R,uncontested,1,0,1,0,0,,Harris Fawell,M,,0.0,,,0,
+1994-H-IL-13,1994,H,IL,13,0,party,R,uncontested,1,0,1,0,1,M,Harris Fawell,M,,0.0,,,0,
 1994-H-IL-14,1994,H,IL,14,0,party,D,uncontested,1,0,1,0,0,,Steve Denari,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-IL-14,1994,H,IL,14,0,party,R,contested,2,0,2,0,1,M,J Dennis Hastert,M,79.99215,0.0,,79.99215,0,Pettigrew-Owen-Wanless
 1994-H-IL-15,1994,H,IL,15,0,party,D,contested,3,0,3,0,0,,Paul Alexander,M,52.87845,0.0,,52.87845,0,Pettigrew-Owen-Wanless
@@ -2270,7 +2270,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1994-H-NJ-07,1994,H,NJ,7,0,party,R,uncontested,1,0,1,0,1,M,Bob Franks,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-NJ-08,1994,H,NJ,8,0,party,D,uncontested,1,0,1,0,1,M,Herbert Klein,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-NJ-08,1994,H,NJ,8,0,party,R,uncontested,1,0,1,0,0,,Bill Martini,M,,0.0,,,0,Pettigrew-Owen-Wanless
-1994-H-NJ-09,1994,H,NJ,9,0,party,D,uncontested,1,0,1,0,0,,Robert Torricelli,M,,0.0,,,0,
+1994-H-NJ-09,1994,H,NJ,9,0,party,D,uncontested,1,0,1,0,1,M,Robert Torricelli,M,,0.0,,,0,
 1994-H-NJ-09,1994,H,NJ,9,0,party,R,uncontested,1,0,1,0,0,,Peter J. Russo,M,,0.0,,,0,
 1994-H-NJ-10,1994,H,NJ,10,0,party,D,uncontested,1,0,1,0,1,M,Donald Payne,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-NJ-10,1994,H,NJ,10,0,party,R,uncontested,1,0,1,0,0,,Jim Ford,M,,0.0,,,0,Pettigrew-Owen-Wanless
@@ -2331,7 +2331,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1994-H-NY-22,1994,H,NY,22,0,party,D,uncontested,1,0,1,0,0,,L Robert Lawrence,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-NY-22,1994,H,NY,22,0,party,R,uncontested,1,0,1,0,1,M,Gerald Solomon,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-NY-23,1994,H,NY,23,0,party,D,uncontested,1,0,1,0,0,,Charles W. Skeele Jr.,M,,0.0,,,0,
-1994-H-NY-23,1994,H,NY,23,0,party,R,uncontested,1,0,1,0,0,,Sherwood Boehlert,M,,0.0,,,0,
+1994-H-NY-23,1994,H,NY,23,0,party,R,uncontested,1,0,1,0,1,M,Sherwood Boehlert,M,,0.0,,,0,
 1994-H-NY-24,1994,H,NY,24,0,party,D,uncontested,1,0,1,0,0,,Danny Francis,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-NY-24,1994,H,NY,24,0,party,R,uncontested,1,0,1,0,1,M,John Mchugh,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-NY-25,1994,H,NY,25,0,party,D,uncontested,1,1,0,0,0,,Rhea Jezer,F,,1.0,,,0,Pettigrew-Owen-Wanless
@@ -2359,7 +2359,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1994-H-OH-06,1994,H,OH,6,0,party,D,uncontested,1,0,1,0,1,M,Ted Strickland,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-OH-06,1994,H,OH,6,0,party,R,contested,4,0,4,0,0,,Frank Cremeans,M,50.47865,0.0,,50.47865,0,Pettigrew-Owen-Wanless
 1994-H-OH-07,1994,H,OH,7,0,party,R,uncontested,1,0,1,0,1,M,David Hobson,M,,0.0,,,0,Pettigrew-Owen-Wanless
-1994-H-OH-08,1994,H,OH,8,0,party,R,uncontested,1,0,1,0,0,,John Boehner,M,,0.0,,,0,
+1994-H-OH-08,1994,H,OH,8,0,party,R,uncontested,1,0,1,0,1,M,John Boehner,M,,0.0,,,0,
 1994-H-OH-09,1994,H,OH,9,0,party,D,uncontested,1,1,0,0,1,F,Marcy Kaptur,F,,1.0,,,0,Pettigrew-Owen-Wanless
 1994-H-OH-09,1994,H,OH,9,0,party,R,uncontested,1,0,1,0,0,,R Randy Whitman,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-OH-10,1994,H,OH,10,0,party,D,contested,6,2,4,0,0,,Francis Gaul,M,34.31661,0.0,23.51423,34.31661,1,Pettigrew-Owen-Wanless
@@ -3227,7 +3227,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1996-H-NY-14,1996,H,NY,14,0,party,R,uncontested,1,0,1,0,0,,Jeffrey E Livingston,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1996-H-NY-15,1996,H,NY,15,0,party,D,uncontested,1,0,1,0,1,M,Charles B Rangel,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1996-H-NY-15,1996,H,NY,15,0,party,R,uncontested,1,0,1,0,0,,Edward R Adams,M,,0.0,,,0,Pettigrew-Owen-Wanless
-1996-H-NY-16,1996,H,NY,16,0,party,D,uncontested,1,0,1,0,0,,Jose E Serrano,M,,0.0,,,0,Pettigrew-Owen-Wanless
+1996-H-NY-16,1996,H,NY,16,0,party,D,uncontested,1,0,1,0,1,M,Jose E Serrano,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1996-H-NY-16,1996,H,NY,16,0,party,R,uncontested,1,0,1,0,0,,Rodney Torres,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1996-H-NY-17,1996,H,NY,17,0,party,D,contested,2,0,2,0,1,M,Eliot L Engel,M,76.90578000000001,0.0,,76.90578000000001,0,Pettigrew-Owen-Wanless
 1996-H-NY-17,1996,H,NY,17,0,party,R,uncontested,1,0,1,0,0,,Denis Mccarthy,M,,0.0,,,0,Pettigrew-Owen-Wanless
@@ -3453,7 +3453,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1996-H-TX-28,1996,H,TX,28,0,party,R,uncontested,1,0,1,0,0,,Mark L Cude,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1996-H-TX-29,1996,H,TX,29,0,party,D,contested,2,0,2,0,1,M,Gene Green,M,63.48422,0.0,,63.48422,0,Pettigrew-Owen-Wanless
 1996-H-TX-29,1996,H,TX,29,0,party,R,uncontested,1,0,1,0,0,,Jack Rodriguez,M,,0.0,,,0,Pettigrew-Owen-Wanless
-1996-H-TX-30,1996,H,TX,30,0,party,D,uncontested,3,1,2,0,0,,Eddie Bernice Johnson,F,,1.0,,,1,Pettigrew-Owen-Wanless
+1996-H-TX-30,1996,H,TX,30,0,party,D,uncontested,3,1,2,0,1,F,Eddie Bernice Johnson,F,,1.0,,,1,Pettigrew-Owen-Wanless
 1996-H-TX-30,1996,H,TX,30,0,party,R,uncontested,2,1,1,0,0,,John Hendry,M,,0.0,,,1,Pettigrew-Owen-Wanless
 1996-H-UT-01,1996,H,UT,1,0,party,D,convention,1,0,1,0,0,,Gregory J Sanders,M,100.0,0.0,,100.0,0,Pettigrew-Owen-Wanless
 1996-H-UT-01,1996,H,UT,1,0,party,R,convention,1,0,1,0,1,M,James V Hansen,M,100.0,0.0,,100.0,0,Pettigrew-Owen-Wanless
@@ -3463,26 +3463,26 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1996-H-UT-03,1996,H,UT,3,0,party,R,contested,2,0,2,0,0,,Christopher B Cannon,M,55.56936,0.0,,55.56936,0,Pettigrew-Owen-Wanless
 1996-H-VA-01,1996,H,VA,1,0,party,D,uncontested,1,0,1,0,0,,Russell Axsom,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1996-H-VA-01,1996,H,VA,1,0,party,R,contested,2,0,2,0,1,M,Herbert H Bateman,M,79.67966,0.0,,79.67966,0,Pettigrew-Owen-Wanless
-1996-H-VA-02,1996,H,VA,2,0,party,D,uncontested,1,0,1,0,0,,Owen B. Pickett,M,,0.0,,,0,
+1996-H-VA-02,1996,H,VA,2,0,party,D,uncontested,1,0,1,0,1,M,Owen B. Pickett,M,,0.0,,,0,
 1996-H-VA-02,1996,H,VA,2,0,party,R,uncontested,1,0,1,0,0,,John Tate,M,,0.0,,,0,
-1996-H-VA-03,1996,H,VA,3,0,party,D,uncontested,1,0,1,0,0,,Bobby Scott,M,,0.0,,,0,
+1996-H-VA-03,1996,H,VA,3,0,party,D,uncontested,1,0,1,0,1,M,Bobby Scott,M,,0.0,,,0,
 1996-H-VA-03,1996,H,VA,3,0,party,R,uncontested,1,1,0,0,0,,Elsie Holland,F,,1.0,,,0,
-1996-H-VA-04,1996,H,VA,4,0,party,D,uncontested,1,0,1,0,0,,Norman Sisisky,M,,0.0,,,0,
+1996-H-VA-04,1996,H,VA,4,0,party,D,uncontested,1,0,1,0,1,M,Norman Sisisky,M,,0.0,,,0,
 1996-H-VA-04,1996,H,VA,4,0,party,R,uncontested,1,0,1,0,0,,Tony Zevgolis,M,,0.0,,,0,
 1996-H-VA-05,1996,H,VA,5,0,party,D,uncontested,1,0,1,0,0,,Virgil Goode,M,,0.0,,,0,
 1996-H-VA-05,1996,H,VA,5,0,party,R,uncontested,1,0,1,0,0,,George Landrith,M,,0.0,,,0,
 1996-H-VA-06,1996,H,VA,6,0,party,D,uncontested,1,0,1,0,0,,Jeffrey Grey,M,,0.0,,,0,
-1996-H-VA-06,1996,H,VA,6,0,party,R,uncontested,1,0,1,0,0,,Bob Goodlatte,M,,0.0,,,0,
+1996-H-VA-06,1996,H,VA,6,0,party,R,uncontested,1,0,1,0,1,M,Bob Goodlatte,M,,0.0,,,0,
 1996-H-VA-07,1996,H,VA,7,0,party,D,uncontested,1,0,1,0,0,,Roderic Slayton,M,,0.0,,,0,
-1996-H-VA-07,1996,H,VA,7,0,party,R,uncontested,1,0,1,0,0,,Thomas J. Bliley Jr.,M,,0.0,,,0,
-1996-H-VA-08,1996,H,VA,8,0,party,D,uncontested,1,0,1,0,0,,Jim Moran,M,,0.0,,,0,
+1996-H-VA-07,1996,H,VA,7,0,party,R,uncontested,1,0,1,0,1,M,Thomas J. Bliley Jr.,M,,0.0,,,0,
+1996-H-VA-08,1996,H,VA,8,0,party,D,uncontested,1,0,1,0,1,M,Jim Moran,M,,0.0,,,0,
 1996-H-VA-08,1996,H,VA,8,0,party,R,uncontested,1,0,1,0,0,,John Otey,M,,0.0,,,0,
-1996-H-VA-09,1996,H,VA,9,0,party,D,uncontested,1,0,1,0,0,,Rick Boucher,M,,0.0,,,0,
+1996-H-VA-09,1996,H,VA,9,0,party,D,uncontested,1,0,1,0,1,M,Rick Boucher,M,,0.0,,,0,
 1996-H-VA-09,1996,H,VA,9,0,party,R,uncontested,1,0,1,0,0,,Patrick Muldoon,M,,0.0,,,0,
 1996-H-VA-10,1996,H,VA,10,0,party,D,uncontested,1,0,1,0,0,,Bob Weinberg,M,,0.0,,,0,
-1996-H-VA-10,1996,H,VA,10,0,party,R,uncontested,1,0,1,0,0,,Frank Wolf,M,,0.0,,,0,
+1996-H-VA-10,1996,H,VA,10,0,party,R,uncontested,1,0,1,0,1,M,Frank Wolf,M,,0.0,,,0,
 1996-H-VA-11,1996,H,VA,11,0,party,D,uncontested,1,0,1,0,0,,Tom Horton,M,,0.0,,,0,
-1996-H-VA-11,1996,H,VA,11,0,party,R,uncontested,1,0,1,0,0,,Tom Davis,M,,0.0,,,0,
+1996-H-VA-11,1996,H,VA,11,0,party,R,uncontested,1,0,1,0,1,M,Tom Davis,M,,0.0,,,0,
 1996-H-VT-00,1996,H,VT,0,0,party,D,contested,3,1,2,0,1,M,Jack Long,M,68.66455,0.0,1.50026,68.66455,1,Pettigrew-Owen-Wanless
 1996-H-VT-00,1996,H,VT,0,0,party,R,uncontested,1,1,0,0,0,,Susan W Sweetser,F,,1.0,,,0,Pettigrew-Owen-Wanless
 1996-H-WA-01,1996,H,WA,1,0,blanket,D,contested,2,0,2,0,0,,Jeff Coopersmith,M,52.12329,0.0,,52.12329,0,Pettigrew-Owen-Wanless
@@ -3964,7 +3964,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1998-H-MI-10,1998,H,MI,10,0,party,R,contested,2,0,2,0,0,,Brian Palmer,M,66.82635,0.0,,66.82635,0,Pettigrew-Owen-Wanless
 1998-H-MI-11,1998,H,MI,11,0,party,D,uncontested,1,0,1,0,0,,Travis Reeds,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1998-H-MI-11,1998,H,MI,11,0,party,R,uncontested,1,0,1,0,1,M,Joseph K Knollenberg,M,,0.0,,,0,Pettigrew-Owen-Wanless
-1998-H-MI-12,1998,H,MI,12,0,party,D,uncontested,1,0,1,0,0,,Sander Levin,M,,0.0,,,0,Pettigrew-Owen-Wanless
+1998-H-MI-12,1998,H,MI,12,0,party,D,uncontested,1,0,1,0,1,M,Sander Levin,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1998-H-MI-12,1998,H,MI,12,0,party,R,uncontested,1,1,0,0,0,,Leslie Touma,F,,1.0,,,0,Pettigrew-Owen-Wanless
 1998-H-MI-13,1998,H,MI,13,0,party,D,uncontested,1,1,0,0,1,F,Lynn Rivers,F,,1.0,,,0,Pettigrew-Owen-Wanless
 1998-H-MI-13,1998,H,MI,13,0,party,R,uncontested,1,0,1,0,0,,Tom Hickey,M,,0.0,,,0,Pettigrew-Owen-Wanless
@@ -4073,7 +4073,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1998-H-NJ-11,1998,H,NJ,11,0,party,D,contested,4,0,4,0,0,,John P Scollo,M,66.64622,0.0,,66.64622,0,Pettigrew-Owen-Wanless
 1998-H-NJ-11,1998,H,NJ,11,0,party,R,uncontested,1,0,1,0,1,M,Rodney Frelinghuysen,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1998-H-NJ-12,1998,H,NJ,12,0,party,D,contested,2,0,2,0,0,,Rush Holt,M,63.57843,0.0,,63.57843,0,Pettigrew-Owen-Wanless
-1998-H-NJ-12,1998,H,NJ,12,0,party,R,uncontested,1,0,1,0,0,,Michael Pappas,M,,0.0,,,0,Pettigrew-Owen-Wanless
+1998-H-NJ-12,1998,H,NJ,12,0,party,R,uncontested,1,0,1,0,1,M,Michael Pappas,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1998-H-NJ-13,1998,H,NJ,13,0,party,D,uncontested,1,0,1,0,1,M,Robert Menendez,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1998-H-NJ-13,1998,H,NJ,13,0,party,R,contested,2,1,1,0,0,,Leon Theresa De,F,68.99322,1.0,68.99322,31.00678,1,Pettigrew-Owen-Wanless
 1998-H-NM-01,1998,H,NM,1,0,party,D,contested,2,0,2,0,0,,Phillip J Maloof,M,75.06660000000001,0.0,,75.06660000000001,0,Pettigrew-Owen-Wanless
@@ -4591,18 +4591,18 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2000-H-CO-05,2000,H,CO,5,0,party,R,uncontested,1,0,1,0,1,M,Joel Hefley,M,,0.0,,,0,Pettigrew-Owen-Wanless
 2000-H-CO-06,2000,H,CO,6,0,party,D,uncontested,1,0,1,0,0,,Kenneth Toltz,M,,0.0,,,0,Pettigrew-Owen-Wanless
 2000-H-CO-06,2000,H,CO,6,0,party,R,uncontested,1,0,1,0,1,M,Tom Tancredo,M,,0.0,,,0,Pettigrew-Owen-Wanless
-2000-H-CT-01,2000,H,CT,1,0,party,D,uncontested,1,0,1,0,0,,John B. Larson,M,,0.0,,,0,
+2000-H-CT-01,2000,H,CT,1,0,party,D,uncontested,1,0,1,0,1,M,John B. Larson,M,,0.0,,,0,
 2000-H-CT-01,2000,H,CT,1,0,party,R,uncontested,1,0,1,0,0,,Bob Backlund,M,,0.0,,,0,
-2000-H-CT-02,2000,H,CT,2,0,party,D,uncontested,1,0,1,0,0,,Sam Gejdenson,M,,0.0,,,0,
+2000-H-CT-02,2000,H,CT,2,0,party,D,uncontested,1,0,1,0,1,M,Sam Gejdenson,M,,0.0,,,0,
 2000-H-CT-02,2000,H,CT,2,0,party,R,uncontested,1,0,1,0,0,,Rob Simmons,M,,0.0,,,0,
-2000-H-CT-03,2000,H,CT,3,0,party,D,uncontested,1,1,0,0,0,,Rosa DeLauro,F,,1.0,,,0,
+2000-H-CT-03,2000,H,CT,3,0,party,D,uncontested,1,1,0,0,1,F,Rosa DeLauro,F,,1.0,,,0,
 2000-H-CT-03,2000,H,CT,3,0,party,R,uncontested,1,1,0,0,0,,June Gold,F,,1.0,,,0,
 2000-H-CT-04,2000,H,CT,4,0,party,D,uncontested,1,1,0,0,0,,Stephanie Sanchez,F,,1.0,,,0,
-2000-H-CT-04,2000,H,CT,4,0,party,R,uncontested,1,0,1,0,0,,Chris Shays,M,,0.0,,,0,
-2000-H-CT-05,2000,H,CT,5,0,party,D,uncontested,1,0,1,0,0,,Jim Maloney,M,,0.0,,,0,
+2000-H-CT-04,2000,H,CT,4,0,party,R,uncontested,1,0,1,0,1,M,Chris Shays,M,,0.0,,,0,
+2000-H-CT-05,2000,H,CT,5,0,party,D,uncontested,1,0,1,0,1,M,Jim Maloney,M,,0.0,,,0,
 2000-H-CT-05,2000,H,CT,5,0,party,R,uncontested,1,0,1,0,0,,Mark Nielsen,M,,0.0,,,0,
 2000-H-CT-06,2000,H,CT,6,0,party,D,uncontested,1,0,1,0,0,,Paul Valenti,M,,0.0,,,0,
-2000-H-CT-06,2000,H,CT,6,0,party,R,uncontested,1,1,0,0,0,,Nancy Johnson,F,,1.0,,,0,
+2000-H-CT-06,2000,H,CT,6,0,party,R,uncontested,1,1,0,0,1,F,Nancy Johnson,F,,1.0,,,0,
 2000-H-DE-00,2000,H,DE,0,0,party,D,uncontested,1,0,1,0,0,,Michael Miller,M,,0.0,,,0,Pettigrew-Owen-Wanless
 2000-H-DE-00,2000,H,DE,0,0,party,R,uncontested,1,0,1,0,1,M,Michael Catle,M,,0.0,,,0,Pettigrew-Owen-Wanless
 2000-H-FL-01,2000,H,FL,1,0,party,R,contested,2,0,2,0,1,M,Joe Scarborough,M,77.3654,0.0,,77.3654,0,Pettigrew-Owen-Wanless
@@ -4705,7 +4705,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2000-H-IL-13,2000,H,IL,13,0,party,D,uncontested,1,0,1,0,0,,Thomas Mason,M,,0.0,,,0,
 2000-H-IL-13,2000,H,IL,13,0,party,R,uncontested,1,1,0,0,1,F,Judy Biggert,F,,1.0,,,0,Pettigrew-Owen-Wanless
 2000-H-IL-14,2000,H,IL,14,0,party,D,uncontested,1,0,1,0,0,,Vern DelJonson,M,,0.0,,,0,
-2000-H-IL-14,2000,H,IL,14,0,party,R,uncontested,1,0,1,0,0,,Dennis Hastert,M,,0.0,,,0,Pettigrew-Owen-Wanless
+2000-H-IL-14,2000,H,IL,14,0,party,R,uncontested,1,0,1,0,1,M,Dennis Hastert,M,,0.0,,,0,Pettigrew-Owen-Wanless
 2000-H-IL-15,2000,H,IL,15,0,party,D,contested,3,1,2,0,0,,Michael Kelleher,M,38.25773,0.0,34.441300000000005,38.25773,1,Pettigrew-Owen-Wanless
 2000-H-IL-15,2000,H,IL,15,0,party,R,contested,4,0,4,0,0,,Tim Johnson,M,43.626160000000006,0.0,,43.626160000000006,0,Pettigrew-Owen-Wanless
 2000-H-IL-16,2000,H,IL,16,0,party,D,uncontested,1,0,1,0,0,,Charles Hendrickson,M,,0.0,,,0,Pettigrew-Owen-Wanless
@@ -4758,16 +4758,16 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2000-H-KY-06,2000,H,KY,6,0,party,D,contested,2,0,2,0,0,,Scotty Baesler,M,76.08451000000001,0.0,,76.08451000000001,0,Pettigrew-Owen-Wanless
 2000-H-KY-06,2000,H,KY,6,0,party,R,uncontested,1,0,1,0,1,M,Ernie Fletcher,M,,0.0,,,0,Pettigrew-Owen-Wanless
 2000-H-LA-01,2000,H,LA,1,0,jungle,D,jungle,2,0,2,0,0,,,,,,,,0,
-2000-H-LA-01,2000,H,LA,1,0,jungle,R,jungle,1,0,1,0,0,,,,,,,,0,
-2000-H-LA-02,2000,H,LA,2,0,jungle,D,jungle,1,0,1,0,0,,,,,,,,0,
-2000-H-LA-03,2000,H,LA,3,0,jungle,R,jungle,1,0,1,0,0,,,,,,,,0,
+2000-H-LA-01,2000,H,LA,1,0,jungle,R,jungle,1,0,1,0,1,M,,,,,,,0,
+2000-H-LA-02,2000,H,LA,2,0,jungle,D,jungle,1,0,1,0,1,M,,,,,,,0,
+2000-H-LA-03,2000,H,LA,3,0,jungle,R,jungle,1,0,1,0,1,M,,,,,,,0,
 2000-H-LA-04,2000,H,LA,4,0,jungle,D,jungle,1,0,1,0,0,,,,,,,,0,
-2000-H-LA-04,2000,H,LA,4,0,jungle,R,jungle,1,0,1,0,0,,,,,,,,0,
+2000-H-LA-04,2000,H,LA,4,0,jungle,R,jungle,1,0,1,0,1,M,,,,,,,0,
 2000-H-LA-05,2000,H,LA,5,0,jungle,D,jungle,2,0,2,0,0,,,,,,,,0,
-2000-H-LA-05,2000,H,LA,5,0,jungle,R,jungle,1,0,1,0,0,,,,,,,,0,
+2000-H-LA-05,2000,H,LA,5,0,jungle,R,jungle,1,0,1,0,1,M,,,,,,,0,
 2000-H-LA-06,2000,H,LA,6,0,jungle,D,jungle,1,1,0,0,0,,,,,,,,0,
-2000-H-LA-06,2000,H,LA,6,0,jungle,R,jungle,1,0,1,0,0,,,,,,,,0,
-2000-H-LA-07,2000,H,LA,7,0,jungle,D,jungle,1,0,1,0,0,,,,,,,,0,
+2000-H-LA-06,2000,H,LA,6,0,jungle,R,jungle,1,0,1,0,1,M,,,,,,,0,
+2000-H-LA-07,2000,H,LA,7,0,jungle,D,jungle,1,0,1,0,1,M,,,,,,,0,
 2000-H-MA-01,2000,H,MA,1,0,party,D,uncontested,1,0,1,0,1,M,John Olver,M,,0.0,,,0,Pettigrew-Owen-Wanless
 2000-H-MA-01,2000,H,MA,1,0,party,R,uncontested,1,0,1,0,0,,Peter Abair,M,,0.0,,,0,Pettigrew-Owen-Wanless
 2000-H-MA-02,2000,H,MA,2,0,party,D,contested,2,0,2,0,1,M,Richard Neal,M,86.54389,0.0,,86.54389,0,Pettigrew-Owen-Wanless
@@ -4787,9 +4787,9 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2000-H-MD-01,2000,H,MD,1,0,party,R,uncontested,1,0,1,0,1,M,Wayne Gilchrest,M,,0.0,,,0,Pettigrew-Owen-Wanless
 2000-H-MD-02,2000,H,MD,2,0,party,D,contested,4,0,4,0,0,,Kenneth Bosley,M,48.02154,0.0,,48.02154,0,Pettigrew-Owen-Wanless
 2000-H-MD-02,2000,H,MD,2,0,party,R,uncontested,1,0,1,0,1,M,Robert Ehrlich,M,,0.0,,,0,Pettigrew-Owen-Wanless
-2000-H-MD-03,2000,H,MD,3,0,party,D,uncontested,1,0,1,0,0,,Benjamin Cardin,M,,0.0,,,0,Pettigrew-Owen-Wanless
+2000-H-MD-03,2000,H,MD,3,0,party,D,uncontested,1,0,1,0,1,M,Benjamin Cardin,M,,0.0,,,0,Pettigrew-Owen-Wanless
 2000-H-MD-03,2000,H,MD,3,0,party,R,uncontested,1,0,1,0,0,,Colin Harby,M,,0.0,,,0,Pettigrew-Owen-Wanless
-2000-H-MD-04,2000,H,MD,4,0,party,D,contested,2,0,2,0,0,,Albert Wynn,M,88.10682,0.0,,88.10682,0,Pettigrew-Owen-Wanless
+2000-H-MD-04,2000,H,MD,4,0,party,D,contested,2,0,2,0,1,M,Albert Wynn,M,88.10682,0.0,,88.10682,0,Pettigrew-Owen-Wanless
 2000-H-MD-04,2000,H,MD,4,0,party,R,uncontested,1,0,1,0,0,,John Kimble,M,,0.0,,,0,Pettigrew-Owen-Wanless
 2000-H-MD-05,2000,H,MD,5,0,party,D,contested,2,0,2,0,1,M,Steny Hoyer,M,80.67415,0.0,,80.67415,0,Pettigrew-Owen-Wanless
 2000-H-MD-05,2000,H,MD,5,0,party,R,uncontested,1,0,1,0,0,,Tim Hutchins,M,,0.0,,,0,Pettigrew-Owen-Wanless
@@ -5193,46 +5193,46 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2000-H-TX-29,2000,H,TX,29,0,party,R,contested,2,0,2,0,0,,Joe Vu,M,51.79856,0.0,,51.79856,0,Pettigrew-Owen-Wanless
 2000-H-TX-30,2000,H,TX,30,0,party,D,uncontested,1,1,0,0,1,F,Eddie Johnson,F,,1.0,,,0,Pettigrew-Owen-Wanless
 2000-H-UT-01,2000,H,UT,1,0,party,D,uncontested,1,1,0,0,0,,Kathleen McConkie Collinwood,F,,1.0,,,0,
-2000-H-UT-01,2000,H,UT,1,0,party,R,uncontested,1,0,1,0,0,,James V. Hansen,M,,0.0,,,0,
+2000-H-UT-01,2000,H,UT,1,0,party,R,uncontested,1,0,1,0,1,M,James V. Hansen,M,,0.0,,,0,
 2000-H-UT-02,2000,H,UT,2,0,party,D,uncontested,1,0,1,0,0,,Jim Matheson,M,,0.0,,,0,
 2000-H-UT-02,2000,H,UT,2,0,party,R,uncontested,1,0,1,0,0,,Derek Smith,M,,0.0,,,0,
 2000-H-UT-03,2000,H,UT,3,0,party,D,uncontested,1,0,1,0,0,,Donald Dunn,M,,0.0,,,0,
-2000-H-UT-03,2000,H,UT,3,0,party,R,uncontested,1,0,1,0,0,,Chris Cannon,M,,0.0,,,0,
+2000-H-UT-03,2000,H,UT,3,0,party,R,uncontested,1,0,1,0,1,M,Chris Cannon,M,,0.0,,,0,
 2000-H-VA-01,2000,H,VA,1,0,party,D,uncontested,1,0,1,0,0,,Lawrence Davies,M,,0.0,,,0,
 2000-H-VA-01,2000,H,VA,1,0,party,R,uncontested,1,1,0,0,0,,Jo Ann Davis,F,,1.0,,,0,
 2000-H-VA-02,2000,H,VA,2,0,party,D,uncontested,1,1,0,0,0,,Jody Wagner,F,,1.0,,,0,
 2000-H-VA-02,2000,H,VA,2,0,party,R,uncontested,1,0,1,0,0,,Ed Schrock,M,,0.0,,,0,
-2000-H-VA-03,2000,H,VA,3,0,party,D,uncontested,1,0,1,0,0,,Bobby Scott,M,,0.0,,,0,
-2000-H-VA-04,2000,H,VA,4,0,party,D,uncontested,1,0,1,0,0,,Norman Sisisky,M,,0.0,,,0,
+2000-H-VA-03,2000,H,VA,3,0,party,D,uncontested,1,0,1,0,1,M,Bobby Scott,M,,0.0,,,0,
+2000-H-VA-04,2000,H,VA,4,0,party,D,uncontested,1,0,1,0,1,M,Norman Sisisky,M,,0.0,,,0,
 2000-H-VA-05,2000,H,VA,5,0,party,D,uncontested,1,0,1,0,0,,John Boyd,M,,0.0,,,0,
-2000-H-VA-06,2000,H,VA,6,0,party,R,uncontested,1,0,1,0,0,,Bob Goodlatte,M,,0.0,,,0,
+2000-H-VA-06,2000,H,VA,6,0,party,R,uncontested,1,0,1,0,1,M,Bob Goodlatte,M,,0.0,,,0,
 2000-H-VA-07,2000,H,VA,7,0,party,D,uncontested,1,0,1,0,0,,Warren Stewart,M,,0.0,,,0,
 2000-H-VA-07,2000,H,VA,7,0,party,R,uncontested,1,0,1,0,0,,Eric Cantor,M,,0.0,,,0,
-2000-H-VA-08,2000,H,VA,8,0,party,D,uncontested,1,0,1,0,0,,Jim Moran,M,,0.0,,,0,
+2000-H-VA-08,2000,H,VA,8,0,party,D,uncontested,1,0,1,0,1,M,Jim Moran,M,,0.0,,,0,
 2000-H-VA-08,2000,H,VA,8,0,party,R,uncontested,1,1,0,0,0,,Demaris H. Miller,F,,1.0,,,0,
-2000-H-VA-09,2000,H,VA,9,0,party,D,uncontested,1,0,1,0,0,,Rick Boucher,M,,0.0,,,0,
+2000-H-VA-09,2000,H,VA,9,0,party,D,uncontested,1,0,1,0,1,M,Rick Boucher,M,,0.0,,,0,
 2000-H-VA-09,2000,H,VA,9,0,party,R,uncontested,1,0,1,0,0,,Michael Osborne,M,,0.0,,,0,
-2000-H-VA-10,2000,H,VA,10,0,party,R,uncontested,1,0,1,0,0,,Frank Wolf,M,,0.0,,,0,
+2000-H-VA-10,2000,H,VA,10,0,party,R,uncontested,1,0,1,0,1,M,Frank Wolf,M,,0.0,,,0,
 2000-H-VA-11,2000,H,VA,11,0,party,D,uncontested,1,0,1,0,0,,Mike Corrigan,M,,0.0,,,0,
-2000-H-VA-11,2000,H,VA,11,0,party,R,uncontested,1,0,1,0,0,,Tom Davis,M,,0.0,,,0,
+2000-H-VA-11,2000,H,VA,11,0,party,R,uncontested,1,0,1,0,1,M,Tom Davis,M,,0.0,,,0,
 2000-H-VT-00,2000,H,VT,0,0,party,D,uncontested,1,0,1,0,0,,Pete Diamondstone,M,,0.0,,,0,Pettigrew-Owen-Wanless
 2000-H-VT-00,2000,H,VT,0,0,party,R,uncontested,1,1,0,0,0,,Karenann Kerin,F,,1.0,,,0,Pettigrew-Owen-Wanless
-2000-H-WA-01,2000,H,WA,1,0,blanket,D,uncontested,1,0,1,0,0,,Jay Inslee,M,,0.0,,,0,
+2000-H-WA-01,2000,H,WA,1,0,blanket,D,uncontested,1,0,1,0,1,M,Jay Inslee,M,,0.0,,,0,
 2000-H-WA-01,2000,H,WA,1,0,blanket,R,uncontested,1,0,1,0,0,,Dan McDonald,M,,0.0,,,0,
 2000-H-WA-02,2000,H,WA,2,0,blanket,D,uncontested,1,0,1,0,0,,Rick Larsen,M,,0.0,,,0,
 2000-H-WA-02,2000,H,WA,2,0,blanket,R,uncontested,1,0,1,0,0,,John Koster,M,,0.0,,,0,
-2000-H-WA-03,2000,H,WA,3,0,blanket,D,uncontested,1,0,1,0,0,,Brian Baird,M,,0.0,,,0,
+2000-H-WA-03,2000,H,WA,3,0,blanket,D,uncontested,1,0,1,0,1,M,Brian Baird,M,,0.0,,,0,
 2000-H-WA-03,2000,H,WA,3,0,blanket,R,uncontested,1,0,1,0,0,,Trent Matson,M,,0.0,,,0,
 2000-H-WA-04,2000,H,WA,4,0,blanket,D,uncontested,1,0,1,0,0,,Jim Davis,M,,0.0,,,0,
-2000-H-WA-04,2000,H,WA,4,0,blanket,R,uncontested,1,0,1,0,0,,Doc Hastings,M,,0.0,,,0,
+2000-H-WA-04,2000,H,WA,4,0,blanket,R,uncontested,1,0,1,0,1,M,Doc Hastings,M,,0.0,,,0,
 2000-H-WA-05,2000,H,WA,5,0,blanket,D,uncontested,1,0,1,0,0,,Tom Keefe,M,,0.0,,,0,
-2000-H-WA-05,2000,H,WA,5,0,blanket,R,uncontested,1,0,1,0,0,,George Nethercutt,M,,0.0,,,0,
-2000-H-WA-06,2000,H,WA,6,0,blanket,D,uncontested,1,0,1,0,0,,Norm Dicks,M,,0.0,,,0,
+2000-H-WA-05,2000,H,WA,5,0,blanket,R,uncontested,1,0,1,0,1,M,George Nethercutt,M,,0.0,,,0,
+2000-H-WA-06,2000,H,WA,6,0,blanket,D,uncontested,1,0,1,0,1,M,Norm Dicks,M,,0.0,,,0,
 2000-H-WA-06,2000,H,WA,6,0,blanket,R,uncontested,1,0,1,0,0,,Bob Lawrence,M,,0.0,,,0,
-2000-H-WA-07,2000,H,WA,7,0,blanket,D,uncontested,1,0,1,0,0,,Jim McDermott,M,,0.0,,,0,
+2000-H-WA-07,2000,H,WA,7,0,blanket,D,uncontested,1,0,1,0,1,M,Jim McDermott,M,,0.0,,,0,
 2000-H-WA-08,2000,H,WA,8,0,blanket,D,uncontested,1,1,0,0,0,,Heidi Behrens-Benedict,F,,1.0,,,0,
-2000-H-WA-08,2000,H,WA,8,0,blanket,R,uncontested,1,1,0,0,0,,Jennifer Dunn,F,,1.0,,,0,
-2000-H-WA-09,2000,H,WA,9,0,blanket,D,uncontested,1,0,1,0,0,,Adam Smith,M,,0.0,,,0,
+2000-H-WA-08,2000,H,WA,8,0,blanket,R,uncontested,1,1,0,0,1,F,Jennifer Dunn,F,,1.0,,,0,
+2000-H-WA-09,2000,H,WA,9,0,blanket,D,uncontested,1,0,1,0,1,M,Adam Smith,M,,0.0,,,0,
 2000-H-WA-09,2000,H,WA,9,0,blanket,R,uncontested,1,0,1,0,0,,Chris Vance,M,,0.0,,,0,
 2000-H-WI-01,2000,H,WI,1,0,party,D,contested,2,0,2,0,0,,Jeffrey Thomas,M,60.41794,0.0,,60.41794,0,Pettigrew-Owen-Wanless
 2000-H-WI-01,2000,H,WI,1,0,party,R,uncontested,1,0,1,0,1,M,Paul Ryan,M,,0.0,,,0,Pettigrew-Owen-Wanless
@@ -6052,7 +6052,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2002-H-TX-31,2002,H,TX,31,0,party,D,uncontested,1,0,1,0,0,,David Bagley,M,100.0,0.0,,100.0,0,FEC
 2002-H-TX-31,2002,H,TX,31,0,party,R,runoff,8,0,8,0,0,,John R. Carter,M,56.8378284923928,0.0,,36.93265840063702,0,FEC
 2002-H-TX-32,2002,H,TX,32,0,party,D,contested,2,1,1,0,0,,Pauline K. Dixon,F,72.42976227230626,1.0,72.42976227230626,27.57023772769373,1,FEC
-2002-H-TX-32,2002,H,TX,32,0,party,R,contested,2,0,2,0,0,,Pete Sessions,M,93.48904699494477,0.0,,93.48904699494477,0,FEC
+2002-H-TX-32,2002,H,TX,32,0,party,R,contested,2,0,2,0,1,M,Pete Sessions,M,93.48904699494477,0.0,,93.48904699494477,0,FEC
 2002-H-UT-01,2002,H,UT,1,0,party,D,contested,3,0,3,0,0,,Dave Thomas,M,52.25302672111183,0.0,,52.25302672111183,0,FEC
 2002-H-UT-01,2002,H,UT,1,0,party,R,contested,2,0,2,0,0,,Rob Bishop,M,59.852735753012766,0.0,,59.852735753012766,0,FEC
 2002-H-UT-02,2002,H,UT,2,0,party,D,convention,1,0,1,0,1,M,Jim Matheson,M,,0.0,,,0,FEC
@@ -6076,7 +6076,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2002-H-VA-10,2002,H,VA,10,0,party,D,convention,1,0,1,0,0,,John B. Stevens Jr.,M,,0.0,,,0,FEC
 2002-H-VA-10,2002,H,VA,10,0,party,R,uncontested,1,0,1,0,1,M,Frank R. Wolf,M,,0.0,,,0,FEC
 2002-H-VA-11,2002,H,VA,11,0,party,R,uncontested,1,0,1,0,1,M,Thomas M. Davis III,M,,0.0,,,0,FEC
-2002-H-VT-00,2002,H,VT,0,0,party,D,uncontested,1,0,0,1,0,,Bernie Sanders,,65.14501891551072,,,,0,FEC
+2002-H-VT-00,2002,H,VT,0,0,party,D,uncontested,1,0,0,1,1,,Bernie Sanders,,65.14501891551072,,,,0,FEC
 2002-H-VT-00,2002,H,VT,0,0,party,R,contested,3,1,2,0,0,,"William ""Bill"" Meub",M,57.649078350431196,0.0,18.976580700535415,57.649078350431196,1,FEC
 2002-H-WA-01,2002,H,WA,1,0,blanket,D,contested,2,0,2,0,1,M,Jay Inslee,M,92.51192346339462,0.0,,92.51192346339462,0,FEC
 2002-H-WA-01,2002,H,WA,1,0,blanket,R,uncontested,1,0,1,0,0,,Joe Marine,M,100.0,0.0,,100.0,0,FEC
@@ -7433,7 +7433,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2006-H-MI-06,2006,H,MI,6,0,party,D,uncontested,1,0,1,0,0,,Kim Clark,M,100.0,0.0,,100.0,0,FEC
 2006-H-MI-06,2006,H,MI,6,0,party,R,uncontested,1,0,1,0,1,M,Fred Upton,M,100.0,0.0,,100.0,0,FEC
 2006-H-MI-07,2006,H,MI,7,0,party,D,contested,4,1,3,0,0,,Sharon Marie Renier,F,52.66035538905483,1.0,52.66035538905483,17.450513845998074,1,FEC
-2006-H-MI-07,2006,H,MI,7,0,party,R,contested,2,0,2,0,0,,Tim Walberg,M,53.12824610467439,0.0,,53.12824610467439,0,FEC
+2006-H-MI-07,2006,H,MI,7,0,party,R,contested,2,0,2,0,1,M,Tim Walberg,M,53.12824610467439,0.0,,53.12824610467439,0,FEC
 2006-H-MI-08,2006,H,MI,8,0,party,D,uncontested,1,0,1,0,0,,Jim Marcinkowski,M,100.0,0.0,,100.0,0,FEC
 2006-H-MI-08,2006,H,MI,8,0,party,R,contested,2,0,2,0,1,M,Mike Rogers,M,84.31372549019608,0.0,,84.31372549019608,0,FEC
 2006-H-MI-09,2006,H,MI,9,0,party,D,uncontested,1,1,0,0,0,,Nancy Skinner,F,100.0,1.0,100.0,,0,FEC
@@ -9027,7 +9027,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2010-H-FL-19,2010,H,FL,19,0,party,R,uncontested,1,0,1,0,0,,Joe Budd,M,,0.0,,,0,FEC
 2010-H-FL-20,2010,H,FL,20,0,party,D,uncontested,1,1,0,0,1,F,Debbie Wasserman Schultz,F,,1.0,,,0,FEC
 2010-H-FL-20,2010,H,FL,20,0,party,R,contested,3,2,1,0,0,,Karen Harrington,F,39.93061031383063,1.0,39.93061031383063,37.54928244756348,1,FEC
-2010-H-FL-21,2010,H,FL,21,0,party,R,uncontested,1,0,1,0,0,,Mario Diaz-Balart,M,,0.0,,,0,FEC
+2010-H-FL-21,2010,H,FL,21,0,party,R,uncontested,1,0,1,0,1,M,Mario Diaz-Balart,M,,0.0,,,0,FEC
 2010-H-FL-22,2010,H,FL,22,0,party,D,contested,2,0,2,0,1,M,Ron Klein,M,84.53825857519789,0.0,,84.53825857519789,0,FEC
 2010-H-FL-22,2010,H,FL,22,0,party,R,contested,2,0,2,0,0,,Allen West,M,76.66811368453308,0.0,,76.66811368453308,0,FEC
 2010-H-FL-23,2010,H,FL,23,0,party,D,uncontested,1,0,1,0,1,M,Alcee L. Hastings,M,,0.0,,,0,FEC
@@ -13013,7 +13013,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2018-H-OR-05,2018,H,OR,5,0,party,R,contested,3,0,3,0,0,,Mark Callahan,M,61.90120033565617,0.0,,61.90120033565617,0,FEC
 2018-H-PA-01,2018,H,PA,1,0,party,D,contested,3,1,2,0,0,,Scott Wallace,M,56.44822452018193,0.0,35.31175426788227,56.44822452018193,1,FEC
 2018-H-PA-01,2018,H,PA,1,0,party,R,contested,2,0,2,0,1,M,Brian Fitzpatrick,M,66.96672354948805,0.0,,66.96672354948805,0,FEC
-2018-H-PA-02,2018,H,PA,2,0,party,D,contested,2,1,1,0,0,,Brendan F. Boyle,M,64.52237991266375,0.0,35.40938864628821,64.52237991266375,1,FEC
+2018-H-PA-02,2018,H,PA,2,0,party,D,contested,2,1,1,0,1,M,Brendan F. Boyle,M,64.52237991266375,0.0,35.40938864628821,64.52237991266375,1,FEC
 2018-H-PA-02,2018,H,PA,2,0,party,R,uncontested,1,0,1,0,0,,David Torres,M,99.88050982474775,0.0,,99.88050982474775,0,FEC
 2018-H-PA-03,2018,H,PA,3,0,party,D,contested,2,0,2,0,1,M,Dwight Evans,M,80.61432925164124,0.0,,80.61432925164124,0,FEC
 2018-H-PA-03,2018,H,PA,3,0,party,R,uncontested,1,0,1,0,0,,Bryan E. Leib,M,99.33391253982045,0.0,,99.33391253982045,0,FEC
@@ -14759,7 +14759,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2022-H-NY-08,2022,H,NY,8,0,party,D,contested,2,1,1,0,1,M,Hakeem S. Jeffries,M,86.65293897416699,0.0,12.736802695619618,86.65293897416699,1,FEC
 2022-H-NY-08,2022,H,NY,8,0,party,R,uncontested,1,0,1,0,0,,Yuri Dashevsky,M,,0.0,,,0,FEC
 2022-H-NY-09,2022,H,NY,9,0,party,D,uncontested,1,1,0,0,1,F,Yvette D. Clarke,F,,1.0,,,0,FEC
-2022-H-NY-10,2022,H,NY,10,0,party,D,contested,13,6,7,0,0,,Daniel Goldman,M,25.920634253617404,0.0,23.56879718732053,25.920634253617404,1,FEC
+2022-H-NY-10,2022,H,NY,10,0,party,D,contested,13,6,7,0,1,M,Daniel Goldman,M,25.920634253617404,0.0,23.56879718732053,25.920634253617404,1,FEC
 2022-H-NY-10,2022,H,NY,10,0,party,R,uncontested,1,1,0,0,0,,Benine A. Hamdan,F,,1.0,,,0,FEC
 2022-H-NY-11,2022,H,NY,11,0,party,D,contested,3,1,2,0,0,,Max N. Rose,M,74.0562212811965,0.0,20.83521037931345,74.0562212811965,1,FEC
 2022-H-NY-11,2022,H,NY,11,0,party,R,contested,2,1,1,0,1,F,Nicole Malliotakis,F,78.11361065728289,1.0,78.11361065728289,21.408822420510244,1,FEC
@@ -15274,7 +15274,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2024-H-CO-03,2024,H,CO,3,0,party,D,uncontested,1,0,1,0,0,,Adam Frisch,M,100.0,0.0,,100.0,0,Wikipedia
 2024-H-CO-03,2024,H,CO,3,0,party,R,contested,6,0,6,0,0,,Jeff Hurd,M,41.24,0.0,,41.24,0,Wikipedia
 2024-H-CO-04,2024,H,CO,4,0,party,D,contested,3,1,2,0,0,,Trisha Calvarese,F,45.19,1.0,45.19,41.15,1,Wikipedia
-2024-H-CO-04,2024,H,CO,4,0,party,R,contested,6,2,4,0,0,,Lauren Boebert,F,43.66,1.0,43.66,14.23,1,Wikipedia
+2024-H-CO-04,2024,H,CO,4,0,party,R,contested,6,2,4,0,1,F,Lauren Boebert,F,43.66,1.0,43.66,14.23,1,Wikipedia
 2024-H-CO-05,2024,H,CO,5,0,party,D,contested,2,1,1,0,0,,River Gassen,F,50.59,1.0,50.59,49.41,1,Wikipedia
 2024-H-CO-05,2024,H,CO,5,0,party,R,contested,2,0,2,0,0,,Jeff Crank,M,65.16,0.0,,65.16,0,Wikipedia
 2024-H-CO-06,2024,H,CO,6,0,party,D,uncontested,1,0,1,0,1,M,Jason Crow,M,100.0,0.0,,100.0,0,Wikipedia
@@ -15333,7 +15333,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2024-H-FL-18,2024,H,FL,18,0,party,R,uncontested,1,0,1,0,1,M,Scott Franklin,M,,0.0,,,0,
 2024-H-FL-19,2024,H,FL,19,0,party,D,uncontested,1,1,0,0,0,,Kari Lerner,F,,1.0,,,0,
 2024-H-FL-19,2024,H,FL,19,0,party,R,uncontested,1,0,1,0,1,M,Byron Donalds,M,,0.0,,,0,
-2024-H-FL-20,2024,H,FL,20,0,party,D,uncontested,1,1,0,0,0,,Sheila Cherfilus-McCormick,F,,1.0,,,0,
+2024-H-FL-20,2024,H,FL,20,0,party,D,uncontested,1,1,0,0,1,F,Sheila Cherfilus-McCormick,F,,1.0,,,0,
 2024-H-FL-21,2024,H,FL,21,0,party,D,uncontested,1,0,1,0,0,,Thomas Witkop,M,,0.0,,,0,
 2024-H-FL-21,2024,H,FL,21,0,party,R,contested,2,0,2,0,1,M,Brian Mast,M,85.8,0.0,,85.8,0,Wikipedia
 2024-H-FL-22,2024,H,FL,22,0,party,D,uncontested,1,1,0,0,1,F,Lois Frankel,F,,1.0,,,0,

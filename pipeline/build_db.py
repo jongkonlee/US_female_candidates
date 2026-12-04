@@ -1131,6 +1131,117 @@ def house_seat_history(people):
     return h
 
 
+NICKNAMES = {"robert": {"bob", "bobby", "rob"}, "william": {"bill", "billy", "will"}, "james": {"jim", "jimmy"},
+             "thomas": {"tom", "tommy"}, "christopher": {"chris"}, "frederick": {"rick", "fred"}, "richard": {"rick", "dick"},
+             "michael": {"mike"}, "joseph": {"joe"}, "edward": {"ed", "eddie"}, "charles": {"chuck", "charlie"},
+             "kenneth": {"ken"}, "ronald": {"ron"}, "donald": {"don"}, "gerald": {"jerry"}, "jerrold": {"jerry"},
+             "daniel": {"dan", "danny"}, "david": {"dave"}, "stephen": {"steve"}, "steven": {"steve"}, "anthony": {"tony"},
+             "benjamin": {"ben"}, "samuel": {"sam"}, "patrick": {"pat"}, "timothy": {"tim"}, "gregory": {"greg"},
+             "nicholas": {"nick"}, "matthew": {"matt"}, "andrew": {"andy"}, "douglas": {"doug"}, "lawrence": {"larry"},
+             "leonard": {"len"}, "raymond": {"ray"}, "theodore": {"ted"}, "norman": {"norm"}, "albert": {"al"},
+             "alan": {"al"}, "alfred": {"al"}, "gene": {"eugene"}, "eugene": {"gene"}, "peter": {"pete"}, "philip": {"phil"},
+             "phillip": {"phil"}, "jose": {"joe"}, "bernard": {"bernie"}, "harold": {"hal"},
+             "elizabeth": {"liz", "beth", "betty"}, "patricia": {"pat", "patsy"}, "deborah": {"debbie", "deb"},
+             "katherine": {"kathy", "kate"}, "kathleen": {"kathy"}, "susan": {"sue"}, "margaret": {"peggy", "maggie"},
+             "barbara": {"barb"}, "jennifer": {"jenny"}, "rebecca": {"becca", "becky"}, "cynthia": {"cindy"},
+             "zachary": {"zach"}, "jacob": {"jake"}, "walter": {"walt"}, "vincent": {"vince"}, "russell": {"russ"},
+             "randall": {"randy"}, "clifford": {"cliff"}, "jefferson": {"jeff"}, "jeffrey": {"jeff"},
+             "geoffrey": {"geoff", "jeff"}, "maurice": {"mo"}, "carolyn": {"carol"}}
+SUFFIXES = {"jr", "sr", "ii", "iii", "iv"}
+MEMBER_PARTY = {"Democrat": "D", "Republican": "R"}
+
+
+def _name_tokens(s):
+    """lower-case ASCII tokens without suffix, quoted nicknames, suffix"""
+    import unicodedata
+    s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().lower()
+    nick = re.findall(r"[\"“”'(]([a-z]+)[\"“”')]", s)
+    s = re.sub(r"[\"“”(].*?[\"“”)]", " ", s)
+    t = [x for x in re.split(r"[\s,]+", s.replace(".", " ")) if x]
+    suf = [x for x in t if x in SUFFIXES]
+    return [x for x in t if x not in SUFFIXES], set(nick), (suf[0] if suf else "")
+
+
+def _same_first(a, b):
+    return a == b or b in NICKNAMES.get(a, set()) or a in NICKNAMES.get(b, set())
+
+
+def house_members_by_state(people):
+    """state -> House terms since 1989 with the member's name parts, parties and the start of the member's next term"""
+    out = collections.defaultdict(list)
+    for p in people:
+        n = p.get("name", {})
+        first, mid, last = _name_tokens(n.get("first"))[0], _name_tokens(n.get("middle"))[0], _name_tokens(n.get("last"))[0]
+        nick, full = _name_tokens(n.get("nickname"))[0], _name_tokens(n.get("official_full"))[0]
+        terms = [t for t in p.get("terms", []) if t["type"] == "rep"]
+        for i, t in enumerate(terms):
+            if t["end"] < "1989-01-01":
+                continue
+            parties = {MEMBER_PARTY.get(t.get("party"), "O")} | {MEMBER_PARTY.get(a.get("party"), "O") for a in t.get("party_affiliations", [])}
+            out[t["state"]].append(dict(
+                start=t["start"], end=t["end"], first=first[0] if first else "", mid=mid[0] if mid else "",
+                last=last[-1].replace("-", "") if last else "", nick=nick[0] if nick else "", full1=full[0] if full else "",
+                suffix=_name_tokens(n.get("suffix"))[2] if n.get("suffix") else "", parties=parties,
+                next_start=terms[i + 1]["start"] if i + 1 < len(terms) else None))
+    return out
+
+
+def _is_member(name, m):
+    t, nick, suf = _name_tokens(name)
+    if len(t) < 2 or t[-1].replace("-", "") != m["last"]:
+        return False
+    if suf and m["suffix"] and suf != m["suffix"]:
+        return False
+    names = {m["first"], m["nick"], m["mid"], m["full1"]} - {""}
+    if not (any(_same_first(t[0], x) for x in names) or any(_same_first(k, x) for k in nick for x in names)
+            or (len(t[0]) == 1 and t[0] in {x[0] for x in names})):
+        return False
+    if len(t) >= 3 and m["mid"] and t[0] in (m["first"], m["nick"]) and t[1][0] != m["mid"][0] and t[1] != m["nick"]:
+        return False  # middle initial clash (Duncan D. Hunter is not Duncan L. Hunter)
+    return True
+
+
+def members_as_incumbents(cand, people):
+    """Mark as incumbent a House candidate who already held a seat when the election year began and was still a member
+    on election day, where no result source marked anyone in the race as incumbent: name variants (Patsy T Mink),
+    Louisiana members re-elected in the first round, Connecticut, Virginia and Washington 1996-2000 rows, independents
+    (Bernie Sanders). Same state (a member may run in another district after redistricting), same last name, a
+    compatible first name or nickname, a party the member had in that term, no clash of suffix or middle initial.
+    Not changed: a winner who did not serve the member's next term (a son of the same name), a losing candidate whose
+    suffix differs from the member's (Billy Tauzin III), and a line with no primary record and under 5% of the general
+    vote (write-in). Members first elected in the election year itself (special elections) are left as the sources
+    have them."""
+    mem = house_members_by_state(people)
+    today = dt.date.today().isoformat()
+    flagged = set(cand.loc[cand.incumbent.fillna(0).astype(float) == 1, "race_id"])
+    n = 0
+    for rid, g in cand[(cand.chamber == "H") & (cand.special.fillna(0).astype(int) == 0)].groupby("race_id", sort=False):
+        if rid in flagged:
+            continue
+        y, st = int(g.year.iloc[0]), g.state.iloc[0]
+        eday = election_day(y)
+        on = [m for m in mem.get(st, []) if m["start"] < f"{y}-01-01" and eday <= m["end"]]
+        for i, r in g.iterrows():
+            won = r["g_won"] == 1
+            if not ok(r["p_won"]) and not won and not (ok(r["g_pct"]) and float(r["g_pct"]) >= 5):
+                continue
+            suf = _name_tokens(r["name"])[2]
+            for m in on:
+                if r["party"] not in m["parties"] or not _is_member(r["name"], m):
+                    continue
+                if suf and suf != m["suffix"] and not won:
+                    continue
+                if won:
+                    nxt = m["next_start"]
+                    limit = (dt.date.fromisoformat(eday) + dt.timedelta(days=75)).isoformat()
+                    if not ((nxt and eday < nxt <= limit) or (nxt is None and m["end"] > today)):
+                        continue
+                cand.at[i, "incumbent"] = 1
+                n += 1
+                break
+    return n
+
+
 def senate_seat_history(people):
     h = collections.defaultdict(list)
     for p in people:
@@ -1237,6 +1348,7 @@ def build(rebuild_history=False):
             cand[c] = None
     cand = cand[CAND_COLS].sort_values(["year", "chamber", "state", "district", "special", "party", "p_votes"],
                                        ascending=[True] * 6 + [False])
+    log("sitting House members the sources did not mark, marked as incumbents:", members_as_incumbents(cand, legis))
     cand.to_csv(os.path.join(OUT, "candidates.csv"), index=False)
     unmatched.to_csv(os.path.join(OUT, "cawp_unmatched.csv"), index=False)
     pd.DataFrame(cov).to_csv(os.path.join(OUT, "coverage.csv"), index=False)
