@@ -219,7 +219,7 @@ def line_records(year):
     for _, r in df.iterrows():
         party = re.sub(r"[*#]+", "", str(r["party"] or "")).strip()
         name = str(r["name"]).strip()
-        if not party or party.lower().startswith("combined") or name.lower() in ("scattered", "none of these candidates", "blank votes", "void votes", "over votes", "under votes", "write-in", "write-ins", "other write-ins") or name.lower().startswith(("scattered", "blank", "void", "none of")):
+        if not party or party.lower().startswith("combined") or name.lower() in ("scattered", "none of these candidates", "blank votes", "void votes", "over votes", "under votes", "write-in", "write-ins", "other write-ins", "all others", "all other", "others", "miscellaneous", "write ins", "write-in votes", "write-in candidates") or name.lower().startswith(("scattered", "blank", "void", "none of")):
             continue
         st, ch, d, sp = race_of(r, year)
         if st not in STATES2 or (ch == "H" and d is None):

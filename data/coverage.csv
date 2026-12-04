@@ -1,16 +1,16 @@
 year,chamber,source,rows,races
 1990,H,Pettigrew (primaries) + MEDSL (general),1367,435
-1990,S,Wikipedia,139,35
+1990,S,Wikipedia,134,35
 1992,H,Pettigrew (primaries) + MEDSL (general),2254,435
-1992,S,Wikipedia,268,36
+1992,S,Wikipedia,259,36
 1994,H,Pettigrew (primaries) + MEDSL (general),1818,435
-1994,S,Wikipedia,222,35
+1994,S,Wikipedia,215,35
 1996,H,Pettigrew (primaries) + MEDSL (general),2122,435
-1996,S,Wikipedia,290,35
+1996,S,Wikipedia,285,35
 1998,H,Pettigrew (primaries) + MEDSL (general),1604,435
-1998,S,Wikipedia,203,34
+1998,S,Wikipedia,197,34
 2000,H,Pettigrew (primaries) + MEDSL (general),1766,435
-2000,S,Wikipedia,235,34
+2000,S,Wikipedia,229,34
 2002,H,FEC,1722,435
 2002,S,FEC,214,34
 2004,H,FEC,1636,435
@@ -18,22 +18,22 @@ year,chamber,source,rows,races
 2006,H,FEC,1703,435
 2006,S,FEC,280,33
 2008,H,FEC,1753,435
-2008,S,FEC,244,35
+2008,S,FEC,243,35
 2010,H,FEC,2332,435
 2010,S,FEC,462,38
-2012,H,FEC,2174,435
-2012,S,FEC,354,33
-2014,H,FEC,1849,435
-2014,S,FEC,325,36
-2016,H,FEC,1990,435
+2012,H,FEC,2165,435
+2012,S,FEC,353,33
+2014,H,FEC,1838,435
+2014,S,FEC,323,36
+2016,H,FEC,1981,435
 2016,S,FEC,369,34
-2018,H,FEC,2432,435
-2018,S,FEC,395,35
-2020,H,FEC,2435,435
-2020,S,FEC,355,35
-2022,H,FEC,2447,435
+2018,H,FEC,2423,435
+2018,S,FEC,394,35
+2020,H,FEC,2426,435
+2020,S,FEC,354,35
+2022,H,FEC,2438,435
 2022,S,FEC,453,36
 2024,H,Wikipedia (primaries) + MEDSL (general),2053,435
-2024,S,Wikipedia,290,35
+2024,S,Wikipedia,288,35
 2026,H,Wikipedia,2539,435
-2026,S,Wikipedia,348,36
+2026,S,Wikipedia,347,36

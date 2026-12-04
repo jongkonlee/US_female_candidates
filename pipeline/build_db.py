@@ -48,6 +48,16 @@ LAST_YEAR = _today.year if _today.year % 2 == 0 else _today.year - 1
 YEARS = list(range(1990, LAST_YEAR + 2, 2))
 FEC_YEARS = list(range(2002, 2024, 2))
 UA = "US_female_candidates-tracker/1.0 (+https://github.com/jongkonlee/US_female_candidates)"
+# result lines that are not people: write-in and "all others" totals, "none of these candidates" (Nevada), blank and
+# void votes. Some sources list them as candidates of a party (Massachusetts "All Others" in the Democratic primary
+# and general, 2012-2022); they are dropped from every year so they are never counted as candidates.
+NONPERSON = re.compile(r"^(all others?|others?|write[- ]?ins?( votes| candidates)?|write[- ]?in( votes| candidates)|"
+                       r"scatter(ed|ing)?|miscellaneous|none of (these|the above)( candidates)?|blank( votes)?|"
+                       r"void( votes)?|over ?votes?|under ?votes?|uncommitted|total( votes)?|na)$", re.I)
+
+
+def is_person(name):
+    return not NONPERSON.match(str(name or "").strip())
 STATES50 = sorted(W.STATE_ABBR.values())
 ABBR_BY_NAME = {k.lower(): v for k, v in W.STATE_ABBR.items()}
 PETT_STATES = sorted(W.STATE_ABBR)  # alphabetical, 01 = Alabama ... 50 = Wyoming
@@ -1205,6 +1215,11 @@ def build(rebuild_history=False):
                     c["source"] = ("Pettigrew (primaries) + MEDSL (general)" if y <= 2000
                                    else "Wikipedia (primaries) + MEDSL (general)")
                     c["rows"] = sum(1 for r in allrows if r["year"] == y and r["chamber"] == "H")
+    n0 = len(allrows)
+    allrows = [r for r in allrows if is_person(r.get("name"))]
+    log("result lines that are not people dropped (write-in and 'all others' totals):", n0 - len(allrows))
+    for c in cov:
+        c["rows"] = sum(1 for r in allrows if r["year"] == c["year"] and r["chamber"] == c["chamber"])
     one_winner(allrows)
     log("third-party or independent lines back to O:", third_party_lines(allrows))
     log("primary D/R, general on a third-party line, to O:", general_ballot_party(allrows))

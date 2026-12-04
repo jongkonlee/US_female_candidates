@@ -808,7 +808,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1990-S-GA-00,1990,S,GA,0,0,party,D,uncontested,1,0,1,0,1,M,Sam Nunn,M,,0.0,,,0,
 1990-S-HI-00-sp,1990,S,HI,0,1,party,D,uncontested,1,0,1,0,1,M,Daniel Akaka,M,,0.0,,,0,
 1990-S-HI-00-sp,1990,S,HI,0,1,party,R,uncontested,1,1,0,0,0,,Pat Saiki,F,,1.0,,,0,
-1990-S-IA-00,1990,S,IA,0,0,party,D,contested,2,0,2,0,1,M,Tom Harkin,M,99.47,0.0,,99.47,0,Wikipedia
+1990-S-IA-00,1990,S,IA,0,0,party,D,uncontested,1,0,1,0,1,M,Tom Harkin,M,99.47,0.0,,99.47,0,Wikipedia
 1990-S-IA-00,1990,S,IA,0,0,party,R,uncontested,1,0,1,0,0,,Tom Tauke,M,99.81,0.0,,99.81,0,Wikipedia
 1990-S-ID-00,1990,S,ID,0,0,party,D,contested,2,0,2,0,0,,Ron Twilegar,M,64.51,0.0,,64.51,0,Wikipedia
 1990-S-ID-00,1990,S,ID,0,0,party,R,contested,2,0,2,0,0,,Larry Craig,M,59.01,0.0,,59.01,0,Wikipedia
@@ -835,7 +835,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1990-S-MT-00,1990,S,MT,0,0,party,R,contested,4,0,4,0,0,,Allen Kolstad,M,43.59,0.0,,43.59,0,Wikipedia
 1990-S-NC-00,1990,S,NC,0,0,party,D,contested,6,0,6,0,0,,Harvey Gantt,M,56.89,0.0,,56.89,0,Wikipedia
 1990-S-NC-00,1990,S,NC,0,0,party,R,contested,3,0,3,0,1,M,Jesse Helms,M,84.32,0.0,,84.32,0,Wikipedia
-1990-S-NE-00,1990,S,NE,0,0,party,D,contested,2,0,2,0,1,M,J. James Exon,M,98.75,0.0,,98.75,0,Wikipedia
+1990-S-NE-00,1990,S,NE,0,0,party,D,uncontested,1,0,1,0,1,M,J. James Exon,M,98.75,0.0,,98.75,0,Wikipedia
 1990-S-NE-00,1990,S,NE,0,0,party,R,contested,2,0,2,0,0,,Hal Daub,M,91.26,0.0,,91.26,0,Wikipedia
 1990-S-NH-00,1990,S,NH,0,0,party,D,contested,3,0,3,0,0,,John A. Durkin,M,41.37,0.0,,41.37,0,Wikipedia
 1990-S-NH-00,1990,S,NH,0,0,party,R,contested,4,0,4,0,0,,Bob Smith,M,65.0,0.0,,65.0,0,Wikipedia
@@ -845,7 +845,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1990-S-NM-00,1990,S,NM,0,0,party,R,uncontested,1,0,1,0,1,M,Pete Domenici,M,,0.0,,,0,
 1990-S-OK-00,1990,S,OK,0,0,party,D,contested,3,1,2,0,1,M,David Boren,M,84.3,0.0,10.9,84.3,1,Wikipedia
 1990-S-OK-00,1990,S,OK,0,0,party,R,uncontested,1,0,1,0,0,,Stephen Jones,M,,0.0,,,0,
-1990-S-OR-00,1990,S,OR,0,0,party,D,contested,7,0,7,0,0,,Harry Lonsdale,M,64.13,0.0,,64.13,0,Wikipedia
+1990-S-OR-00,1990,S,OR,0,0,party,D,contested,6,0,6,0,0,,Harry Lonsdale,M,64.13,0.0,,64.13,0,Wikipedia
 1990-S-OR-00,1990,S,OR,0,0,party,R,contested,2,0,2,0,1,M,Mark Hatfield,M,79.0,0.0,,79.0,0,Wikipedia
 1990-S-RI-00,1990,S,RI,0,0,party,D,uncontested,1,0,1,0,1,M,Claiborne Pell,M,,0.0,,,0,
 1990-S-RI-00,1990,S,RI,0,0,party,R,uncontested,1,1,0,0,0,,Claudine Schneider,F,,1.0,,,0,
@@ -1724,7 +1724,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1992-S-GA-00,1992,S,GA,0,0,party,R,runoff,5,0,5,0,0,,Paul Coverdell,M,50.49,0.0,,37.05,0,Wikipedia
 1992-S-HI-00,1992,S,HI,0,0,party,D,uncontested,1,0,1,0,1,M,Daniel Inouye,M,,0.0,,,0,
 1992-S-HI-00,1992,S,HI,0,0,party,R,uncontested,2,1,1,0,0,,Rick Reed,M,,0.0,,,1,CAWP only
-1992-S-IA-00,1992,S,IA,0,0,party,D,contested,3,2,1,0,0,,Jean Hall Lloyd-Jones,F,60.8,1.0,60.8,0.31,1,Wikipedia
+1992-S-IA-00,1992,S,IA,0,0,party,D,contested,2,2,0,0,0,,Jean Hall Lloyd-Jones,F,60.8,1.0,60.8,,0,Wikipedia
 1992-S-IA-00,1992,S,IA,0,0,party,R,uncontested,1,0,1,0,1,M,Chuck Grassley,M,99.7,0.0,,99.7,0,Wikipedia
 1992-S-ID-00,1992,S,ID,0,0,party,D,contested,3,0,3,0,0,,Richard H. Stallings,M,71.66,0.0,,71.66,0,Wikipedia
 1992-S-ID-00,1992,S,ID,0,0,party,R,contested,3,0,3,0,0,,Dirk Kempthorne,M,57.43,0.0,,57.43,0,Wikipedia
@@ -1748,7 +1748,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1992-S-ND-00,1992,S,ND,0,0,party,R,uncontested,1,0,1,0,0,,Steve Sydness,M,,0.0,,,0,
 1992-S-ND-00-sp,1992,S,ND,0,1,party,D,uncontested,1,0,1,0,0,,Kent Conrad,M,,0.0,,,0,
 1992-S-ND-00-sp,1992,S,ND,0,1,party,R,uncontested,1,0,1,0,0,,Jack Dalrymple,M,,0.0,,,0,
-1992-S-NH-00,1992,S,NH,0,0,party,D,contested,6,3,3,0,0,,John Rauh,M,50.87,0.0,19.35,50.87,1,Wikipedia
+1992-S-NH-00,1992,S,NH,0,0,party,D,contested,5,3,2,0,0,,John Rauh,M,50.87,0.0,19.35,50.87,1,Wikipedia
 1992-S-NH-00,1992,S,NH,0,0,party,R,contested,4,1,3,0,0,,Judd Gregg,M,49.92,0.0,9.3,49.92,1,Wikipedia
 1992-S-NV-00,1992,S,NV,0,0,party,D,contested,3,0,3,0,1,M,Harry Reid,M,52.82,0.0,,52.82,0,Wikipedia
 1992-S-NV-00,1992,S,NV,0,0,party,R,contested,6,0,6,0,0,,Demar Dahl,M,36.91,0.0,,36.91,0,Wikipedia
@@ -1758,7 +1758,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1992-S-OH-00,1992,S,OH,0,0,party,R,uncontested,1,0,1,0,0,,Mike DeWine,M,,0.0,,,0,
 1992-S-OK-00,1992,S,OK,0,0,party,D,uncontested,1,0,1,0,0,,Steve Lewis,M,,0.0,,,0,
 1992-S-OK-00,1992,S,OK,0,0,party,R,uncontested,1,0,1,0,1,M,Don Nickles,M,,0.0,,,0,
-1992-S-OR-00,1992,S,OR,0,0,party,D,contested,5,0,5,0,0,,Les AuCoin,M,42.18,0.0,,42.18,0,Wikipedia
+1992-S-OR-00,1992,S,OR,0,0,party,D,contested,4,0,4,0,0,,Les AuCoin,M,42.18,0.0,,42.18,0,Wikipedia
 1992-S-OR-00,1992,S,OR,0,0,party,R,contested,5,1,4,0,1,M,Bob Packwood,M,59.1,0.0,9.05,59.1,1,Wikipedia
 1992-S-PA-00,1992,S,PA,0,0,party,D,uncontested,1,1,0,0,0,,Lynn Yeakel,F,,1.0,,,0,
 1992-S-PA-00,1992,S,PA,0,0,party,R,uncontested,1,0,1,0,1,M,Arlen Specter,M,,0.0,,,0,
@@ -1768,12 +1768,12 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1992-S-SD-00,1992,S,SD,0,0,party,R,uncontested,1,1,0,0,0,,Charlene Haar,F,,1.0,,,0,
 1992-S-UT-00,1992,S,UT,0,0,party,D,uncontested,1,0,1,0,0,,Wayne Owens,M,,0.0,,,0,
 1992-S-UT-00,1992,S,UT,0,0,party,R,uncontested,1,0,1,0,0,,Bob Bennett,M,,0.0,,,0,
-1992-S-VT-00,1992,S,VT,0,0,party,D,contested,2,0,2,0,1,M,Patrick Leahy,M,97.59,0.0,,97.59,0,Wikipedia
+1992-S-VT-00,1992,S,VT,0,0,party,D,uncontested,1,0,1,0,1,M,Patrick Leahy,M,97.59,0.0,,97.59,0,Wikipedia
 1992-S-VT-00,1992,S,VT,0,0,party,R,contested,2,0,2,0,0,,Jim Douglas,M,78.24,0.0,,78.24,0,Wikipedia
 1992-S-WA-00,1992,S,WA,0,0,blanket,D,contested,5,1,4,0,0,,Patty Murray,F,28.32,1.0,28.32,18.52,1,Wikipedia
 1992-S-WA-00,1992,S,WA,0,0,blanket,R,contested,3,0,3,0,0,,Rod Chandler,M,20.28,0.0,,20.28,0,Wikipedia
-1992-S-WI-00,1992,S,WI,0,0,party,D,contested,6,0,6,0,0,,Russ Feingold,M,69.67,0.0,,69.67,0,Wikipedia
-1992-S-WI-00,1992,S,WI,0,0,party,R,contested,3,0,3,0,1,M,Bob Kasten,M,80.49,0.0,,80.49,0,Wikipedia
+1992-S-WI-00,1992,S,WI,0,0,party,D,contested,5,0,5,0,0,,Russ Feingold,M,69.67,0.0,,69.67,0,Wikipedia
+1992-S-WI-00,1992,S,WI,0,0,party,R,contested,2,0,2,0,1,M,Bob Kasten,M,80.49,0.0,,80.49,0,Wikipedia
 1994-H-AK-00,1994,H,AK,0,0,blanket,D,contested,3,0,3,0,0,,Tony Smith,M,85.68603999999999,0.0,,85.68603999999999,0,Pettigrew-Owen-Wanless
 1994-H-AK-00,1994,H,AK,0,0,blanket,R,uncontested,1,0,1,0,1,M,Don Young,M,,0.0,,,0,Pettigrew-Owen-Wanless
 1994-H-AL-01,1994,H,AL,1,0,party,D,contested,2,0,2,0,0,,Don Womack,M,51.71418,0.0,,51.71418,0,Pettigrew-Owen-Wanless
@@ -2601,7 +2601,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1994-H-WY-00,1994,H,WY,0,0,party,D,contested,2,0,2,0,0,,Bob Schuster,M,58.16051,0.0,,58.16051,0,Pettigrew-Owen-Wanless
 1994-H-WY-00,1994,H,WY,0,0,party,R,contested,5,1,4,0,0,,Barbara Cubin,F,38.74908,1.0,38.74908,24.777279999999998,1,Pettigrew-Owen-Wanless
 1994-S-AZ-00,1994,S,AZ,0,0,party,D,contested,4,1,3,0,0,,Sam Coppersmith,M,32.2,0.0,29.6,32.2,1,Wikipedia
-1994-S-AZ-00,1994,S,AZ,0,0,party,R,contested,2,0,2,0,0,,Jon Kyl,M,99.0,0.0,,99.0,0,Wikipedia
+1994-S-AZ-00,1994,S,AZ,0,0,party,R,uncontested,1,0,1,0,0,,Jon Kyl,M,99.0,0.0,,99.0,0,Wikipedia
 1994-S-CA-00,1994,S,CA,0,0,party,D,contested,3,1,2,0,1,F,Dianne Feinstein,F,74.2,1.0,74.2,13.48,1,Wikipedia
 1994-S-CA-00,1994,S,CA,0,0,party,R,contested,5,1,4,0,0,,Michael Huffington,M,55.43,0.0,10.49,55.43,1,Wikipedia
 1994-S-CT-00,1994,S,CT,0,0,party,D,uncontested,1,0,1,0,1,M,Joe Lieberman,M,,0.0,,,0,
@@ -2615,10 +2615,10 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1994-S-IN-00,1994,S,IN,0,0,party,D,uncontested,1,0,1,0,0,,Jim Jontz,M,,0.0,,,0,
 1994-S-IN-00,1994,S,IN,0,0,party,R,uncontested,1,0,1,0,1,M,Richard Lugar,M,,0.0,,,0,
 1994-S-MA-00,1994,S,MA,0,0,party,D,uncontested,1,0,1,0,1,M,Ted Kennedy,M,,0.0,,,0,
-1994-S-MA-00,1994,S,MA,0,0,party,R,contested,3,0,2,1,0,,Mitt Romney,M,82.04,0.0,,82.04,0,Wikipedia
+1994-S-MA-00,1994,S,MA,0,0,party,R,contested,2,0,2,0,0,,Mitt Romney,M,82.04,0.0,,82.04,0,Wikipedia
 1994-S-MD-00,1994,S,MD,0,0,party,D,uncontested,1,0,1,0,1,M,Paul Sarbanes,M,,0.0,,,0,
 1994-S-MD-00,1994,S,MD,0,0,party,R,uncontested,2,1,1,0,0,,Bill Brock,M,,0.0,,,1,CAWP only
-1994-S-ME-00,1994,S,ME,0,0,party,D,contested,2,0,2,0,0,,Tom Andrews,M,99.83,0.0,,99.83,0,Wikipedia
+1994-S-ME-00,1994,S,ME,0,0,party,D,uncontested,1,0,1,0,0,,Tom Andrews,M,99.83,0.0,,99.83,0,Wikipedia
 1994-S-ME-00,1994,S,ME,0,0,party,R,uncontested,1,1,0,0,0,,Olympia Snowe,F,99.88,1.0,99.88,,0,Wikipedia
 1994-S-MI-00,1994,S,MI,0,0,party,D,contested,6,1,5,0,0,,Bob Carr,M,24.02,0.0,23.06,24.02,1,Wikipedia
 1994-S-MI-00,1994,S,MI,0,0,party,R,contested,2,1,1,0,0,,Spencer Abraham,M,51.95,0.0,48.02,51.95,1,Wikipedia
@@ -2632,7 +2632,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1994-S-MT-00,1994,S,MT,0,0,party,R,uncontested,1,0,1,0,1,M,Conrad Burns,M,100.0,0.0,,100.0,0,Wikipedia
 1994-S-ND-00,1994,S,ND,0,0,party,D,uncontested,1,0,1,0,1,M,Kent Conrad,M,,0.0,,,0,
 1994-S-ND-00,1994,S,ND,0,0,party,R,uncontested,1,0,1,0,0,,Ben Clayburgh,M,,0.0,,,0,
-1994-S-NE-00,1994,S,NE,0,0,party,D,contested,2,0,2,0,1,M,Bob Kerrey,M,99.25,0.0,,99.25,0,Wikipedia
+1994-S-NE-00,1994,S,NE,0,0,party,D,uncontested,1,0,1,0,1,M,Bob Kerrey,M,99.25,0.0,,99.25,0,Wikipedia
 1994-S-NE-00,1994,S,NE,0,0,party,R,contested,2,1,1,0,0,,Jan Stoney,F,86.27,1.0,86.27,13.6,1,Wikipedia
 1994-S-NJ-00,1994,S,NJ,0,0,party,D,contested,3,1,2,0,1,M,Frank Lautenberg,M,80.9,0.0,5.11,80.9,1,Wikipedia
 1994-S-NJ-00,1994,S,NJ,0,0,party,R,contested,2,0,2,0,0,,Chuck Haytaian,M,67.32,0.0,,67.32,0,Wikipedia
@@ -2660,7 +2660,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1994-S-UT-00,1994,S,UT,0,0,party,R,uncontested,1,0,1,0,1,M,Orrin Hatch,M,,0.0,,,0,
 1994-S-VA-00,1994,S,VA,0,0,party,D,contested,5,2,3,0,1,M,Chuck Robb,M,57.9,0.0,6.49,57.9,1,Wikipedia
 1994-S-VA-00,1994,S,VA,0,0,party,R,uncontested,1,0,1,0,0,,Oliver North,M,,0.0,,,0,
-1994-S-VT-00,1994,S,VT,0,0,party,D,contested,3,1,2,0,0,,Jan Backus,F,53.65,1.0,53.65,43.46,1,Wikipedia
+1994-S-VT-00,1994,S,VT,0,0,party,D,contested,2,1,1,0,0,,Jan Backus,F,53.65,1.0,53.65,43.46,1,Wikipedia
 1994-S-VT-00,1994,S,VT,0,0,party,R,uncontested,1,0,1,0,1,M,Jim Jeffords,M,91.56,0.0,,91.56,0,Wikipedia
 1994-S-WA-00,1994,S,WA,0,0,blanket,D,contested,4,0,4,0,0,,Ron Sims,M,17.47,0.0,,17.47,0,Wikipedia
 1994-S-WA-00,1994,S,WA,0,0,blanket,R,contested,2,0,2,0,1,M,Slade Gorton,M,52.95,0.0,,52.95,0,Wikipedia
@@ -3540,7 +3540,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1996-S-DE-00,1996,S,DE,0,0,party,R,contested,3,0,3,0,0,,Raymond J. Clatworthy,M,82.24,0.0,,82.24,0,Wikipedia
 1996-S-GA-00,1996,S,GA,0,0,party,D,uncontested,1,0,1,0,0,,Max Cleland,M,,0.0,,,0,
 1996-S-GA-00,1996,S,GA,0,0,party,R,runoff,6,0,6,0,0,,Guy Millner,M,52.76,0.0,,41.91,0,Wikipedia
-1996-S-IA-00,1996,S,IA,0,0,party,D,contested,2,0,2,0,1,M,Tom Harkin,M,99.19,0.0,,99.19,0,Wikipedia
+1996-S-IA-00,1996,S,IA,0,0,party,D,uncontested,1,0,1,0,1,M,Tom Harkin,M,99.19,0.0,,99.19,0,Wikipedia
 1996-S-IA-00,1996,S,IA,0,0,party,R,contested,3,1,2,0,0,,Jim Ross Lightfoot,M,61.48,0.0,24.78,61.48,1,Wikipedia
 1996-S-ID-00,1996,S,ID,0,0,party,D,uncontested,1,0,1,0,0,,Walt Minnick,M,100.0,0.0,,100.0,0,Wikipedia
 1996-S-ID-00,1996,S,ID,0,0,party,R,uncontested,1,0,1,0,1,M,Larry Craig,M,100.0,0.0,,100.0,0,Wikipedia
@@ -3556,7 +3556,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1996-S-LA-00,1996,S,LA,0,0,jungle,R,jungle,6,1,5,0,0,,Woody Jenkins,M,26.23,0.0,2.59,26.23,1,Wikipedia
 1996-S-MA-00,1996,S,MA,0,0,party,D,uncontested,1,0,1,0,1,M,John Kerry,M,,0.0,,,0,
 1996-S-MA-00,1996,S,MA,0,0,party,R,uncontested,1,0,1,0,0,,Bill Weld,M,,0.0,,,0,
-1996-S-ME-00,1996,S,ME,0,0,party,D,contested,6,1,5,0,0,,Joseph E. Brennan,M,56.68,0.0,5.31,56.68,1,Wikipedia
+1996-S-ME-00,1996,S,ME,0,0,party,D,contested,5,1,4,0,0,,Joseph E. Brennan,M,56.68,0.0,5.31,56.68,1,Wikipedia
 1996-S-ME-00,1996,S,ME,0,0,party,R,contested,3,1,2,0,0,,Susan Collins,F,55.5,1.0,55.5,31.0,1,Wikipedia
 1996-S-MI-00,1996,S,MI,0,0,party,D,uncontested,1,0,1,0,1,M,Carl Levin,M,,0.0,,,0,
 1996-S-MI-00,1996,S,MI,0,0,party,R,uncontested,1,1,0,0,0,,Ronna Romney,F,,1.0,,,0,
@@ -3568,7 +3568,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1996-S-MT-00,1996,S,MT,0,0,party,R,contested,3,0,3,0,0,,Denny Rehberg,M,73.81,0.0,,73.81,0,Wikipedia
 1996-S-NC-00,1996,S,NC,0,0,party,D,contested,3,0,3,0,0,,Harvey Gantt,M,52.4,0.0,,52.4,0,Wikipedia
 1996-S-NC-00,1996,S,NC,0,0,party,R,uncontested,1,0,1,0,1,M,Jesse Helms,M,,0.0,,,0,
-1996-S-NE-00,1996,S,NE,0,0,party,D,contested,2,0,2,0,0,,Ben Nelson,M,96.97,0.0,,96.97,0,Wikipedia
+1996-S-NE-00,1996,S,NE,0,0,party,D,uncontested,1,0,1,0,0,,Ben Nelson,M,96.97,0.0,,96.97,0,Wikipedia
 1996-S-NE-00,1996,S,NE,0,0,party,R,contested,2,0,2,0,0,,Chuck Hagel,M,62.24,0.0,,62.24,0,Wikipedia
 1996-S-NH-00,1996,S,NH,0,0,party,D,contested,2,0,2,0,0,,Dick Swett,M,52.47,0.0,,52.47,0,Wikipedia
 1996-S-NH-00,1996,S,NH,0,0,party,R,uncontested,1,0,1,0,1,M,Bob Smith,M,100.0,0.0,,100.0,0,Wikipedia
@@ -3578,9 +3578,9 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1996-S-NM-00,1996,S,NM,0,0,party,R,uncontested,1,0,1,0,1,M,Pete Domenici,M,100.0,0.0,,100.0,0,Wikipedia
 1996-S-OK-00,1996,S,OK,0,0,party,D,contested,3,0,3,0,0,,Jim Boren,M,55.53,0.0,,55.53,0,Wikipedia
 1996-S-OK-00,1996,S,OK,0,0,party,R,contested,2,0,2,0,1,M,James M. Inhofe,M,75.34,0.0,,75.34,0,Wikipedia
-1996-S-OR-00,1996,S,OR,0,0,party,D,contested,6,1,5,0,0,,Tom Bruggere,M,49.61,0.0,5.52,49.61,1,Wikipedia
+1996-S-OR-00,1996,S,OR,0,0,party,D,contested,5,1,4,0,0,,Tom Bruggere,M,49.61,0.0,5.52,49.61,1,Wikipedia
 1996-S-OR-00,1996,S,OR,0,0,party,R,contested,5,0,5,0,0,,Gordon H. Smith,M,78.06,0.0,,78.06,0,Wikipedia
-1996-S-OR-00-sp,1996,S,OR,0,1,party,D,contested,6,0,6,0,0,,Ron Wyden,M,49.46,0.0,,49.46,0,Wikipedia
+1996-S-OR-00-sp,1996,S,OR,0,1,party,D,contested,5,0,5,0,0,,Ron Wyden,M,49.46,0.0,,49.46,0,Wikipedia
 1996-S-OR-00-sp,1996,S,OR,0,1,party,R,contested,11,0,11,0,0,,Gordon H. Smith,M,63.63,0.0,,63.63,0,Wikipedia
 1996-S-RI-00,1996,S,RI,0,0,party,D,contested,2,0,2,0,0,,Jack Reed,M,86.13,0.0,,86.13,0,Wikipedia
 1996-S-RI-00,1996,S,RI,0,0,party,R,contested,3,1,2,0,0,,Nancy Mayer,F,77.47,1.0,77.47,15.37,1,Wikipedia
@@ -4403,7 +4403,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1998-S-HI-00,1998,S,HI,0,0,party,D,uncontested,1,0,1,0,1,M,Daniel Inouye,M,,0.0,,,0,
 1998-S-HI-00,1998,S,HI,0,0,party,R,uncontested,1,1,0,0,0,,Crystal Young,F,,1.0,,,0,
 1998-S-IA-00,1998,S,IA,0,0,party,D,uncontested,1,0,1,0,0,,David Osterberg,M,99.45,0.0,,99.45,0,Wikipedia
-1998-S-IA-00,1998,S,IA,0,0,party,R,contested,2,0,2,0,1,M,Chuck Grassley,M,99.72,0.0,,99.72,0,Wikipedia
+1998-S-IA-00,1998,S,IA,0,0,party,R,uncontested,1,0,1,0,1,M,Chuck Grassley,M,99.72,0.0,,99.72,0,Wikipedia
 1998-S-ID-00,1998,S,ID,0,0,party,D,uncontested,1,0,1,0,0,,Bill Mauk,M,100.0,0.0,,100.0,0,Wikipedia
 1998-S-ID-00,1998,S,ID,0,0,party,R,contested,2,0,2,0,0,,Mike Crapo,M,87.27,0.0,,87.27,0,Wikipedia
 1998-S-IL-00,1998,S,IL,0,0,party,D,uncontested,1,1,0,0,1,F,Carol Moseley Braun,F,100.0,1.0,100.0,,0,Wikipedia
@@ -4424,17 +4424,17 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1998-S-NC-00,1998,S,NC,0,0,party,R,uncontested,1,0,1,0,1,M,Lauch Faircloth,M,,0.0,,,0,
 1998-S-ND-00,1998,S,ND,0,0,party,D,uncontested,1,0,1,0,1,M,Byron Dorgan,M,,0.0,,,0,
 1998-S-ND-00,1998,S,ND,0,0,party,R,uncontested,1,1,0,0,0,,Donna Nalewaja,F,,1.0,,,0,
-1998-S-NH-00,1998,S,NH,0,0,party,D,contested,2,0,2,0,0,,George Condodemetraky,M,98.18,0.0,,98.18,0,Wikipedia
+1998-S-NH-00,1998,S,NH,0,0,party,D,uncontested,1,0,1,0,0,,George Condodemetraky,M,98.18,0.0,,98.18,0,Wikipedia
 1998-S-NH-00,1998,S,NH,0,0,party,R,contested,2,0,2,0,1,M,Judd Gregg,M,85.48,0.0,,85.48,0,Wikipedia
 1998-S-NV-00,1998,S,NV,0,0,party,D,uncontested,1,0,1,0,1,M,Harry Reid,M,,0.0,,,0,
-1998-S-NV-00,1998,S,NV,0,0,party,R,contested,3,0,3,0,0,,John Ensign,M,80.57,0.0,,80.57,0,Wikipedia
+1998-S-NV-00,1998,S,NV,0,0,party,R,contested,2,0,2,0,0,,John Ensign,M,80.57,0.0,,80.57,0,Wikipedia
 1998-S-NY-00,1998,S,NY,0,0,party,D,contested,4,1,3,0,0,,Chuck Schumer,M,58.04,0.0,26.37,58.04,1,Wikipedia
 1998-S-NY-00,1998,S,NY,0,0,party,R,uncontested,1,0,1,0,1,M,Al D'Amato,M,63.07,0.0,,63.07,0,Wikipedia
 1998-S-OH-00,1998,S,OH,0,0,party,D,uncontested,1,1,0,0,0,,Mary Boyle,F,,1.0,,,0,
 1998-S-OH-00,1998,S,OH,0,0,party,R,uncontested,1,0,1,0,0,,George Voinovich,M,,0.0,,,0,
 1998-S-OK-00,1998,S,OK,0,0,party,D,uncontested,2,1,1,0,0,,Don Carroll,M,,0.0,,,1,CAWP only
 1998-S-OK-00,1998,S,OK,0,0,party,R,uncontested,1,0,1,0,1,M,Don Nickles,M,,0.0,,,0,
-1998-S-OR-00,1998,S,OR,0,0,party,D,contested,3,0,3,0,1,M,Ronald Wyden,M,91.51,0.0,,91.51,0,Wikipedia
+1998-S-OR-00,1998,S,OR,0,0,party,D,contested,2,0,2,0,1,M,Ronald Wyden,M,91.51,0.0,,91.51,0,Wikipedia
 1998-S-OR-00,1998,S,OR,0,0,party,R,contested,3,0,3,0,0,,John Lim,M,62.45,0.0,,62.45,0,Wikipedia
 1998-S-PA-00,1998,S,PA,0,0,party,D,contested,3,0,3,0,0,,William R. Lloyd Jr.,M,49.53,0.0,,49.53,0,Wikipedia
 1998-S-PA-00,1998,S,PA,0,0,party,R,contested,3,0,3,0,1,M,Arlen Specter,M,67.21,0.0,,67.21,0,Wikipedia
@@ -4444,7 +4444,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 1998-S-SD-00,1998,S,SD,0,0,party,R,contested,3,0,3,0,0,,Ron Schmidt,M,52.01,0.0,,52.01,0,Wikipedia
 1998-S-UT-00,1998,S,UT,0,0,party,D,uncontested,1,0,1,0,0,,Scott Leckman,M,,0.0,,,0,
 1998-S-UT-00,1998,S,UT,0,0,party,R,uncontested,1,0,1,0,1,M,Bob Bennett,M,,0.0,,,0,
-1998-S-VT-00,1998,S,VT,0,0,party,D,contested,2,0,2,0,1,M,Patrick Leahy,M,96.65,0.0,,96.65,0,Wikipedia
+1998-S-VT-00,1998,S,VT,0,0,party,D,uncontested,1,0,1,0,1,M,Patrick Leahy,M,96.65,0.0,,96.65,0,Wikipedia
 1998-S-VT-00,1998,S,VT,0,0,party,R,contested,2,0,2,0,0,,Fred Tuttle,M,53.69,0.0,,53.69,0,Wikipedia
 1998-S-WA-00,1998,S,WA,0,0,blanket,D,uncontested,1,1,0,0,1,F,Patty Murray,F,,1.0,,,0,
 1998-S-WA-00,1998,S,WA,0,0,blanket,R,uncontested,1,1,0,0,0,,Linda Smith,F,,1.0,,,0,
@@ -5289,14 +5289,14 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2000-S-MT-00,2000,S,MT,0,0,party,R,uncontested,1,0,1,0,1,M,Conrad Burns,M,100.0,0.0,,100.0,0,Wikipedia
 2000-S-ND-00,2000,S,ND,0,0,party,D,uncontested,1,0,1,0,1,M,Kent Conrad,M,,0.0,,,0,
 2000-S-ND-00,2000,S,ND,0,0,party,R,uncontested,1,0,1,0,0,,Duane Sand,M,,0.0,,,0,
-2000-S-NE-00,2000,S,NE,0,0,party,D,contested,3,0,3,0,0,,Ben Nelson,M,92.12,0.0,,92.12,0,Wikipedia
+2000-S-NE-00,2000,S,NE,0,0,party,D,contested,2,0,2,0,0,,Ben Nelson,M,92.12,0.0,,92.12,0,Wikipedia
 2000-S-NE-00,2000,S,NE,0,0,party,R,contested,6,0,6,0,0,,Don Stenberg,M,49.99,0.0,,49.99,0,Wikipedia
 2000-S-NJ-00,2000,S,NJ,0,0,party,D,contested,2,0,2,0,0,,Jon Corzine,M,57.96,0.0,,57.96,0,Wikipedia
 2000-S-NJ-00,2000,S,NJ,0,0,party,R,contested,4,0,4,0,0,,Bob Franks,M,35.7,0.0,,35.7,0,Wikipedia
 2000-S-NM-00,2000,S,NM,0,0,party,D,uncontested,1,0,1,0,1,M,Jeff Bingaman,M,100.0,0.0,,100.0,0,Wikipedia
 2000-S-NM-00,2000,S,NM,0,0,party,R,contested,3,0,3,0,0,,Bill Redmond,M,60.39,0.0,,60.39,0,Wikipedia
 2000-S-NV-00,2000,S,NV,0,0,party,D,uncontested,1,0,1,0,0,,Edward M. Bernstein,M,,0.0,,,0,
-2000-S-NV-00,2000,S,NV,0,0,party,R,contested,4,0,4,0,0,,John Ensign,M,88.03,0.0,,88.03,0,Wikipedia
+2000-S-NV-00,2000,S,NV,0,0,party,R,contested,3,0,3,0,0,,John Ensign,M,88.03,0.0,,88.03,0,Wikipedia
 2000-S-NY-00,2000,S,NY,0,0,party,D,contested,2,1,1,0,0,,Hillary Rodham Clinton,F,81.97,1.0,81.97,18.03,1,Wikipedia
 2000-S-NY-00,2000,S,NY,0,0,party,R,uncontested,1,0,1,0,0,,Rick Lazio,M,,0.0,,,0,
 2000-S-OH-00,2000,S,OH,0,0,party,D,contested,4,0,4,0,0,,Ted Celeste,M,43.86,0.0,,43.86,0,Wikipedia
@@ -5305,7 +5305,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2000-S-PA-00,2000,S,PA,0,0,party,R,uncontested,1,0,1,0,1,M,Rick Santorum,M,100.0,0.0,,100.0,0,Wikipedia
 2000-S-RI-00,2000,S,RI,0,0,party,D,contested,2,0,2,0,0,,Robert Weygand,M,57.49,0.0,,57.49,0,Wikipedia
 2000-S-RI-00,2000,S,RI,0,0,party,R,uncontested,1,0,1,0,1,M,Lincoln Chafee,M,100.0,0.0,,100.0,0,Wikipedia
-2000-S-TN-00,2000,S,TN,0,0,party,D,contested,6,2,4,0,0,,Jeff Clark,M,34.23,0.0,15.1,34.23,1,Wikipedia
+2000-S-TN-00,2000,S,TN,0,0,party,D,contested,5,2,3,0,0,,Jeff Clark,M,34.23,0.0,15.1,34.23,1,Wikipedia
 2000-S-TN-00,2000,S,TN,0,0,party,R,uncontested,1,0,1,0,1,M,Bill Frist,M,100.0,0.0,,100.0,0,Wikipedia
 2000-S-TX-00,2000,S,TX,0,0,party,D,runoff,5,0,5,0,0,,Gene Kelly,M,58.43,0.0,,35.68,0,Wikipedia
 2000-S-TX-00,2000,S,TX,0,0,party,R,uncontested,1,1,0,0,1,F,Kay Bailey Hutchison,F,100.0,1.0,100.0,,0,Wikipedia
@@ -5314,7 +5314,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2000-S-VA-00,2000,S,VA,0,0,party,D,uncontested,1,0,1,0,1,M,Chuck Robb,M,,0.0,,,0,
 2000-S-VA-00,2000,S,VA,0,0,party,R,uncontested,1,0,1,0,0,,George Allen,M,,0.0,,,0,
 2000-S-VT-00,2000,S,VT,0,0,party,D,contested,2,1,1,0,0,,Ed Flanagan,M,49.24,0.0,46.43,49.24,1,Wikipedia
-2000-S-VT-00,2000,S,VT,0,0,party,R,contested,3,0,3,0,1,M,Jim Jeffords,M,77.79,0.0,,77.79,0,Wikipedia
+2000-S-VT-00,2000,S,VT,0,0,party,R,contested,2,0,2,0,1,M,Jim Jeffords,M,77.79,0.0,,77.79,0,Wikipedia
 2000-S-WA-00,2000,S,WA,0,0,blanket,D,contested,4,3,1,0,0,,Maria Cantwell,F,36.71,1.0,36.71,1.09,1,Wikipedia
 2000-S-WA-00,2000,S,WA,0,0,blanket,R,contested,4,1,3,0,1,M,Slade Gorton,M,43.57,0.0,0.81,43.57,1,Wikipedia
 2000-S-WI-00,2000,S,WI,0,0,party,D,uncontested,1,0,1,0,1,M,Herb Kohl,M,,0.0,,,0,
@@ -10074,20 +10074,20 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2012-H-LA-04,2012,H,LA,4,0,jungle,R,jungle,1,0,1,0,1,M,,,,,,,0,
 2012-H-LA-05,2012,H,LA,5,0,jungle,R,jungle,1,0,1,0,1,M,,,,,,,0,
 2012-H-LA-06,2012,H,LA,6,0,jungle,R,jungle,1,0,1,0,1,M,,,,,,,0,
-2012-H-MA-01,2012,H,MA,1,0,party,D,contested,4,0,4,0,1,M,Richard E. Neal,M,65.47135475904201,0.0,,65.47135475904201,0,FEC
-2012-H-MA-02,2012,H,MA,2,0,party,D,contested,3,0,3,0,1,M,James P. McGovern,M,91.34687453155449,0.0,,91.34687453155449,0,FEC
-2012-H-MA-03,2012,H,MA,3,0,party,D,contested,2,1,1,0,1,F,Nicola S. Tsongas,F,99.19344882926629,1.0,99.19344882926629,0.8065511707337146,1,FEC
+2012-H-MA-01,2012,H,MA,1,0,party,D,contested,3,0,3,0,1,M,Richard E. Neal,M,65.47135475904201,0.0,,65.47135475904201,0,FEC
+2012-H-MA-02,2012,H,MA,2,0,party,D,contested,2,0,2,0,1,M,James P. McGovern,M,91.34687453155449,0.0,,91.34687453155449,0,FEC
+2012-H-MA-03,2012,H,MA,3,0,party,D,uncontested,1,1,0,0,1,F,Nicola S. Tsongas,F,99.19344882926629,1.0,99.19344882926629,,0,FEC
 2012-H-MA-03,2012,H,MA,3,0,party,R,contested,2,0,2,0,0,,Jonathan A. Golnik,M,66.32124352331607,0.0,,66.32124352331607,0,FEC
-2012-H-MA-04,2012,H,MA,4,0,party,D,contested,4,1,3,0,0,,Joseph P. Kennedy III,M,89.95767508243516,0.0,6.484078940892761,89.95767508243516,1,FEC
+2012-H-MA-04,2012,H,MA,4,0,party,D,contested,3,1,2,0,0,,Joseph P. Kennedy III,M,89.95767508243516,0.0,6.484078940892761,89.95767508243516,1,FEC
 2012-H-MA-04,2012,H,MA,4,0,party,R,contested,3,1,2,0,0,,Sean Bielat,M,73.20732369343138,0.0,13.49750777278784,73.20732369343138,1,FEC
-2012-H-MA-05,2012,H,MA,5,0,party,D,contested,2,0,2,0,1,M,Edward J. Markey,M,99.17947652679683,0.0,,99.17947652679683,0,FEC
+2012-H-MA-05,2012,H,MA,5,0,party,D,uncontested,1,0,1,0,1,M,Edward J. Markey,M,99.17947652679683,0.0,,99.17947652679683,0,FEC
 2012-H-MA-05,2012,H,MA,5,0,party,R,contested,3,0,3,0,0,,Tom Tierney,M,41.16029222174474,0.0,,41.16029222174474,0,FEC
-2012-H-MA-06,2012,H,MA,6,0,party,D,contested,2,0,2,0,1,M,John F. Tierney,M,98.21181516325402,0.0,,98.21181516325402,0,FEC
+2012-H-MA-06,2012,H,MA,6,0,party,D,uncontested,1,0,1,0,1,M,John F. Tierney,M,98.21181516325402,0.0,,98.21181516325402,0,FEC
 2012-H-MA-06,2012,H,MA,6,0,party,R,uncontested,1,0,1,0,0,,Richard R. Tisei,M,98.99551763244587,0.0,,98.99551763244587,0,FEC
-2012-H-MA-07,2012,H,MA,7,0,party,D,contested,2,0,2,0,1,M,Michael E. Capuano,M,98.64400595907695,0.0,,98.64400595907695,0,FEC
-2012-H-MA-08,2012,H,MA,8,0,party,D,contested,2,0,2,0,1,M,Stephen F. Lynch,M,98.75845361865348,0.0,,98.75845361865348,0,FEC
+2012-H-MA-07,2012,H,MA,7,0,party,D,uncontested,1,0,1,0,1,M,Michael E. Capuano,M,98.64400595907695,0.0,,98.64400595907695,0,FEC
+2012-H-MA-08,2012,H,MA,8,0,party,D,uncontested,1,0,1,0,1,M,Stephen F. Lynch,M,98.75845361865348,0.0,,98.75845361865348,0,FEC
 2012-H-MA-08,2012,H,MA,8,0,party,R,contested,2,0,2,0,0,,Joe Selvaggi,M,59.11251980982567,0.0,,59.11251980982567,0,FEC
-2012-H-MA-09,2012,H,MA,9,0,party,D,contested,3,0,3,0,1,M,William Richard Keating,M,59.083031946956,0.0,,59.083031946956,0,FEC
+2012-H-MA-09,2012,H,MA,9,0,party,D,contested,2,0,2,0,1,M,William Richard Keating,M,59.083031946956,0.0,,59.083031946956,0,FEC
 2012-H-MA-09,2012,H,MA,9,0,party,R,contested,2,0,2,0,0,,Christopher Sheldon,M,50.58387141090809,0.0,,50.58387141090809,0,FEC
 2012-H-MD-01,2012,H,MD,1,0,party,D,contested,3,2,1,0,0,,Wendy Rosen,F,43.074918052209625,1.0,43.074918052209625,42.84980845938154,1,FEC
 2012-H-MD-01,2012,H,MD,1,0,party,R,uncontested,1,0,1,0,1,M,Andy Harris,M,100.0,0.0,,100.0,0,FEC
@@ -10587,7 +10587,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2012-S-HI-00,2012,S,HI,0,0,party,R,contested,5,1,4,0,0,,Linda Lingle,F,91.62853297442798,1.0,91.62853297442798,6.004762397763744,1,FEC
 2012-S-IN-00,2012,S,IN,0,0,party,D,uncontested,1,0,1,0,0,,Joe Donnelly,M,100.0,0.0,,100.0,0,FEC
 2012-S-IN-00,2012,S,IN,0,0,party,R,contested,2,0,2,0,1,M,Richard E. Mourdock,M,60.50746214514378,0.0,,60.50746214514378,0,FEC
-2012-S-MA-00,2012,S,MA,0,0,party,D,contested,2,1,1,0,0,,Elizabeth A. Warren,F,97.58762163749893,1.0,97.58762163749893,2.412378362501066,1,FEC
+2012-S-MA-00,2012,S,MA,0,0,party,D,uncontested,1,1,0,0,0,,Elizabeth A. Warren,F,97.58762163749893,1.0,97.58762163749893,,0,FEC
 2012-S-MA-00,2012,S,MA,0,0,party,R,uncontested,1,0,1,0,1,M,Scott P. Brown,M,99.45539515427994,0.0,,99.45539515427994,0,FEC
 2012-S-MD-00,2012,S,MD,0,0,party,D,contested,9,1,8,0,1,M,Ben Cardin,M,74.24140547409459,0.0,1.2315787525677169,74.24140547409459,1,FEC
 2012-S-MD-00,2012,S,MD,0,0,party,R,contested,10,0,10,0,0,,Daniel John Bongino,M,33.58186304266943,0.0,,33.58186304266943,0,FEC
@@ -10966,17 +10966,17 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2014-H-LA-05,2014,H,LA,5,0,jungle,R,jungle,6,0,6,0,1,M,,,,,,,0,
 2014-H-LA-06,2014,H,LA,6,0,jungle,D,jungle,3,0,3,0,0,,,,,,,,0,
 2014-H-LA-06,2014,H,LA,6,0,jungle,R,jungle,8,1,7,0,0,,,,,,,,1,
-2014-H-MA-01,2014,H,MA,1,0,party,D,contested,2,0,2,0,1,M,Richard E. Neal,M,99.06946895555913,0.0,,99.06946895555913,0,FEC
-2014-H-MA-02,2014,H,MA,2,0,party,D,contested,2,0,2,0,1,M,James P. McGovern,M,99.28251121076234,0.0,,99.28251121076234,0,FEC
-2014-H-MA-03,2014,H,MA,3,0,party,D,contested,2,1,1,0,1,F,Nicola S. Tsongas,F,98.98366789705213,1.0,98.98366789705213,1.016332102947869,1,FEC
+2014-H-MA-01,2014,H,MA,1,0,party,D,uncontested,1,0,1,0,1,M,Richard E. Neal,M,99.06946895555913,0.0,,99.06946895555913,0,FEC
+2014-H-MA-02,2014,H,MA,2,0,party,D,uncontested,1,0,1,0,1,M,James P. McGovern,M,99.28251121076234,0.0,,99.28251121076234,0,FEC
+2014-H-MA-03,2014,H,MA,3,0,party,D,uncontested,1,1,0,0,1,F,Nicola S. Tsongas,F,98.98366789705213,1.0,98.98366789705213,,0,FEC
 2014-H-MA-03,2014,H,MA,3,0,party,R,uncontested,1,1,0,0,0,,Roseann L. Ehrhard Wofford,F,99.33676654182271,1.0,99.33676654182271,,0,FEC
-2014-H-MA-04,2014,H,MA,4,0,party,D,contested,2,0,2,0,1,M,Joseph P. Kennedy III,M,99.20601383359651,0.0,,99.20601383359651,0,FEC
-2014-H-MA-05,2014,H,MA,5,0,party,D,contested,3,1,2,0,1,F,Katherine M. Clark,F,81.18876737297789,1.0,81.18876737297789,18.611870585554797,1,FEC
-2014-H-MA-06,2014,H,MA,6,0,party,D,contested,6,1,5,0,1,M,Seth W. Moulton,M,50.772519677388004,0.0,5.959437511278926,50.772519677388004,1,FEC
+2014-H-MA-04,2014,H,MA,4,0,party,D,uncontested,1,0,1,0,1,M,Joseph P. Kennedy III,M,99.20601383359651,0.0,,99.20601383359651,0,FEC
+2014-H-MA-05,2014,H,MA,5,0,party,D,contested,2,1,1,0,1,F,Katherine M. Clark,F,81.18876737297789,1.0,81.18876737297789,18.611870585554797,1,FEC
+2014-H-MA-06,2014,H,MA,6,0,party,D,contested,5,1,4,0,1,M,Seth W. Moulton,M,50.772519677388004,0.0,5.959437511278926,50.772519677388004,1,FEC
 2014-H-MA-06,2014,H,MA,6,0,party,R,uncontested,1,0,1,0,0,,Richard R. Tisei,M,99.22155688622755,0.0,,99.22155688622755,0,FEC
-2014-H-MA-07,2014,H,MA,7,0,party,D,contested,2,0,2,0,1,M,Michael E. Capuano,M,98.73991715718334,0.0,,98.73991715718334,0,FEC
-2014-H-MA-08,2014,H,MA,8,0,party,D,contested,2,0,2,0,1,M,Stephen F. Lynch,M,99.03249573445014,0.0,,99.03249573445014,0,FEC
-2014-H-MA-09,2014,H,MA,9,0,party,D,contested,2,0,2,0,1,M,William Richard Keating,M,99.19881098906203,0.0,,99.19881098906203,0,FEC
+2014-H-MA-07,2014,H,MA,7,0,party,D,uncontested,1,0,1,0,1,M,Michael E. Capuano,M,98.73991715718334,0.0,,98.73991715718334,0,FEC
+2014-H-MA-08,2014,H,MA,8,0,party,D,uncontested,1,0,1,0,1,M,Stephen F. Lynch,M,99.03249573445014,0.0,,99.03249573445014,0,FEC
+2014-H-MA-09,2014,H,MA,9,0,party,D,uncontested,1,0,1,0,1,M,William Richard Keating,M,99.19881098906203,0.0,,99.19881098906203,0,FEC
 2014-H-MA-09,2014,H,MA,9,0,party,R,contested,4,0,4,0,0,,John C. Chapman,M,32.34826711749788,0.0,,32.34826711749788,0,FEC
 2014-H-MD-01,2014,H,MD,1,0,party,D,contested,2,0,2,0,0,,Bill Tilghman,M,57.12280098561687,0.0,,57.12280098561687,0,FEC
 2014-H-MD-01,2014,H,MD,1,0,party,R,contested,2,0,2,0,1,M,Andy Harris,M,77.88491179996575,0.0,,77.88491179996575,0,FEC
@@ -11461,10 +11461,10 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2014-S-KY-00,2014,S,KY,0,0,party,R,contested,5,1,4,0,1,M,Mitch McConnell,M,61.44057809383102,0.0,,61.44057809383102,1,FEC
 2014-S-LA-00,2014,S,LA,0,0,jungle,D,jungle,4,2,2,0,1,F,,,,,,,1,
 2014-S-LA-00,2014,S,LA,0,0,jungle,R,jungle,3,0,3,0,0,,,,,,,,0,
-2014-S-MA-00,2014,S,MA,0,0,party,D,contested,2,0,2,0,1,M,Edward J. Markey,M,98.29367958008788,0.0,,98.29367958008788,0,FEC
+2014-S-MA-00,2014,S,MA,0,0,party,D,uncontested,1,0,1,0,1,M,Edward J. Markey,M,98.29367958008788,0.0,,98.29367958008788,0,FEC
 2014-S-MA-00,2014,S,MA,0,0,party,R,uncontested,1,0,1,0,0,,Brian J. Herr,M,99.26156764446853,0.0,,99.26156764446853,0,FEC
 2014-S-ME-00,2014,S,ME,0,0,party,D,uncontested,1,1,0,0,0,,Shenna Bellows,F,100.0,1.0,100.0,,0,FEC
-2014-S-ME-00,2014,S,ME,0,0,party,R,uncontested,2,1,1,0,1,F,Susan M. Collins,F,98.86176454257742,1.0,98.86176454257742,,1,FEC
+2014-S-ME-00,2014,S,ME,0,0,party,R,uncontested,1,1,0,0,1,F,Susan M. Collins,F,98.86176454257742,1.0,98.86176454257742,,0,FEC
 2014-S-MI-00,2014,S,MI,0,0,party,D,uncontested,1,0,1,0,0,,Gary Peters,M,100.0,0.0,,100.0,0,FEC
 2014-S-MI-00,2014,S,MI,0,0,party,R,uncontested,1,1,0,0,0,,Terri Lynn Land,F,100.0,1.0,100.0,,0,FEC
 2014-S-MN-00,2014,S,MN,0,0,party,D,contested,2,1,1,0,1,M,Al Franken,M,94.50366439613751,0.0,5.4963356038624855,94.50366439613751,1,FEC
@@ -11839,18 +11839,18 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2016-H-LA-05,2016,H,LA,5,0,jungle,R,jungle,2,0,2,0,1,M,,,,,,,0,
 2016-H-LA-06,2016,H,LA,6,0,jungle,D,jungle,2,0,2,0,0,,,,,,,,0,
 2016-H-LA-06,2016,H,LA,6,0,jungle,R,jungle,2,0,2,0,1,M,,,,,,,0,
-2016-H-MA-01,2016,H,MA,1,0,party,D,contested,2,0,2,0,1,M,Richard E. Neal,M,98.45049711388627,0.0,,98.45049711388627,0,FEC
-2016-H-MA-02,2016,H,MA,2,0,party,D,contested,2,0,2,0,1,M,James P. McGovern,M,99.2360088365243,0.0,,99.2360088365243,0,FEC
-2016-H-MA-03,2016,H,MA,3,0,party,D,contested,2,1,1,0,1,F,Nicola S. Tsongas,F,98.63623582341363,1.0,98.63623582341363,1.3637641765863717,1,FEC
+2016-H-MA-01,2016,H,MA,1,0,party,D,uncontested,1,0,1,0,1,M,Richard E. Neal,M,98.45049711388627,0.0,,98.45049711388627,0,FEC
+2016-H-MA-02,2016,H,MA,2,0,party,D,uncontested,1,0,1,0,1,M,James P. McGovern,M,99.2360088365243,0.0,,99.2360088365243,0,FEC
+2016-H-MA-03,2016,H,MA,3,0,party,D,uncontested,1,1,0,0,1,F,Nicola S. Tsongas,F,98.63623582341363,1.0,98.63623582341363,,0,FEC
 2016-H-MA-03,2016,H,MA,3,0,party,R,uncontested,1,1,0,0,0,,Ann Wofford,F,99.07343857240906,1.0,99.07343857240906,,0,FEC
-2016-H-MA-04,2016,H,MA,4,0,party,D,contested,2,0,2,0,1,M,Joseph P. Kennedy III,M,98.65546218487395,0.0,,98.65546218487395,0,FEC
+2016-H-MA-04,2016,H,MA,4,0,party,D,uncontested,1,0,1,0,1,M,Joseph P. Kennedy III,M,98.65546218487395,0.0,,98.65546218487395,0,FEC
 2016-H-MA-04,2016,H,MA,4,0,party,R,uncontested,1,0,1,0,0,,David A. Rosa,M,98.01641586867305,0.0,,98.01641586867305,0,FEC
-2016-H-MA-05,2016,H,MA,5,0,party,D,contested,2,1,1,0,1,F,Katherine M. Clark,F,98.50922315782576,1.0,98.50922315782576,1.4907768421742407,1,FEC
-2016-H-MA-06,2016,H,MA,6,0,party,D,contested,2,0,2,0,1,M,Seth Moulton,M,99.06226951849119,0.0,,99.06226951849119,0,FEC
-2016-H-MA-07,2016,H,MA,7,0,party,D,contested,2,0,2,0,1,M,Michael E. Capuano,M,98.25713762332191,0.0,,98.25713762332191,0,FEC
-2016-H-MA-08,2016,H,MA,8,0,party,D,contested,2,0,2,0,1,M,Stephen F. Lynch,M,97.37460815047022,0.0,,97.37460815047022,0,FEC
+2016-H-MA-05,2016,H,MA,5,0,party,D,uncontested,1,1,0,0,1,F,Katherine M. Clark,F,98.50922315782576,1.0,98.50922315782576,,0,FEC
+2016-H-MA-06,2016,H,MA,6,0,party,D,uncontested,1,0,1,0,1,M,Seth Moulton,M,99.06226951849119,0.0,,99.06226951849119,0,FEC
+2016-H-MA-07,2016,H,MA,7,0,party,D,uncontested,1,0,1,0,1,M,Michael E. Capuano,M,98.25713762332191,0.0,,98.25713762332191,0,FEC
+2016-H-MA-08,2016,H,MA,8,0,party,D,uncontested,1,0,1,0,1,M,Stephen F. Lynch,M,97.37460815047022,0.0,,97.37460815047022,0,FEC
 2016-H-MA-08,2016,H,MA,8,0,party,R,uncontested,1,0,1,0,0,,William Burke,M,95.26598340653977,0.0,,95.26598340653977,0,FEC
-2016-H-MA-09,2016,H,MA,9,0,party,D,contested,2,0,2,0,1,M,William Richard Keating,M,99.31285755377289,0.0,,99.31285755377289,0,FEC
+2016-H-MA-09,2016,H,MA,9,0,party,D,uncontested,1,0,1,0,1,M,William Richard Keating,M,99.31285755377289,0.0,,99.31285755377289,0,FEC
 2016-H-MA-09,2016,H,MA,9,0,party,R,contested,2,0,2,0,0,,Mark C. Alliegro,M,61.858688101617545,0.0,,61.858688101617545,0,FEC
 2016-H-MD-01,2016,H,MD,1,0,party,D,contested,2,0,2,0,0,,Joe Werner,M,51.01413961150387,0.0,,51.01413961150387,0,FEC
 2016-H-MD-01,2016,H,MD,1,0,party,R,contested,4,0,4,0,1,M,Andy Harris,M,78.38394793926248,0.0,,78.38394793926248,0,FEC
@@ -12733,19 +12733,19 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2018-H-LA-05,2018,H,LA,5,0,jungle,R,jungle,1,0,1,0,1,M,,,,,,,0,
 2018-H-LA-06,2018,H,LA,6,0,jungle,D,jungle,2,1,1,0,0,,,,,,,,1,
 2018-H-LA-06,2018,H,LA,6,0,jungle,R,jungle,1,0,1,0,1,M,,,,,,,0,
-2018-H-MA-01,2018,H,MA,1,0,party,D,contested,3,1,2,0,1,M,Richard E. Neal,M,70.63706399067573,0.0,29.230747363333997,70.63706399067573,1,FEC
-2018-H-MA-02,2018,H,MA,2,0,party,D,contested,2,0,2,0,1,M,James P. McGovern,M,99.17489317813467,0.0,,99.17489317813467,0,FEC
+2018-H-MA-01,2018,H,MA,1,0,party,D,contested,2,1,1,0,1,M,Richard E. Neal,M,70.63706399067573,0.0,29.230747363333997,70.63706399067573,1,FEC
+2018-H-MA-02,2018,H,MA,2,0,party,D,uncontested,1,0,1,0,1,M,James P. McGovern,M,99.17489317813467,0.0,,99.17489317813467,0,FEC
 2018-H-MA-02,2018,H,MA,2,0,party,R,contested,2,1,1,0,0,,Tracy Lyn Lovvorn,F,60.58234549430315,1.0,60.58234549430315,39.01484635746346,1,FEC
-2018-H-MA-03,2018,H,MA,3,0,party,D,contested,11,5,6,0,0,,Lori Loureiro Trahan,F,21.688125226161155,1.0,21.688125226161155,21.518869135860115,1,FEC
+2018-H-MA-03,2018,H,MA,3,0,party,D,contested,10,5,5,0,0,,Lori Loureiro Trahan,F,21.688125226161155,1.0,21.688125226161155,21.518869135860115,1,FEC
 2018-H-MA-03,2018,H,MA,3,0,party,R,uncontested,1,0,1,0,0,,Rick Green,M,98.87746710526316,0.0,,98.87746710526316,0,FEC
-2018-H-MA-04,2018,H,MA,4,0,party,D,contested,3,0,3,0,1,M,Joseph P. Kennedy III,M,93.36661911554923,0.0,,93.36661911554923,0,FEC
-2018-H-MA-05,2018,H,MA,5,0,party,D,contested,2,1,1,0,1,F,Katherine M. Clark,F,99.27092594944747,1.0,99.27092594944747,0.7290740505525213,1,FEC
+2018-H-MA-04,2018,H,MA,4,0,party,D,contested,2,0,2,0,1,M,Joseph P. Kennedy III,M,93.36661911554923,0.0,,93.36661911554923,0,FEC
+2018-H-MA-05,2018,H,MA,5,0,party,D,uncontested,1,1,0,0,1,F,Katherine M. Clark,F,99.27092594944747,1.0,99.27092594944747,,0,FEC
 2018-H-MA-05,2018,H,MA,5,0,party,R,contested,2,0,2,0,0,,John Hugo,M,63.17051084003622,0.0,,63.17051084003622,0,FEC
-2018-H-MA-06,2018,H,MA,6,0,party,D,contested,2,0,2,0,1,M,Seth Moulton,M,98.98555077251643,0.0,,98.98555077251643,0,FEC
+2018-H-MA-06,2018,H,MA,6,0,party,D,uncontested,1,0,1,0,1,M,Seth Moulton,M,98.98555077251643,0.0,,98.98555077251643,0,FEC
 2018-H-MA-06,2018,H,MA,6,0,party,R,uncontested,1,0,1,0,0,,Joseph S. Schneider,M,98.94278375460671,0.0,,98.94278375460671,0,FEC
-2018-H-MA-07,2018,H,MA,7,0,party,D,contested,3,1,2,0,1,M,Ayanna S. Pressley,F,58.49699945444626,1.0,58.49699945444626,41.33543761203335,1,FEC
-2018-H-MA-08,2018,H,MA,8,0,party,D,contested,4,1,3,0,1,M,Stephen F. Lynch,M,70.87994792726089,0.0,22.8875961108173,70.87994792726089,1,FEC
-2018-H-MA-09,2018,H,MA,9,0,party,D,contested,3,0,3,0,1,M,Bill Keating,M,85.2712517475364,0.0,,85.2712517475364,0,FEC
+2018-H-MA-07,2018,H,MA,7,0,party,D,contested,2,1,1,0,1,M,Ayanna S. Pressley,F,58.49699945444626,1.0,58.49699945444626,41.33543761203335,1,FEC
+2018-H-MA-08,2018,H,MA,8,0,party,D,contested,3,1,2,0,1,M,Stephen F. Lynch,M,70.87994792726089,0.0,22.8875961108173,70.87994792726089,1,FEC
+2018-H-MA-09,2018,H,MA,9,0,party,D,contested,2,0,2,0,1,M,Bill Keating,M,85.2712517475364,0.0,,85.2712517475364,0,FEC
 2018-H-MA-09,2018,H,MA,9,0,party,R,uncontested,1,0,1,0,0,,Peter D. Tedeschi,M,99.62271478902544,0.0,,99.62271478902544,0,FEC
 2018-H-MD-01,2018,H,MD,1,0,party,D,contested,6,1,5,0,0,,Jesse Colvin,M,37.84517759673039,0.0,28.07130757441316,37.84517759673039,1,FEC
 2018-H-MD-01,2018,H,MD,1,0,party,R,contested,3,0,3,0,1,M,Andy Harris,M,85.79742663815166,0.0,,85.79742663815166,0,FEC
@@ -13239,7 +13239,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2018-S-HI-00,2018,S,HI,0,0,party,R,contested,8,1,7,0,0,,Ron Curtis,M,23.726162097735397,0.0,19.264004767580452,23.726162097735397,1,FEC
 2018-S-IN-00,2018,S,IN,0,0,party,D,uncontested,1,0,1,0,1,M,Joe Donnelly,M,100.0,0.0,,100.0,0,FEC
 2018-S-IN-00,2018,S,IN,0,0,party,R,contested,3,0,3,0,0,,Mike Braun,M,41.168738898756665,0.0,,41.168738898756665,0,FEC
-2018-S-MA-00,2018,S,MA,0,0,party,D,contested,2,1,1,0,1,F,Elizabeth A. Warren,F,98.08131900603094,1.0,98.08131900603094,1.9186809939690532,1,FEC
+2018-S-MA-00,2018,S,MA,0,0,party,D,uncontested,1,1,0,0,1,F,Elizabeth A. Warren,F,98.08131900603094,1.0,98.08131900603094,,0,FEC
 2018-S-MA-00,2018,S,MA,0,0,party,R,contested,3,1,2,0,0,,Geoff Diehl,M,55.15296550139755,0.0,17.878393383619866,55.15296550139755,1,FEC
 2018-S-MD-00,2018,S,MD,0,0,party,D,contested,8,4,4,0,1,M,Ben Cardin,M,80.28374351765284,0.0,5.8199874893222034,80.28374351765284,1,FEC
 2018-S-MD-00,2018,S,MD,0,0,party,R,contested,11,1,10,0,0,,Tony Cambell,M,29.222472880595063,0.0,17.47688670936067,29.222472880595063,1,FEC
@@ -13645,20 +13645,20 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2020-H-LA-05,2020,H,LA,5,0,jungle,R,jungle,5,0,5,0,0,,,,,,,,0,
 2020-H-LA-06,2020,H,LA,6,0,jungle,D,jungle,1,0,1,0,0,,,,,,,,0,
 2020-H-LA-06,2020,H,LA,6,0,jungle,R,jungle,1,0,1,0,1,M,,,,,,,0,
-2020-H-MA-01,2020,H,MA,1,0,party,D,contested,3,0,3,0,1,M,Richard E. Neal,M,58.644424762715055,0.0,,58.644424762715055,0,FEC
-2020-H-MA-02,2020,H,MA,2,0,party,D,contested,2,0,2,0,1,M,James P. McGovern,M,99.43922636126574,0.0,,99.43922636126574,0,FEC
+2020-H-MA-01,2020,H,MA,1,0,party,D,contested,2,0,2,0,1,M,Richard E. Neal,M,58.644424762715055,0.0,,58.644424762715055,0,FEC
+2020-H-MA-02,2020,H,MA,2,0,party,D,uncontested,1,0,1,0,1,M,James P. McGovern,M,99.43922636126574,0.0,,99.43922636126574,0,FEC
 2020-H-MA-02,2020,H,MA,2,0,party,R,uncontested,1,1,0,0,0,,Tracy Lyn Lovvorn,F,99.09727684758587,1.0,99.09727684758587,,0,FEC
-2020-H-MA-03,2020,H,MA,3,0,party,D,contested,2,1,1,0,1,F,Lori Loureiro Trahan,F,99.2415231594008,1.0,99.2415231594008,0.7584768405991967,1,FEC
-2020-H-MA-04,2020,H,MA,4,0,party,D,contested,10,4,6,0,0,,Jake Auchincloss,M,22.403350270530545,0.0,21.04436194072403,22.403350270530545,1,FEC
+2020-H-MA-03,2020,H,MA,3,0,party,D,uncontested,1,1,0,0,1,F,Lori Loureiro Trahan,F,99.2415231594008,1.0,99.2415231594008,,0,FEC
+2020-H-MA-04,2020,H,MA,4,0,party,D,contested,9,4,5,0,0,,Jake Auchincloss,M,22.403350270530545,0.0,21.04436194072403,22.403350270530545,1,FEC
 2020-H-MA-04,2020,H,MA,4,0,party,R,contested,2,1,1,0,0,,Julie A. Hall,F,62.8206789323659,1.0,62.8206789323659,36.589790101062455,1,FEC
-2020-H-MA-05,2020,H,MA,5,0,party,D,contested,2,1,1,0,1,F,Katherine M. Clark,F,99.42702161191404,1.0,99.42702161191404,0.572978388085959,1,FEC
+2020-H-MA-05,2020,H,MA,5,0,party,D,uncontested,1,1,0,0,1,F,Katherine M. Clark,F,99.42702161191404,1.0,99.42702161191404,,0,FEC
 2020-H-MA-05,2020,H,MA,5,0,party,R,uncontested,1,1,0,0,0,,Caroline Colarusso,F,98.24579722251227,1.0,98.24579722251227,,0,FEC
-2020-H-MA-06,2020,H,MA,6,0,party,D,contested,4,1,3,0,1,M,Seth Moulton,M,77.99907595869286,0.0,12.169873755978172,77.99907595869286,1,FEC
+2020-H-MA-06,2020,H,MA,6,0,party,D,contested,3,1,2,0,1,M,Seth Moulton,M,77.99907595869286,0.0,12.169873755978172,77.99907595869286,1,FEC
 2020-H-MA-06,2020,H,MA,6,0,party,R,uncontested,1,0,1,0,0,,John Paul Moran,M,98.86153192264489,0.0,,98.86153192264489,0,FEC
-2020-H-MA-07,2020,H,MA,7,0,party,D,contested,2,1,1,0,1,F,Ayanna S. Pressley,F,98.62652425270844,1.0,98.62652425270844,1.3734757472915669,1,FEC
+2020-H-MA-07,2020,H,MA,7,0,party,D,uncontested,1,1,0,0,1,F,Ayanna S. Pressley,F,98.62652425270844,1.0,98.62652425270844,,0,FEC
 2020-H-MA-07,2020,H,MA,7,0,party,R,contested,2,1,0,1,0,,Rayla Danella Campbell,F,39.59156785243742,1.0,39.59156785243742,,0,FEC
-2020-H-MA-08,2020,H,MA,8,0,party,D,contested,3,0,3,0,1,M,Stephen F. Lynch,M,66.40076674425389,0.0,,66.40076674425389,0,FEC
-2020-H-MA-09,2020,H,MA,9,0,party,D,contested,2,0,2,0,1,M,Bill Keating,M,99.40566164657841,0.0,,99.40566164657841,0,FEC
+2020-H-MA-08,2020,H,MA,8,0,party,D,contested,2,0,2,0,1,M,Stephen F. Lynch,M,66.40076674425389,0.0,,66.40076674425389,0,FEC
+2020-H-MA-09,2020,H,MA,9,0,party,D,uncontested,1,0,1,0,1,M,Bill Keating,M,99.40566164657841,0.0,,99.40566164657841,0,FEC
 2020-H-MA-09,2020,H,MA,9,0,party,R,uncontested,1,1,0,0,0,,Helen Brady,F,98.96766440900153,1.0,98.96766440900153,,0,FEC
 2020-H-MD-01,2020,H,MD,1,0,party,D,contested,3,3,0,0,0,,Mia Mason,F,42.81205355659657,1.0,42.81205355659657,,0,FEC
 2020-H-MD-01,2020,H,MD,1,0,party,R,contested,2,0,2,0,1,M,Andy Harris,M,81.61294694283198,0.0,,81.61294694283198,0,FEC
@@ -14171,7 +14171,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2020-S-KY-00,2020,S,KY,0,0,party,R,contested,7,0,7,0,1,M,Mitch McConnell,M,82.8041177323474,0.0,,82.8041177323474,0,FEC
 2020-S-LA-00,2020,S,LA,0,0,jungle,D,jungle,5,0,5,0,0,,,,,,,,0,
 2020-S-LA-00,2020,S,LA,0,0,jungle,R,jungle,2,0,2,0,1,M,,,,,,,0,
-2020-S-MA-00,2020,S,MA,0,0,party,D,contested,3,0,3,0,1,M,Edward J. Markey,M,55.35365222335692,0.0,,55.35365222335692,0,FEC
+2020-S-MA-00,2020,S,MA,0,0,party,D,contested,2,0,2,0,1,M,Edward J. Markey,M,55.35365222335692,0.0,,55.35365222335692,0,FEC
 2020-S-MA-00,2020,S,MA,0,0,party,R,contested,2,0,2,0,0,,Kevin J. O'Connor,M,59.70626880056623,0.0,,59.70626880056623,0,FEC
 2020-S-ME-00,2020,S,ME,0,0,party,D,contested,3,2,1,0,0,,Sara I. Gideon,F,71.46747315298038,1.0,71.46747315298038,5.587622402124403,1,FEC
 2020-S-ME-00,2020,S,ME,0,0,party,R,uncontested,1,1,0,0,1,F,Susan Margaret Collins,F,98.78685781476122,1.0,98.78685781476122,,0,FEC
@@ -14559,22 +14559,22 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2022-H-LA-05,2022,H,LA,5,0,jungle,D,jungle,2,0,2,0,0,,,,,,,,0,
 2022-H-LA-05,2022,H,LA,5,0,jungle,R,jungle,3,1,2,0,1,F,,,,,,,1,
 2022-H-LA-06,2022,H,LA,6,0,jungle,R,jungle,2,0,2,0,1,M,,,,,,,0,
-2022-H-MA-01,2022,H,MA,1,0,party,D,contested,2,0,2,0,1,M,Richard E. Neal,M,99.16452973777815,0.0,,99.16452973777815,0,FEC
+2022-H-MA-01,2022,H,MA,1,0,party,D,uncontested,1,0,1,0,1,M,Richard E. Neal,M,99.16452973777815,0.0,,99.16452973777815,0,FEC
 2022-H-MA-01,2022,H,MA,1,0,party,R,uncontested,1,0,1,0,0,,Dean James Martilli,M,99.1727078891258,0.0,,99.1727078891258,0,FEC
-2022-H-MA-02,2022,H,MA,2,0,party,D,contested,2,0,2,0,1,M,James P. McGovern,M,99.6916708300621,0.0,,99.6916708300621,0,FEC
+2022-H-MA-02,2022,H,MA,2,0,party,D,uncontested,1,0,1,0,1,M,James P. McGovern,M,99.6916708300621,0.0,,99.6916708300621,0,FEC
 2022-H-MA-02,2022,H,MA,2,0,party,R,uncontested,1,0,1,0,0,,Jeffrey A. Sossa-Paquette,M,99.38636861713785,0.0,,99.38636861713785,0,FEC
-2022-H-MA-03,2022,H,MA,3,0,party,D,contested,2,1,1,0,1,F,Lori Loureiro Trahan,F,99.56105656631458,1.0,99.56105656631458,0.4389434336854187,1,FEC
+2022-H-MA-03,2022,H,MA,3,0,party,D,uncontested,1,1,0,0,1,F,Lori Loureiro Trahan,F,99.56105656631458,1.0,99.56105656631458,,0,FEC
 2022-H-MA-03,2022,H,MA,3,0,party,R,uncontested,1,0,1,0,0,,Dean A. Tran,M,99.25825194708864,0.0,,99.25825194708864,0,FEC
-2022-H-MA-04,2022,H,MA,4,0,party,D,contested,2,0,2,0,1,M,Jake Auchincloss,M,99.29491783813893,0.0,,99.29491783813893,0,FEC
-2022-H-MA-05,2022,H,MA,5,0,party,D,contested,2,1,1,0,1,F,Katherine M. Clark,F,99.61373189001338,1.0,99.61373189001338,0.38626810998661565,1,FEC
+2022-H-MA-04,2022,H,MA,4,0,party,D,uncontested,1,0,1,0,1,M,Jake Auchincloss,M,99.29491783813893,0.0,,99.29491783813893,0,FEC
+2022-H-MA-05,2022,H,MA,5,0,party,D,uncontested,1,1,0,0,1,F,Katherine M. Clark,F,99.61373189001338,1.0,99.61373189001338,,0,FEC
 2022-H-MA-05,2022,H,MA,5,0,party,R,uncontested,1,1,0,0,0,,Caroline Colarusso,F,99.0149892933619,1.0,99.0149892933619,,0,FEC
-2022-H-MA-06,2022,H,MA,6,0,party,D,contested,2,0,2,0,1,M,Seth Moulton,M,99.30140304480616,0.0,,99.30140304480616,0,FEC
+2022-H-MA-06,2022,H,MA,6,0,party,D,uncontested,1,0,1,0,1,M,Seth Moulton,M,99.30140304480616,0.0,,99.30140304480616,0,FEC
 2022-H-MA-06,2022,H,MA,6,0,party,R,uncontested,1,0,1,0,0,,Bob May,M,99.1930874491477,0.0,,99.1930874491477,0,FEC
-2022-H-MA-07,2022,H,MA,7,0,party,D,contested,2,1,1,0,1,F,Ayanna S. Pressley,F,98.72646891043925,1.0,98.72646891043925,1.273531089560753,1,FEC
+2022-H-MA-07,2022,H,MA,7,0,party,D,uncontested,1,1,0,0,1,F,Ayanna S. Pressley,F,98.72646891043925,1.0,98.72646891043925,,0,FEC
 2022-H-MA-07,2022,H,MA,7,0,party,R,uncontested,1,0,1,0,0,,Donnie Dionicio Palmer Jr.,M,97.61056382309789,0.0,,97.61056382309789,0,FEC
-2022-H-MA-08,2022,H,MA,8,0,party,D,contested,2,0,2,0,1,M,Stephen F. Lynch,M,99.03255486699321,0.0,,99.03255486699321,0,FEC
+2022-H-MA-08,2022,H,MA,8,0,party,D,uncontested,1,0,1,0,1,M,Stephen F. Lynch,M,99.03255486699321,0.0,,99.03255486699321,0,FEC
 2022-H-MA-08,2022,H,MA,8,0,party,R,contested,2,0,2,0,0,,Robert G. Burke,M,72.97328157113496,0.0,,72.97328157113496,0,FEC
-2022-H-MA-09,2022,H,MA,9,0,party,D,contested,2,0,2,0,1,M,Bill Keating,M,99.72112820763718,0.0,,99.72112820763718,0,FEC
+2022-H-MA-09,2022,H,MA,9,0,party,D,uncontested,1,0,1,0,1,M,Bill Keating,M,99.72112820763718,0.0,,99.72112820763718,0,FEC
 2022-H-MA-09,2022,H,MA,9,0,party,R,contested,2,0,2,0,0,,Jesse G. Brown,M,51.33581759615991,0.0,,51.33581759615991,0,FEC
 2022-H-MD-01,2022,H,MD,1,0,party,D,contested,2,1,1,0,0,,Heather R. Mizeur,F,68.77886606147476,1.0,68.77886606147476,31.22113393852524,1,FEC
 2022-H-MD-01,2022,H,MD,1,0,party,R,uncontested,1,0,1,0,1,M,Andy Harris,M,100.0,0.0,,100.0,0,FEC
@@ -16006,7 +16006,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2024-S-NJ-00,2024,S,NJ,0,0,party,R,runoff,9,1,8,0,0,,Curtis Bashaw,M,56.7,0.0,38.38,45.57,1,Wikipedia
 2024-S-NM-00,2024,S,NM,0,0,party,D,uncontested,1,0,1,0,1,M,Martin Heinrich,M,100.0,0.0,,100.0,0,Wikipedia
 2024-S-NM-00,2024,S,NM,0,0,party,R,uncontested,1,1,0,0,0,,Nella Domenici,F,100.0,1.0,100.0,,0,Wikipedia
-2024-S-NV-00,2024,S,NV,0,0,party,D,contested,4,1,3,0,1,F,Jacky Rosen,F,91.51,1.0,91.51,3.75,1,Wikipedia
+2024-S-NV-00,2024,S,NV,0,0,party,D,contested,3,1,2,0,1,F,Jacky Rosen,F,91.51,1.0,91.51,3.75,1,Wikipedia
 2024-S-NV-00,2024,S,NV,0,0,party,R,contested,12,2,10,0,0,,Sam Brown,M,60.17,0.0,2.23,60.17,1,Wikipedia
 2024-S-NY-00,2024,S,NY,0,0,party,D,uncontested,1,1,0,0,1,F,Kirsten Gillibrand,F,,1.0,,,0,
 2024-S-NY-00,2024,S,NY,0,0,party,R,uncontested,1,0,1,0,0,,Mike Sapraicone,M,,0.0,,,0,
