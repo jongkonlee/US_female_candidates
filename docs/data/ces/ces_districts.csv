@@ -399,8 +399,8 @@
 2006-H-MI-05,2006.0,MI,5.0,party,M-M,Dale E. Kildee,M,Eric J. Klammer,M,D,M,1.0,D,,59.18,0.0,0.0,2.0,2.0,M,40,0,28.95,13.27,0.0,68.56,32.0
 2006-H-MI-06,2006.0,MI,6.0,party,M-M,Kim Clark,M,Fred Upton,M,R,M,1.0,R,,46.65,0.0,0.0,1.0,1.0,F,32,0,13.19,17.49,0.0,43.0,24.4
 2006-H-MI-06,2006.0,MI,6.0,party,M-M,Kim Clark,M,Fred Upton,M,R,M,1.0,R,,46.65,0.0,0.0,1.0,1.0,M,31,0,1.65,29.74,0.0,5.27,23.8
-2006-H-MI-07,2006.0,MI,7.0,party,F-M,Sharon Marie Renier,F,Tim Walberg,M,R,M,0.0,,,45.25,0.0,0.0,3.0,2.0,F,26,0,15.21,11.71,0.0,56.5,21.0
-2006-H-MI-07,2006.0,MI,7.0,party,F-M,Sharon Marie Renier,F,Tim Walberg,M,R,M,0.0,,,45.25,0.0,0.0,3.0,2.0,M,32,0,12.16,15.46,0.0,44.03,24.5
+2006-H-MI-07,2006.0,MI,7.0,party,F-M,Sharon Marie Renier,F,Tim Walberg,M,R,M,1.0,R,,45.25,0.0,0.0,3.0,2.0,F,26,0,15.21,11.71,0.0,56.5,21.0
+2006-H-MI-07,2006.0,MI,7.0,party,F-M,Sharon Marie Renier,F,Tim Walberg,M,R,M,1.0,R,,45.25,0.0,0.0,3.0,2.0,M,32,0,12.16,15.46,0.0,44.03,24.5
 2006-H-MI-08,2006.0,MI,8.0,party,M-M,Jim Marcinkowski,M,Mike Rogers,M,R,M,1.0,R,,45.74,1.0,1.0,3.0,3.0,F,44,0,26.16,13.93,0.0,65.25,35.1
 2006-H-MI-08,2006.0,MI,8.0,party,M-M,Jim Marcinkowski,M,Mike Rogers,M,R,M,1.0,R,,45.74,1.0,1.0,3.0,3.0,M,39,0,16.59,22.7,0.0,42.22,32.2
 2006-H-MI-09,2006.0,MI,9.0,party,F-M,Nancy Skinner,F,Joe Knollenberg,M,R,M,1.0,R,,49.15,0.0,0.0,0.0,0.0,F,33,0,20.26,7.33,0.0,73.43,28.2
@@ -1813,8 +1813,8 @@
 2010-H-FL-19,2010.0,FL,19.0,party,M-M,Ted Deutch,M,Joe Budd,M,D,M,1.0,D,13.29,65.0,0.0,0.0,1.0,1.0,M,51,0,23.73,16.52,0.0,58.96,22.7
 2010-H-FL-20,2010.0,FL,20.0,party,F-F,Debbie Wasserman Schultz,F,Karen Harrington,F,D,F,1.0,D,11.27,63.0,1.0,0.0,2.0,1.0,F,55,0,38.25,16.06,0.0,70.42,34.0
 2010-H-FL-20,2010.0,FL,20.0,party,F-F,Debbie Wasserman Schultz,F,Karen Harrington,F,D,F,1.0,D,11.27,63.0,1.0,0.0,2.0,1.0,M,69,0,33.22,19.27,0.0,63.29,27.9
-2010-H-FL-21,2010.0,FL,21.0,party,R only,,,Mario Diaz-Balart,M,R,M,0.0,,-4.96,49.0,0.0,0.0,0.0,0.0,F,25,0,0.0,15.87,0.0,0.0,15.6
-2010-H-FL-21,2010.0,FL,21.0,party,R only,,,Mario Diaz-Balart,M,R,M,0.0,,-4.96,49.0,0.0,0.0,0.0,0.0,M,23,0,0.0,17.48,0.0,0.0,13.7
+2010-H-FL-21,2010.0,FL,21.0,party,R only,,,Mario Diaz-Balart,M,R,M,1.0,R,-4.96,49.0,0.0,0.0,0.0,0.0,F,25,0,0.0,15.87,0.0,0.0,15.6
+2010-H-FL-21,2010.0,FL,21.0,party,R only,,,Mario Diaz-Balart,M,R,M,1.0,R,-4.96,49.0,0.0,0.0,0.0,0.0,M,23,0,0.0,17.48,0.0,0.0,13.7
 2010-H-FL-22,2010.0,FL,22.0,party,M-M,Ron Klein,M,Allen West,M,R,M,1.0,D,-0.46,52.0,0.0,0.0,2.0,2.0,F,42,0,17.5,15.01,0.0,53.83,27.8
 2010-H-FL-22,2010.0,FL,22.0,party,M-M,Ron Klein,M,Allen West,M,R,M,1.0,D,-0.46,52.0,0.0,0.0,2.0,2.0,M,57,0,19.71,21.96,0.0,47.3,22.7
 2010-H-FL-23,2010.0,FL,23.0,party,M-M,Alcee L. Hastings,M,Bernard Sansaricq,M,D,M,1.0,D,28.79,83.0,0.0,0.0,0.0,0.0,F,22,0,19.78,2.55,0.0,88.6,10.7
@@ -5731,8 +5731,8 @@
 2018-H-OR-05,2018.0,OR,5.0,party,M-M,Kurt Schrader,M,Mark Callahan,M,D,M,1.0,D,0.83,52.27000045776367,1.0,1.0,4.0,4.0,M,34,0,16.89,19.77,0.0,46.07,18.7
 2018-H-PA-01,2018.0,PA,1.0,party,M-M,Scott Wallace,M,Brian Fitzpatrick,M,R,M,1.0,R,-0.35,51.040000915527344,0.0,0.0,3.0,3.0,F,56,0,22.55,21.03,0.0,51.74,43.3
 2018-H-PA-01,2018.0,PA,1.0,party,M-M,Scott Wallace,M,Brian Fitzpatrick,M,R,M,1.0,R,-0.35,51.040000915527344,0.0,0.0,3.0,3.0,M,49,0,12.67,31.97,0.0,28.39,33.0
-2018-H-PA-02,2018.0,PA,2.0,party,M-M,Brendan F. Boyle,M,David Torres,M,D,M,0.0,,24.1,74.54000091552734,0.0,0.0,0.0,0.0,F,54,0,46.86,7.58,0.0,86.08,20.0
-2018-H-PA-02,2018.0,PA,2.0,party,M-M,Brendan F. Boyle,M,David Torres,M,D,M,0.0,,24.1,74.54000091552734,0.0,0.0,0.0,0.0,M,29,0,23.1,7.97,0.0,74.35,19.2
+2018-H-PA-02,2018.0,PA,2.0,party,M-M,Brendan F. Boyle,M,David Torres,M,D,M,1.0,D,24.1,74.54000091552734,0.0,0.0,0.0,0.0,F,54,0,46.86,7.58,0.0,86.08,20.0
+2018-H-PA-02,2018.0,PA,2.0,party,M-M,Brendan F. Boyle,M,David Torres,M,D,M,1.0,D,24.1,74.54000091552734,0.0,0.0,0.0,0.0,M,29,0,23.1,7.97,0.0,74.35,19.2
 2018-H-PA-03,2018.0,PA,3.0,party,M-M,Dwight Evans,M,Bryan E. Leib,M,D,M,1.0,D,41.39,92.8499984741211,0.0,0.0,1.0,1.0,F,65,0,53.58,0.28,0.0,99.48,39.6
 2018-H-PA-03,2018.0,PA,3.0,party,M-M,Dwight Evans,M,Bryan E. Leib,M,D,M,1.0,D,41.39,92.8499984741211,0.0,0.0,1.0,1.0,M,38,0,44.49,4.75,0.0,90.35,16.8
 2018-H-PA-04,2018.0,PA,4.0,party,F-M,Madeleine Dean,F,Dan David,M,D,F,0.0,,7.89,60.060001373291016,1.0,1.0,3.0,3.0,F,76,0,31.21,24.13,0.0,56.4,61.1
@@ -7383,8 +7383,8 @@
 2022-H-NY-08,2022.0,NY,8.0,party,M-M,Hakeem S. Jeffries,M,Yuri Dashevsky,M,D,M,1.0,D,24.51,,0.0,0.0,0.0,0.0,M,26,0,34.43,5.32,0.0,86.63,7.3
 2022-H-NY-09,2022.0,NY,9.0,party,D only,Yvette D. Clarke,F,,,D,F,1.0,D,23.68,,1.0,0.0,1.0,0.0,F,33,1,29.74,0.0,0.36,100.0,18.4
 2022-H-NY-09,2022.0,NY,9.0,party,D only,Yvette D. Clarke,F,,,D,F,1.0,D,23.68,,1.0,0.0,1.0,0.0,M,19,6,31.22,0.0,1.32,100.0,3.6
-2022-H-NY-10,2022.0,NY,10.0,party,M-F,Daniel Goldman,M,Benine A. Hamdan,F,D,M,0.0,,33.71,,0.0,0.0,1.0,1.0,F,43,0,42.69,4.85,0.0,89.8,23.0
-2022-H-NY-10,2022.0,NY,10.0,party,M-F,Daniel Goldman,M,Benine A. Hamdan,F,D,M,0.0,,33.71,,0.0,0.0,1.0,1.0,M,64,0,38.76,15.94,0.0,70.86,47.3
+2022-H-NY-10,2022.0,NY,10.0,party,M-F,Daniel Goldman,M,Benine A. Hamdan,F,D,M,1.0,D,33.71,,0.0,0.0,1.0,1.0,F,43,0,42.69,4.85,0.0,89.8,23.0
+2022-H-NY-10,2022.0,NY,10.0,party,M-F,Daniel Goldman,M,Benine A. Hamdan,F,D,M,1.0,D,33.71,,0.0,0.0,1.0,1.0,M,64,0,38.76,15.94,0.0,70.86,47.3
 2022-H-NY-11,2022.0,NY,11.0,party,M-F,Max N. Rose,M,Nicole Malliotakis,F,R,F,1.0,R,-6.13,,2.0,1.0,4.0,3.0,F,41,0,24.82,9.71,0.0,71.89,32.9
 2022-H-NY-11,2022.0,NY,11.0,party,M-F,Max N. Rose,M,Nicole Malliotakis,F,R,F,1.0,R,-6.13,,2.0,1.0,4.0,3.0,M,35,0,10.54,18.84,0.0,35.88,22.5
 2022-H-NY-12,2022.0,NY,12.0,party,M-M,Jerrold L. Nadler,M,Michael K. Zumbluskas,M,D,M,1.0,D,33.78,,1.0,1.0,3.0,3.0,F,80,1,98.12,10.5,0.11,90.33,24.4
@@ -7843,8 +7843,8 @@
 2024-H-CO-02,2024.0,CO,2.0,party,M-M,Joe Neguse,M,Marshall Dawson,M,D,M,1.0,D,20.45,,0.0,0.0,0.0,0.0,M,31,1,17.21,10.07,0.87,63.08,22.2
 2024-H-CO-03,2024.0,CO,3.0,party,M-M,Adam Frisch,M,Jeff Hurd,M,R,M,0.0,,-4.8,,1.0,1.0,4.0,4.0,F,38,0,14.12,26.66,0.0,34.63,23.7
 2024-H-CO-03,2024.0,CO,3.0,party,M-M,Adam Frisch,M,Jeff Hurd,M,R,M,0.0,,-4.8,,1.0,1.0,4.0,4.0,M,42,1,11.87,37.34,0.33,24.13,10.9
-2024-H-CO-04,2024.0,CO,4.0,party,F-F,Trisha Calvarese,F,Lauren Boebert,F,R,F,0.0,,-9.4,,1.0,0.0,2.0,1.0,F,56,2,29.65,42.1,0.8,41.33,34.5
-2024-H-CO-04,2024.0,CO,4.0,party,F-F,Trisha Calvarese,F,Lauren Boebert,F,R,F,0.0,,-9.4,,1.0,0.0,2.0,1.0,M,45,2,30.92,34.05,2.44,47.59,21.7
+2024-H-CO-04,2024.0,CO,4.0,party,F-F,Trisha Calvarese,F,Lauren Boebert,F,R,F,1.0,R,-9.4,,1.0,0.0,2.0,1.0,F,56,2,29.65,42.1,0.8,41.33,34.5
+2024-H-CO-04,2024.0,CO,4.0,party,F-F,Trisha Calvarese,F,Lauren Boebert,F,R,F,1.0,R,-9.4,,1.0,0.0,2.0,1.0,M,45,2,30.92,34.05,2.44,47.59,21.7
 2024-H-CO-05,2024.0,CO,5.0,party,F-M,River Gassen,F,Jeff Crank,M,R,M,0.0,,-4.82,,0.0,0.0,3.0,3.0,F,38,3,20.64,20.65,2.02,49.98,22.4
 2024-H-CO-05,2024.0,CO,5.0,party,F-M,River Gassen,F,Jeff Crank,M,R,M,0.0,,-4.82,,0.0,0.0,3.0,3.0,M,50,2,23.48,32.83,2.17,41.7,27.5
 2024-H-CO-06,2024.0,CO,6.0,party,M-M,Jason Crow,M,John Fabbricatore,M,D,M,1.0,D,10.68,,0.0,0.0,1.0,1.0,F,47,2,31.74,13.84,4.42,69.63,25.1
@@ -7903,8 +7903,8 @@
 2024-H-FL-18,2024.0,FL,18.0,party,F-M,Andrea Doria Kale,F,Scott Franklin,M,R,M,1.0,R,-13.99,,0.0,0.0,0.0,0.0,M,54,0,22.27,27.63,0.0,44.63,22.7
 2024-H-FL-19,2024.0,FL,19.0,party,F-M,Kari Lerner,F,Byron Donalds,M,R,M,1.0,R,-13.66,,0.0,0.0,2.0,2.0,F,58,0,14.38,50.15,0.0,22.29,15.0
 2024-H-FL-19,2024.0,FL,19.0,party,F-M,Kari Lerner,F,Byron Donalds,M,R,M,1.0,R,-13.66,,0.0,0.0,2.0,2.0,M,58,0,7.97,30.65,0.0,20.64,27.9
-2024-H-FL-20,2024.0,FL,20.0,party,D only,Sheila Cherfilus-McCormick,F,,,D,F,0.0,,21.57,,1.0,0.0,1.0,0.0,F,40,0,37.5,0.0,0.0,100.0,14.9
-2024-H-FL-20,2024.0,FL,20.0,party,D only,Sheila Cherfilus-McCormick,F,,,D,F,0.0,,21.57,,1.0,0.0,1.0,0.0,M,31,0,32.36,0.0,0.0,100.0,10.6
+2024-H-FL-20,2024.0,FL,20.0,party,D only,Sheila Cherfilus-McCormick,F,,,D,F,1.0,D,21.57,,1.0,0.0,1.0,0.0,F,40,0,37.5,0.0,0.0,100.0,14.9
+2024-H-FL-20,2024.0,FL,20.0,party,D only,Sheila Cherfilus-McCormick,F,,,D,F,1.0,D,21.57,,1.0,0.0,1.0,0.0,M,31,0,32.36,0.0,0.0,100.0,10.6
 2024-H-FL-21,2024.0,FL,21.0,party,M-M,Thomas Witkop,M,Brian Mast,M,R,M,1.0,R,-7.45,,0.0,0.0,4.0,4.0,F,77,0,25.46,38.35,0.0,39.9,35.2
 2024-H-FL-21,2024.0,FL,21.0,party,M-M,Thomas Witkop,M,Brian Mast,M,R,M,1.0,R,-7.45,,0.0,0.0,4.0,4.0,M,46,0,10.44,27.71,0.0,27.37,20.3
 2024-H-FL-22,2024.0,FL,22.0,party,F-M,Lois Frankel,F,Dan Franzese,M,D,F,1.0,D,4.32,,1.0,0.0,2.0,1.0,F,46,0,26.45,8.68,0.0,75.29,22.3
