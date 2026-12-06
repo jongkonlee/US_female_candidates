@@ -8675,14 +8675,14 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2026-H-MN-06,2026,H,MN,6,0,party,2,1,R,M,0,Tom Emmer,0.0,0,0.0,0.0,0.0,0.0,Doug Chapin,M,Tom Emmer,M,M-M,Tom Emmer,R,M,0.0,44.210187801999844,,,,,,,,,,Wikipedia,1.0,1.0,6.0,6.0
 2026-H-MN-07,2026,H,MN,7,0,party,2,1,R,F,0,Michelle Fischbach,1.0,1,0.0,1.0,0.0,1.0,Erik Osberg,M,Michelle Fischbach,F,M-F,Michelle Fischbach,R,F,1.0,35.052335430784126,,,,,,,,,,Wikipedia,1.0,0.0,2.0,1.0
 2026-H-MN-08,2026,H,MN,8,0,party,2,1,R,M,0,Pete Stauber,0.0,0,1.0,0.0,1.0,0.0,Trina Swanson,F,Pete Stauber,M,F-M,Pete Stauber,R,M,0.0,46.903534640479194,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
-2026-H-MO-01,2026,H,MO,1,0,party,3,1,D,M,0,Wesley Bell,0.0,1,2.0,0.0,0.0,0.0,Wesley Bell,M,Paul Berry,M,M-M,Wesley Bell,D,M,0.0,85.41287593178708,,,,,,,,,,Wikipedia,1.0,1.0,2.0,2.0
-2026-H-MO-02,2026,H,MO,2,0,party,3,1,R,F,0,Ann Wagner,1.0,1,1.0,2.0,0.0,1.0,Fred Wellman,M,Ann Wagner,F,M-F,Fred Wellman,D,M,0.0,52.533252327120444,,,,,,,,,,Wikipedia,1.0,0.0,3.0,2.0
-2026-H-MO-03,2026,H,MO,3,0,party,3,1,R,M,0,"Robert F. Onder, Jr.",0.0,0,1.0,0.0,1.0,0.0,Bethany Mann,F,Bob Onder,M,F-M,Bob Onder,R,M,0.0,17.79594264846018,,,,,,,,,,Wikipedia,0.0,0.0,2.0,1.0
-2026-H-MO-04,2026,H,MO,4,0,party,3,1,R,M,0,Mark Alford,0.0,0,2.0,1.0,0.0,0.0,Jordan Herrera,M,Mark Alford,M,M-M,Mark Alford,R,M,0.0,36.637389182394074,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
-2026-H-MO-05,2026,H,MO,5,0,party,3,1,D,M,0,Emanuel Cleaver,0.0,0,0.0,0.0,0.0,0.0,Emanuel Cleaver,M,Rick Brattin,M,M-M,Emanuel Cleaver,D,M,0.0,84.72897090242196,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
-2026-H-MO-06,2026,H,MO,6,0,party,3,0,,,1,Sam Graves,0.0,0,0.0,0.0,0.0,0.0,Josh Smead,M,Chris Stigall,M,M-M,Chris Stigall,R,M,0.0,39.905418562600595,,,,,,,,,,Wikipedia,1.0,1.0,7.0,7.0
-2026-H-MO-07,2026,H,MO,7,0,party,3,1,R,M,0,Eric Burlison,0.0,0,1.0,0.0,1.0,0.0,Missi Hesketh,F,Eric Burlison,M,F-M,Eric Burlison,R,M,0.0,36.27445826880542,,,,,,,,,,Wikipedia,0.0,0.0,6.0,5.0
-2026-H-MO-08,2026,H,MO,8,0,party,3,1,R,M,0,Jason Smith,0.0,0,0.0,0.0,0.0,0.0,Christopher Reichard,M,Jason Smith,M,M-M,Jason Smith,R,M,0.0,30.101910011536983,,,,,,,,,,Wikipedia,1.0,1.0,6.0,6.0
+2026-H-MO-01,2026,H,MO,1,0,party,3,1,D,M,0,Wesley Bell,0.0,1,2.0,0.0,0.0,0.0,Wesley Bell,M,Paul Berry,M,M-M,Wesley Bell,D,M,0.0,85.43421650333045,,,,,,,,,,Wikipedia,1.0,1.0,2.0,2.0
+2026-H-MO-02,2026,H,MO,2,0,party,3,1,R,F,0,Ann Wagner,1.0,1,1.0,2.0,0.0,1.0,Fred Wellman,M,Ann Wagner,F,M-F,Fred Wellman,D,M,0.0,52.554507298592284,,,,,,,,,,Wikipedia,1.0,0.0,3.0,2.0
+2026-H-MO-03,2026,H,MO,3,0,party,3,1,R,M,0,"Robert F. Onder, Jr.",0.0,0,1.0,0.0,1.0,0.0,Bethany Mann,F,Bob Onder,M,F-M,Bob Onder,R,M,0.0,45.66150781099465,,,,,,,,,,Wikipedia,0.0,0.0,2.0,1.0
+2026-H-MO-04,2026,H,MO,4,0,party,3,1,R,M,0,Mark Alford,0.0,0,2.0,1.0,0.0,0.0,Jordan Herrera,M,Mark Alford,M,M-M,Mark Alford,R,M,0.0,36.669920272974835,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-MO-05,2026,H,MO,5,0,party,3,1,D,M,0,Emanuel Cleaver,0.0,0,0.0,0.0,0.0,0.0,Emanuel Cleaver,M,Rick Brattin,M,M-M,Emanuel Cleaver,D,M,0.0,71.2586363456907,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-MO-06,2026,H,MO,6,0,party,3,0,,,1,Sam Graves,0.0,0,0.0,0.0,0.0,0.0,Josh Smead,M,Chris Stigall,M,M-M,Chris Stigall,R,M,0.0,39.942186905215074,,,,,,,,,,Wikipedia,1.0,1.0,7.0,7.0
+2026-H-MO-07,2026,H,MO,7,0,party,3,1,R,M,0,Eric Burlison,0.0,0,1.0,0.0,1.0,0.0,Missi Hesketh,F,Eric Burlison,M,F-M,Eric Burlison,R,M,0.0,36.29031609911351,,,,,,,,,,Wikipedia,0.0,0.0,6.0,5.0
+2026-H-MO-08,2026,H,MO,8,0,party,3,1,R,M,0,Jason Smith,0.0,0,0.0,0.0,0.0,0.0,Christopher Reichard,M,Jason Smith,M,M-M,Jason Smith,R,M,0.0,30.174749421565156,,,,,,,,,,Wikipedia,1.0,1.0,6.0,6.0
 2026-H-MS-01,2026,H,MS,1,0,party,3,1,R,M,0,Trent Kelly,0.0,0,0.0,0.0,0.0,0.0,Cliff Johnson,M,Trent Kelly,M,M-M,Trent Kelly,R,M,0.0,41.21713753595956,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
 2026-H-MS-02,2026,H,MS,2,0,party,3,1,D,M,0,Bennie G. Thompson,0.0,0,0.0,0.0,0.0,0.0,Bennie Thompson,M,Ron Eller,M,M-M,Bennie Thompson,D,M,0.0,69.57022745885617,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
 2026-H-MS-03,2026,H,MS,3,0,party,3,1,R,M,0,Michael Guest,0.0,0,0.0,0.0,0.0,0.0,Michael Chiaradio,M,Michael Guest,M,M-M,Michael Guest,R,M,0.0,41.997282876213355,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
@@ -8754,21 +8754,21 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2026-H-NY-24,2026,H,NY,24,0,party,2,1,R,F,0,Claudia Tenney,1.0,1,2.0,1.0,1.0,1.0,Alissa Ellman,F,Claudia Tenney,F,F-F,,,,,,,,,,,,,,,Wikipedia,1.0,0.0,2.0,1.0
 2026-H-NY-25,2026,H,NY,25,0,party,2,1,D,M,0,Joseph D. Morelle,0.0,0,2.0,1.0,0.0,1.0,Joseph Morelle,M,Virginia McIntyre,F,M-F,,,,,,,,,,,,,,,Wikipedia,1.0,1.0,3.0,3.0
 2026-H-NY-26,2026,H,NY,26,0,party,2,1,D,M,0,Timothy M. Kennedy,0.0,0,0.0,0.0,0.0,0.0,Tim Kennedy,M,Dennis Hannon,M,M-M,Tim Kennedy,D,M,0.0,,,,,,,,,,,Wikipedia;Wikipedia overview,0.0,0.0,3.0,3.0
-2026-H-OH-01,2026,H,OH,1,0,party,3,1,D,M,0,Greg Landsman,0.0,0,0.0,2.0,0.0,0.0,Greg Landsman,M,Eric Conroy,M,M-M,Greg Landsman,D,M,0.0,56.27651687423292,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
-2026-H-OH-02,2026,H,OH,2,0,party,2,1,R,M,0,David J. Taylor,0.0,0,1.0,0.0,1.0,0.0,Jennifer Mazzuckelli,F,David Taylor,M,F-M,David Taylor,R,M,0.0,35.88904235226733,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-OH-01,2026,H,OH,1,0,party,3,1,D,M,0,Greg Landsman,0.0,0,0.0,2.0,0.0,0.0,Greg Landsman,M,Eric Conroy,M,M-M,Greg Landsman,D,M,0.0,56.22571411736613,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
+2026-H-OH-02,2026,H,OH,2,0,party,2,1,R,M,0,David J. Taylor,0.0,0,1.0,0.0,1.0,0.0,Jennifer Mazzuckelli,F,David Taylor,M,F-M,David Taylor,R,M,0.0,35.91833205434442,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
 2026-H-OH-03,2026,H,OH,3,0,party,2,1,D,F,0,Joyce Beatty,1.0,1,1.0,0.0,1.0,0.0,Joyce Beatty,F,Cleophus Dulaney,M,F-M,Joyce Beatty,D,F,1.0,77.48295186010398,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
-2026-H-OH-04,2026,H,OH,4,0,party,3,1,R,M,0,Jim Jordan,0.0,0,0.0,0.0,0.0,0.0,Joshua Kolasinski,M,Jim Jordan,M,M-M,Jim Jordan,R,M,0.0,32.6818191034245,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
-2026-H-OH-05,2026,H,OH,5,0,party,3,1,R,M,0,Robert E. Latta,0.0,0,0.0,0.0,0.0,0.0,Brian Shaver,M,Bob Latta,M,M-M,Bob Latta,R,M,0.0,44.09422390382327,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
-2026-H-OH-06,2026,H,OH,6,0,party,2,1,R,M,0,Michael A. Rulli,0.0,0,1.0,1.0,1.0,0.0,Elizabeth Kirtley,F,Michael Rulli,M,F-M,Michael Rulli,R,M,0.0,39.587684207430065,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
-2026-H-OH-07,2026,H,OH,7,0,party,2,1,R,M,0,Max L. Miller,0.0,0,2.0,0.0,0.0,0.0,Brian Poindexter,M,Max Miller,M,M-M,Brian Poindexter,D,M,0.0,54.91560655697849,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
-2026-H-OH-08,2026,H,OH,8,0,party,2,1,R,M,0,Warren Davidson,0.0,0,1.0,0.0,1.0,0.0,Vanessa Enoch,F,Warren Davidson,M,F-M,Warren Davidson,R,M,0.0,48.04931082887087,,,,,,,,,,Wikipedia,0.0,0.0,1.0,0.0
-2026-H-OH-09,2026,H,OH,9,0,party,2,1,D,F,0,Marcy Kaptur,1.0,1,1.0,2.0,1.0,0.0,Marcy Kaptur,F,Derek Merrin,M,F-M,Marcy Kaptur,D,F,1.0,52.90175943488783,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
-2026-H-OH-10,2026,H,OH,10,0,party,3,1,R,M,0,Michael R. Turner,0.0,0,2.0,0.0,1.0,0.0,Kristina Knickerbocker,F,Mike Turner,M,F-M,Kristina Knickerbocker,D,F,1.0,51.127646670709844,,,,,,,,,,Wikipedia,0.0,0.0,5.0,5.0
-2026-H-OH-11,2026,H,OH,11,0,party,2,1,D,F,0,Shontel M. Brown,1.0,1,2.0,0.0,1.0,0.0,Shontel Brown,F,Mike Krichner,M,F-M,Shontel Brown,D,F,1.0,83.5299076493104,,,,,,,,,,Wikipedia,2.0,1.0,4.0,3.0
-2026-H-OH-12,2026,H,OH,12,0,party,2,1,R,M,0,Troy Balderson,0.0,0,0.0,0.0,0.0,0.0,Jerrad Christian,M,Troy Balderson,M,M-M,Troy Balderson,R,M,0.0,40.65207835760108,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
-2026-H-OH-13,2026,H,OH,13,0,party,3,1,D,F,0,Emilia Strong Sykes,1.0,1,1.0,1.0,1.0,0.0,Emilia Sykes,F,Carey Coleman,M,F-M,Emilia Sykes,D,F,1.0,60.95640465537258,,,,,,,,,,Wikipedia,1.0,0.0,3.0,2.0
-2026-H-OH-14,2026,H,OH,14,0,party,2,1,R,M,0,David P. Joyce,0.0,0,1.0,1.0,1.0,0.0,Maria Jukic,F,David Joyce,M,F-M,David Joyce,R,M,0.0,45.04151928711308,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
-2026-H-OH-15,2026,H,OH,15,0,party,3,1,R,M,0,Mike Carey,0.0,0,0.0,0.0,0.0,0.0,Don Leonard,M,Mike Carey,M,M-M,Don Leonard,D,M,0.0,53.75754982357439,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-OH-04,2026,H,OH,4,0,party,3,1,R,M,0,Jim Jordan,0.0,0,0.0,0.0,0.0,0.0,Joshua Kolasinski,M,Jim Jordan,M,M-M,Jim Jordan,R,M,0.0,32.72385883653746,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-OH-05,2026,H,OH,5,0,party,3,1,R,M,0,Robert E. Latta,0.0,0,0.0,0.0,0.0,0.0,Brian Shaver,M,Bob Latta,M,M-M,Bob Latta,R,M,0.0,44.08747016908417,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
+2026-H-OH-06,2026,H,OH,6,0,party,2,1,R,M,0,Michael A. Rulli,0.0,0,1.0,1.0,1.0,0.0,Elizabeth Kirtley,F,Michael Rulli,M,F-M,Michael Rulli,R,M,0.0,39.67224595049039,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-OH-07,2026,H,OH,7,0,party,2,1,R,M,0,Max L. Miller,0.0,0,2.0,0.0,0.0,0.0,Brian Poindexter,M,Max Miller,M,M-M,Brian Poindexter,D,M,0.0,54.99843958180792,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-OH-08,2026,H,OH,8,0,party,2,1,R,M,0,Warren Davidson,0.0,0,1.0,0.0,1.0,0.0,Vanessa Enoch,F,Warren Davidson,M,F-M,Warren Davidson,R,M,0.0,48.12515557930143,,,,,,,,,,Wikipedia,0.0,0.0,1.0,0.0
+2026-H-OH-09,2026,H,OH,9,0,party,2,1,D,F,0,Marcy Kaptur,1.0,1,1.0,2.0,1.0,0.0,Marcy Kaptur,F,Derek Merrin,M,F-M,Marcy Kaptur,D,F,1.0,53.26518560088225,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
+2026-H-OH-10,2026,H,OH,10,0,party,3,1,R,M,0,Michael R. Turner,0.0,0,2.0,0.0,1.0,0.0,Kristina Knickerbocker,F,Mike Turner,M,F-M,Kristina Knickerbocker,D,F,1.0,51.123546908166595,,,,,,,,,,Wikipedia,0.0,0.0,5.0,5.0
+2026-H-OH-11,2026,H,OH,11,0,party,2,1,D,F,0,Shontel M. Brown,1.0,1,2.0,0.0,1.0,0.0,Shontel Brown,F,Mike Krichner,M,F-M,Shontel Brown,D,F,1.0,83.63757593717588,,,,,,,,,,Wikipedia,2.0,1.0,4.0,3.0
+2026-H-OH-12,2026,H,OH,12,0,party,2,1,R,M,0,Troy Balderson,0.0,0,0.0,0.0,0.0,0.0,Jerrad Christian,M,Troy Balderson,M,M-M,Troy Balderson,R,M,0.0,40.74367377770197,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
+2026-H-OH-13,2026,H,OH,13,0,party,3,1,D,F,0,Emilia Strong Sykes,1.0,1,1.0,1.0,1.0,0.0,Emilia Sykes,F,Carey Coleman,M,F-M,Emilia Sykes,D,F,1.0,61.17033298176887,,,,,,,,,,Wikipedia,1.0,0.0,3.0,2.0
+2026-H-OH-14,2026,H,OH,14,0,party,2,1,R,M,0,David P. Joyce,0.0,0,1.0,1.0,1.0,0.0,Maria Jukic,F,David Joyce,M,F-M,David Joyce,R,M,0.0,45.051154225902394,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-OH-15,2026,H,OH,15,0,party,3,1,R,M,0,Mike Carey,0.0,0,0.0,0.0,0.0,0.0,Don Leonard,M,Mike Carey,M,M-M,Don Leonard,D,M,0.0,53.75073191426698,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
 2026-H-OK-01,2026,H,OK,1,0,party,2,0,,,1,Kevin Hern,0.0,0,0.0,3.0,0.0,0.0,John Croisant,M,Mark Tedford,M,M-M,Mark Tedford,R,M,0.0,47.69715300037914,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
 2026-H-OK-02,2026,H,OK,2,0,party,3,1,R,M,0,Josh Brecheen,0.0,0,0.0,0.0,0.0,0.0,Brandon Wade,M,Josh Brecheen,M,M-M,Josh Brecheen,R,M,0.0,29.88810637438371,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
 2026-H-OK-03,2026,H,OK,3,0,party,2,1,R,M,0,Frank D. Lucas,0.0,0,2.0,0.0,1.0,0.0,Suzie Byrd,F,Frank Lucas,M,F-M,Frank Lucas,R,M,0.0,36.0352436745143,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
