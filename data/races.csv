@@ -8728,16 +8728,16 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2026-H-NV-02,2026,H,NV,2,0,party,3,0,,,1,Mark E. Amodei,0.0,0,3.0,2.0,1.0,0.0,Teresa Benitez-Thompson,F,David Flippo,M,F-M,Teresa Benitez-Thompson,D,F,1.0,53.32732026739692,,,,,,,,,,Wikipedia,1.0,1.0,10.0,10.0
 2026-H-NV-03,2026,H,NV,3,0,party,3,1,D,F,0,Susie Lee,1.0,1,1.0,1.0,1.0,0.0,Susie Lee,F,Martin O'Donnell,M,F-M,Susie Lee,D,F,1.0,61.063539596241206,,,,,,,,,,Wikipedia,3.0,2.0,7.0,6.0
 2026-H-NV-04,2026,H,NV,4,0,party,4,1,D,M,0,Steven Horsford,0.0,0,0.0,1.0,0.0,0.0,Steven Horsford,M,Cody Whipple,M,M-M,Steven Horsford,D,M,0.0,61.65508426548551,,,,,,,,,,Wikipedia,2.0,2.0,6.0,6.0
-2026-H-NY-01,2026,H,NY,1,0,party,2,1,R,M,0,Nick LaLota,0.0,0,0.0,0.0,0.0,0.0,Chris Gallant,M,Nick LaLota,M,M-M,,,,,,,,,,,,,,,Wikipedia,0.0,0.0,5.0,5.0
-2026-H-NY-02,2026,H,NY,2,0,party,2,1,R,M,0,Andrew R. Garbarino,0.0,0,0.0,0.0,0.0,0.0,Patrick Halpin,M,Andrew Garbarino,M,M-M,,,,,,,,,,,,,,,Wikipedia,0.0,0.0,5.0,5.0
-2026-H-NY-03,2026,H,NY,3,0,party,2,1,D,M,0,Thomas R. Suozzi,0.0,0,1.0,0.0,0.0,0.0,Tom Suozzi,M,Mike LiPetri,M,M-M,Tom Suozzi,D,M,0.0,,,,,,,,,,,Wikipedia;Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-NY-04,2026,H,NY,4,0,party,3,1,D,F,0,Laura Gillen,1.0,1,1.0,1.0,1.0,1.0,Laura Gillen,F,Jeanine Driscoll,F,F-F,Laura Gillen,D,F,1.0,,,,,,,,,,,Wikipedia;Wikipedia overview,3.0,2.0,6.0,5.0
-2026-H-NY-05,2026,H,NY,5,0,party,2,1,D,M,0,Gregory W. Meeks,0.0,0,0.0,0.0,0.0,0.0,Gregory Meeks,M,George Marsh,M,M-M,Gregory Meeks,D,M,0.0,,,,,,,,,,,Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-NY-06,2026,H,NY,6,0,party,2,1,D,F,0,Grace Meng,1.0,1,1.0,0.0,1.0,0.0,Grace Meng,F,Joseph Chou,M,F-M,Grace Meng,D,F,1.0,,,,,,,,,,,Wikipedia;Wikipedia overview,1.0,0.0,1.0,0.0
-2026-H-NY-07,2026,H,NY,7,0,party,3,0,,,1,Nydia M. Velázquez,1.0,1,2.0,0.0,1.0,0.0,Claire Valdez,F,Melvin Rivera,M,F-M,,,,,,,,,,,,,,,Wikipedia;Wikipedia overview,1.0,1.0,1.0,1.0
-2026-H-NY-08,2026,H,NY,8,0,party,2,1,D,M,0,Hakeem S. Jeffries,0.0,0,0.0,0.0,0.0,0.0,Hakeem Jeffries,M,Lewis Mizrahi,M,M-M,Hakeem Jeffries,D,M,0.0,,,,,,,,,,,Wikipedia;Wikipedia overview,0.0,0.0,0.0,0.0
-2026-H-NY-09,2026,H,NY,9,0,party,2,1,D,F,0,Yvette D. Clarke,1.0,1,1.0,0.0,1.0,0.0,Yvette Clarke,F,Joel Anabilah-Azumah,M,F-M,Yvette Clarke,D,F,1.0,,,,,,,,,,,Wikipedia;Wikipedia overview,1.0,0.0,1.0,0.0
-2026-H-NY-10,2026,H,NY,10,0,party,2,1,D,M,0,Daniel S. Goldman,0.0,0,0.0,1.0,0.0,1.0,Brad Lander,M,Jennifer Moore,F,M-F,,,,,,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
+2026-H-NY-01,2026,H,NY,1,0,party,2,1,R,M,0,Nick LaLota,0.0,0,0.0,0.0,0.0,0.0,Chris Gallant,M,Nick LaLota,M,M-M,,,,,48.88125596903641,,,,,,,,,,Wikipedia,0.0,0.0,5.0,5.0
+2026-H-NY-02,2026,H,NY,2,0,party,2,1,R,M,0,Andrew R. Garbarino,0.0,0,0.0,0.0,0.0,0.0,Patrick Halpin,M,Andrew Garbarino,M,M-M,,,,,48.849356454593725,,,,,,,,,,Wikipedia,0.0,0.0,5.0,5.0
+2026-H-NY-03,2026,H,NY,3,0,party,2,1,D,M,0,Thomas R. Suozzi,0.0,0,1.0,0.0,0.0,0.0,Tom Suozzi,M,Mike LiPetri,M,M-M,,,,,55.15940902021773,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-NY-04,2026,H,NY,4,0,party,3,1,D,F,0,Laura Gillen,1.0,1,1.0,1.0,1.0,1.0,Laura Gillen,F,Jeanine Driscoll,F,F-F,,,,,56.742565720538366,,,,,,,,,,Wikipedia,3.0,2.0,6.0,5.0
+2026-H-NY-05,2026,H,NY,5,0,party,2,1,D,M,0,Gregory W. Meeks,0.0,0,0.0,0.0,0.0,0.0,Gregory Meeks,M,George Marsh,M,M-M,,,,,80.69596864849422,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-NY-06,2026,H,NY,6,0,party,2,1,D,F,0,Grace Meng,1.0,1,1.0,0.0,1.0,0.0,Grace Meng,F,Joseph Chou,M,F-M,,,,,69.16581275850979,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
+2026-H-NY-07,2026,H,NY,7,0,party,3,0,,,1,Nydia M. Velázquez,1.0,1,2.0,0.0,1.0,0.0,Claire Valdez,F,Melvin Rivera,M,F-M,,,,,84.7256955543438,,,,,,,,,,Wikipedia,1.0,1.0,1.0,1.0
+2026-H-NY-08,2026,H,NY,8,0,party,2,1,D,M,0,Hakeem S. Jeffries,0.0,0,0.0,0.0,0.0,0.0,Hakeem Jeffries,M,Lewis Mizrahi,M,M-M,,,,,80.04008341345853,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-NY-09,2026,H,NY,9,0,party,2,1,D,F,0,Yvette D. Clarke,1.0,1,1.0,0.0,1.0,0.0,Yvette Clarke,F,Joel Anabilah-Azumah,M,F-M,,,,,82.82574160028494,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
+2026-H-NY-10,2026,H,NY,10,0,party,2,1,D,M,0,Daniel S. Goldman,0.0,0,0.0,1.0,0.0,1.0,Brad Lander,M,Jennifer Moore,F,M-F,,,,,83.98434167273092,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
 2026-H-NY-11,2026,H,NY,11,0,party,2,1,R,F,0,Nicole Malliotakis,1.0,1,1.0,1.0,0.0,1.0,Michael DeCillis,M,Nicole Malliotakis,F,M-F,,,,,44.34997681249034,,,,,,,,,,Wikipedia,2.0,1.0,5.0,4.0
 2026-H-NY-12,2026,H,NY,12,0,party,4,0,,,1,Jerrold Nadler,0.0,0,2.0,1.0,0.0,1.0,Micah Lasher,M,Caroline Shinkle,F,M-F,Micah Lasher,D,M,0.0,,,,,,,,,,,Wikipedia;Wikipedia overview,0.0,0.0,0.0,0.0
 2026-H-NY-13,2026,H,NY,13,0,party,2,1,D,M,0,Adriano Espaillat,0.0,0,1.0,0.0,1.0,0.0,Darializa Avila Chevalier,F,Jomo Williams,M,F-M,,,,,,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
@@ -8745,7 +8745,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2026-H-NY-15,2026,H,NY,15,0,party,5,1,D,M,0,Ritchie Torres,0.0,0,0.0,0.0,0.0,0.0,Ritchie Torres,M,Stylo Sapaskis,M,M-M,Ritchie Torres,D,M,0.0,,,,,,,,,,,Wikipedia;Wikipedia overview,0.0,0.0,0.0,0.0
 2026-H-NY-16,2026,H,NY,16,0,party,2,1,D,M,0,George Latimer,0.0,0,0.0,0.0,0.0,0.0,George Latimer,M,Joseph Cinquemani,M,M-M,George Latimer,D,M,0.0,,,,,,,,,,,Wikipedia overview,1.0,1.0,2.0,2.0
 2026-H-NY-17,2026,H,NY,17,0,party,2,1,R,M,0,Michael Lawler,0.0,0,3.0,0.0,1.0,0.0,Cait Conley,F,Mike Lawler,M,F-M,,,,,,,,,,,,,,,Wikipedia,1.0,1.0,2.0,2.0
-2026-H-NY-18,2026,H,NY,18,0,party,2,1,D,M,0,Patrick Ryan,0.0,0,0.0,1.0,0.0,1.0,Pat Ryan,M,Jacqueline Auringer,F,M-F,,,,,,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
+2026-H-NY-18,2026,H,NY,18,0,party,2,1,D,M,0,Patrick Ryan,0.0,0,0.0,1.0,0.0,1.0,Pat Ryan,M,Jacqueline Auringer,F,M-F,,,,,62.914057672119185,,,,,,,,,,Wikipedia,0.0,0.0,3.0,3.0
 2026-H-NY-19,2026,H,NY,19,0,party,2,1,D,M,0,Josh Riley,0.0,0,0.0,0.0,0.0,0.0,Josh Riley,M,Peter Oberacker,M,M-M,,,,,,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
 2026-H-NY-20,2026,H,NY,20,0,party,2,1,D,M,0,Paul Tonko,0.0,0,0.0,0.0,0.0,0.0,Paul Tonko,M,Ralph Ambrosio,M,M-M,,,,,,,,,,,,,,,Wikipedia,0.0,0.0,4.0,4.0
 2026-H-NY-21,2026,H,NY,21,0,party,2,0,,,1,Elise M. Stefanik,1.0,1,0.0,0.0,0.0,0.0,Blake Gendebien,M,Anthony Constantino,M,M-M,Anthony Constantino,R,M,0.0,,,,,,,,,,,Wikipedia overview,1.0,1.0,3.0,3.0

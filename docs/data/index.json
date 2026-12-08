@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T03:52:29Z",
+ "generated": "2026-12-08T07:58:04Z",
  "years": [
   1990,
   1992,
@@ -1699,8 +1699,8 @@
    "year": 2026,
    "chamber": "H",
    "races": 435,
-   "decided": 420,
-   "women_won": 134,
+   "decided": 414,
+   "women_won": 131,
    "D": {
     "primaries": 372,
     "with_woman": 232,
@@ -1714,8 +1714,8 @@
     "candidates": 1197,
     "nominees": 433,
     "women_nominees": 195,
-    "seats": 252,
-    "women_seats": 116
+    "seats": 246,
+    "women_seats": 113
    },
    "R": {
     "primaries": 364,
