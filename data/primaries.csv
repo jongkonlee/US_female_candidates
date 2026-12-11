@@ -16946,8 +16946,8 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2026-S-OH-00-sp,2026,S,OH,0,1,party,R,uncontested,1,0,1,0,1,M,Jon Husted,M,100.0,0.0,,100.0,0,Wikipedia
 2026-S-OK-00,2026,S,OK,0,0,party,D,runoff,5,1,4,0,0,,N'Kiyla Jasmine Thomas,F,61.2,1.0,45.2,23.9,1,Wikipedia
 2026-S-OK-00,2026,S,OK,0,0,party,R,contested,5,0,5,0,0,,Kevin Hern,M,69.8,0.0,,69.8,0,Wikipedia
-2026-S-OR-00,2026,S,OR,0,0,party,D,contested,2,0,2,0,1,M,Jeff Merkley,M,93.2,0.0,,93.2,0,Wikipedia
-2026-S-OR-00,2026,S,OR,0,0,party,R,contested,7,2,5,0,0,,David Brock Smith,M,29.5,0.0,27.1,29.5,1,Wikipedia
+2026-S-OR-00,2026,S,OR,0,0,party,D,contested,2,0,2,0,1,M,Jeff Merkley,M,93.18,0.0,,93.18,0,Wikipedia
+2026-S-OR-00,2026,S,OR,0,0,party,R,contested,7,2,5,0,0,,David Brock Smith,M,29.48,0.0,27.11,29.48,1,Wikipedia
 2026-S-RI-00,2026,S,RI,0,0,party,D,contested,3,0,3,0,1,M,Jack Reed,M,76.8,0.0,,76.8,0,Wikipedia
 2026-S-RI-00,2026,S,RI,0,0,party,R,uncontested,1,0,1,0,0,,Raymond McKay,M,100.0,0.0,,100.0,0,Wikipedia
 2026-S-SC-00,2026,S,SC,0,0,party,D,contested,3,1,2,0,0,,Annie Andrews,F,61.5,1.0,61.5,30.2,1,Wikipedia
@@ -16956,8 +16956,8 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2026-S-SD-00,2026,S,SD,0,0,party,R,contested,2,0,2,0,1,M,Mike Rounds,M,75.8,0.0,,75.8,0,Wikipedia
 2026-S-TN-00,2026,S,TN,0,0,party,D,contested,5,4,1,0,0,,Marquita Bradshaw,F,54.79,1.0,54.79,10.07,1,Wikipedia
 2026-S-TN-00,2026,S,TN,0,0,party,R,uncontested,1,0,1,0,1,M,Bill Hagerty,M,100.0,0.0,,100.0,0,Wikipedia
-2026-S-TX-00,2026,S,TX,0,0,party,D,contested,3,1,2,0,0,,James Talarico,M,52.4,0.0,46.2,52.4,1,Wikipedia
-2026-S-TX-00,2026,S,TX,0,0,party,R,runoff,8,2,6,0,1,M,Ken Paxton,M,63.8,0.0,1.2,42.0,1,Wikipedia
+2026-S-TX-00,2026,S,TX,0,0,party,D,contested,3,1,2,0,0,,James Talarico,M,52.45,0.0,46.22,52.45,1,Wikipedia
+2026-S-TX-00,2026,S,TX,0,0,party,R,runoff,8,2,6,0,1,M,Ken Paxton,M,63.82,0.0,1.22,42.01,1,Wikipedia
 2026-S-VA-00,2026,S,VA,0,0,party,D,uncontested,1,0,1,0,1,M,Mark Warner,M,,0.0,,,0,
 2026-S-VA-00,2026,S,VA,0,0,party,R,contested,3,1,2,0,0,,Bert Mizusawa,M,51.5,0.0,19.6,51.5,1,Wikipedia
 2026-S-WV-00,2026,S,WV,0,0,party,D,contested,5,1,4,0,0,,Rachel Fetty Anderson,F,33.2,1.0,33.2,27.0,1,Wikipedia
