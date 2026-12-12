@@ -8640,7 +8640,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2026-H-MA-03,2026,H,MA,3,0,party,3,1,D,F,0,Lori Trahan,1.0,1,1.0,0.0,1.0,0.0,Lori Trahan,F,Gary Grossi,M,F-M,Lori Trahan,D,F,1.0,69.08890882188336,,,,,,,,,,Wikipedia,2.0,1.0,3.0,2.0
 2026-H-MA-04,2026,H,MA,4,0,party,2,1,D,M,0,Jake Auchincloss,0.0,0,0.0,0.0,0.0,0.0,Jake Auchincloss,M,Tom Stalcup,M,M-M,Jake Auchincloss,D,M,0.0,66.77517526401367,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
 2026-H-MA-05,2026,H,MA,5,0,party,1,1,D,F,0,Katherine M. Clark,1.0,1,1.0,,1.0,,Katherine Clark,F,,,D only,Katherine Clark,D,F,1.0,,,,,,,,,,,Wikipedia,1.0,0.0,3.0,2.0
-2026-H-MA-06,2026,H,MA,6,0,party,2,0,,,1,Seth Moulton,0.0,0,2.0,0.0,0.0,0.0,Dan Koh,M,Tom Stalcup,M,M-M,Dan Koh,D,M,0.0,63.476765336198774,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
+2026-H-MA-06,2026,H,MA,6,0,party,2,0,,,1,Seth Moulton,0.0,0,2.0,0.0,0.0,0.0,Dan Koh,M,Micah Jones,M,M-M,Dan Koh,D,M,0.0,63.476765336198774,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
 2026-H-MA-07,2026,H,MA,7,0,party,1,1,D,F,0,Ayanna Pressley,1.0,1,1.0,,1.0,,Ayanna Pressley,F,,,D only,Ayanna Pressley,D,F,1.0,,,,,,,,,,,Wikipedia,1.0,0.0,2.0,1.0
 2026-H-MA-08,2026,H,MA,8,0,party,3,1,D,M,0,Stephen F. Lynch,0.0,0,0.0,0.0,0.0,0.0,Stephen Lynch,M,Robert Burke,M,M-M,Stephen Lynch,D,M,0.0,72.60889630444815,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
 2026-H-MA-09,2026,H,MA,9,0,party,2,1,D,M,0,William R. Keating,0.0,0,0.0,0.0,0.0,0.0,Bill Keating,M,Tyler MacAllister,M,M-M,Bill Keating,D,M,0.0,60.97280863774936,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
@@ -8734,7 +8734,7 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2026-H-NY-04,2026,H,NY,4,0,party,3,1,D,F,0,Laura Gillen,1.0,1,1.0,1.0,1.0,1.0,Laura Gillen,F,Jeanine Driscoll,F,F-F,Laura Gillen,D,F,1.0,56.607932531044206,,,,,,,,,,Wikipedia,3.0,2.0,6.0,5.0
 2026-H-NY-05,2026,H,NY,5,0,party,2,1,D,M,0,Gregory W. Meeks,0.0,0,0.0,0.0,0.0,0.0,Gregory Meeks,M,George Marsh,M,M-M,Gregory Meeks,D,M,0.0,80.83288076723382,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
 2026-H-NY-06,2026,H,NY,6,0,party,2,1,D,F,0,Grace Meng,1.0,1,1.0,0.0,1.0,0.0,Grace Meng,F,Joseph Chou,M,F-M,Grace Meng,D,F,1.0,69.4390428443137,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
-2026-H-NY-07,2026,H,NY,7,0,party,3,0,,,1,Nydia M. Velázquez,1.0,1,2.0,0.0,1.0,0.0,Claire Valdez,F,Melvin Rivera,M,F-M,Claire Valdez,D,F,1.0,83.63432757329967,,,,,,,,,,Wikipedia,1.0,1.0,1.0,1.0
+2026-H-NY-07,2026,H,NY,7,0,party,3,0,,,1,Nydia M. Velázquez,1.0,1,2.0,0.0,1.0,0.0,Claire Valdez,F,Melvin Rivera,M,F-M,Claire Valdez,D,F,1.0,85.13005301058526,,,,,,,,,,Wikipedia,1.0,1.0,1.0,1.0
 2026-H-NY-08,2026,H,NY,8,0,party,2,1,D,M,0,Hakeem S. Jeffries,0.0,0,0.0,0.0,0.0,0.0,Hakeem Jeffries,M,Lewis Mizrahi,M,M-M,Hakeem Jeffries,D,M,0.0,79.94720778685144,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
 2026-H-NY-09,2026,H,NY,9,0,party,2,1,D,F,0,Yvette D. Clarke,1.0,1,1.0,0.0,1.0,0.0,Yvette Clarke,F,Joel Anabilah-Azumah,M,F-M,Yvette Clarke,D,F,1.0,82.87052184967254,,,,,,,,,,Wikipedia,1.0,0.0,1.0,0.0
 2026-H-NY-10,2026,H,NY,10,0,party,2,1,D,M,0,Daniel S. Goldman,0.0,0,0.0,1.0,0.0,1.0,Brad Lander,M,Jennifer Moore,F,M-F,Brad Lander,D,M,0.0,84.18766815934757,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
