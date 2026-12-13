@@ -8633,8 +8633,8 @@ race_id,year,chamber,state,district,special,system,n_general,incumbent_running,i
 2026-H-LA-02,2026,H,LA,2,0,party,5,1,D,M,0,Troy A. Carter,0.0,0,0.0,0.0,0.0,0.0,Troy Carter,M,Peter Williams,M,M-M,Troy Carter,D,M,0.0,84.0943779930463,,,,,,,,,,Wikipedia,0.0,0.0,2.0,2.0
 2026-H-LA-03,2026,H,LA,3,0,party,6,1,R,M,0,Clay Higgins,0.0,0,1.0,1.0,0.0,0.0,John Day,M,Clay Higgins,M,M-M,Clay Higgins,R,M,0.0,27.5629884619266,,,,,,,,,,Wikipedia,0.0,0.0,6.0,5.0
 2026-H-LA-04,2026,H,LA,4,0,party,5,1,R,M,0,Mike Johnson,0.0,0,0.0,0.0,0.0,0.0,Conrad Cable,M,Mike Johnson,M,M-M,Mike Johnson,R,M,0.0,28.190398030365202,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
-2026-H-LA-05,2026,H,LA,5,0,party,9,0,,,1,Julia Letlow,1.0,1,1.0,1.0,1.0,0.0,Patricia Moore,F,Gabe Firment,M,F-M,Patricia Moore,D,F,1.0,51.0415754375868,,,,,,,,,,Wikipedia,1.0,1.0,4.0,4.0
-2026-H-LA-06,2026,H,LA,6,0,party,10,0,,,1,Cleo Fields,0.0,0,2.0,1.0,1.0,0.0,Chauna Banks,F,Blake Miguez,M,F-M,Chauna Banks,D,F,1.0,50.33037904565957,,,,,,,,,,Wikipedia,0.0,0.0,4.0,4.0
+2026-H-LA-05,2026,H,LA,5,0,party,9,0,,,1,Julia Letlow,1.0,1,1.0,1.0,1.0,0.0,Patricia Moore,F,Gabe Firment,M,F-M,Gabe Firment,R,M,0.0,51.0415754375868,,,,,,,,,,Wikipedia,1.0,1.0,4.0,4.0
+2026-H-LA-06,2026,H,LA,6,0,party,10,0,,,1,Cleo Fields,0.0,0,2.0,1.0,1.0,0.0,Chauna Banks,F,Blake Miguez,M,F-M,Blake Miguez,R,M,0.0,50.33037904565957,,,,,,,,,,Wikipedia,0.0,0.0,4.0,4.0
 2026-H-MA-01,2026,H,MA,1,0,party,2,1,D,M,0,Richard E. Neal,0.0,0,0.0,,0.0,,Richard Neal,M,,,D only,Richard Neal,D,M,0.0,,,,,,,,,,,Wikipedia,0.0,0.0,0.0,0.0
 2026-H-MA-02,2026,H,MA,2,0,party,1,1,D,M,0,James P. McGovern,0.0,0,0.0,,0.0,,Richard Neal,M,,,D only,Richard Neal,D,M,0.0,,,,,,,,,,,Wikipedia,0.0,0.0,1.0,1.0
 2026-H-MA-03,2026,H,MA,3,0,party,3,1,D,F,0,Lori Trahan,1.0,1,1.0,0.0,1.0,0.0,Lori Trahan,F,Gary Grossi,M,F-M,Lori Trahan,D,F,1.0,69.08890882188336,,,,,,,,,,Wikipedia,2.0,1.0,3.0,2.0
