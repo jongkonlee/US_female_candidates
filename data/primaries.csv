@@ -16390,7 +16390,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2026-H-LA-06,2026,H,LA,6,0,party,D,uncontested,3,2,1,0,0,,Chauna Banks,F,,1.0,,,1,
 2026-H-LA-06,2026,H,LA,6,0,party,R,uncontested,6,1,5,0,0,,Blake Miguez,M,,0.0,,,1,
 2026-H-MA-01,2026,H,MA,1,0,party,D,contested,2,0,2,0,1,M,Richard Neal,M,54.0,0.0,,54.0,0,Wikipedia
-2026-H-MA-02,2026,H,MA,2,0,party,D,uncontested,2,0,2,0,1,M,Jim McGovern,M,99.6,0.0,,99.6,0,Wikipedia
+2026-H-MA-02,2026,H,MA,2,0,party,D,uncontested,1,0,1,0,1,M,Jim McGovern,M,99.6,0.0,,99.6,0,Wikipedia
 2026-H-MA-03,2026,H,MA,3,0,party,D,uncontested,1,1,0,0,1,F,Lori Trahan,F,99.2,1.0,99.2,,0,Wikipedia
 2026-H-MA-03,2026,H,MA,3,0,party,R,uncontested,1,0,1,0,0,,Gary Grossi,M,99.0,0.0,,99.0,0,Wikipedia
 2026-H-MA-04,2026,H,MA,4,0,party,D,contested,2,0,2,0,1,M,Jake Auchincloss,M,73.1,0.0,,73.1,0,Wikipedia
