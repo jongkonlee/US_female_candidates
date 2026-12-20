@@ -16907,7 +16907,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2026-S-FL-00-sp,2026,S,FL,0,1,party,D,contested,2,1,1,0,0,,Angie Nixon,F,56.1,1.0,56.1,43.9,1,Wikipedia
 2026-S-FL-00-sp,2026,S,FL,0,1,party,R,contested,4,2,2,0,1,F,Ashley Moody,F,79.6,1.0,79.6,13.7,1,Wikipedia
 2026-S-GA-00,2026,S,GA,0,0,party,D,uncontested,1,0,1,0,1,M,Jon Ossoff,M,100.0,0.0,,100.0,0,Wikipedia
-2026-S-GA-00,2026,S,GA,0,0,party,R,runoff,5,0,5,0,0,,Mike Collins,M,55.5,0.0,,40.5,0,Wikipedia
+2026-S-GA-00,2026,S,GA,0,0,party,R,runoff,5,0,5,0,0,,Mike Collins,M,55.54,0.0,,40.5,0,Wikipedia
 2026-S-IA-00,2026,S,IA,0,0,party,D,contested,2,0,2,0,0,,Josh Turek,M,62.6,0.0,,62.6,0,Wikipedia
 2026-S-IA-00,2026,S,IA,0,0,party,R,contested,2,1,1,0,0,,Ashley Hinson,F,74.02,1.0,74.02,25.72,1,Wikipedia
 2026-S-ID-00,2026,S,ID,0,0,party,D,contested,3,0,3,0,0,,David Roth,M,61.9,0.0,,61.9,0,Wikipedia
