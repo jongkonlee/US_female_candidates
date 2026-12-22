@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T01:37:21Z",
+ "generated": "2026-12-22T03:33:55Z",
  "years": [
   1990,
   1992,
@@ -286,7 +286,7 @@
    "year": 2026,
    "chamber": "S",
    "source": "Wikipedia",
-   "rows": 347,
+   "rows": 349,
    "races": 36
   }
  ],
@@ -1750,7 +1750,7 @@
     "mixed": 20,
     "mixed_woman_won": 10,
     "women_candidates": 33,
-    "candidates": 128,
+    "candidates": 129,
     "nominees": 32,
     "women_nominees": 10,
     "seats": 22,
@@ -1766,7 +1766,7 @@
     "mixed": 18,
     "mixed_woman_won": 7,
     "women_candidates": 35,
-    "candidates": 156,
+    "candidates": 157,
     "nominees": 35,
     "women_nominees": 9,
     "seats": 13,
@@ -1775,7 +1775,7 @@
   }
  ],
  "counts": {
-  "candidates": 43664,
+  "candidates": 43666,
   "primaries": 16965,
   "races": 8928
  },
