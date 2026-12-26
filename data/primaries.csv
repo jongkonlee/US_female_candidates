@@ -16934,8 +16934,8 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2026-S-MT-00,2026,S,MT,0,0,party,R,contested,3,0,3,0,0,,Kurt Alme,M,76.14,0.0,,76.14,0,Wikipedia
 2026-S-NC-00,2026,S,NC,0,0,party,D,contested,6,0,6,0,0,,Roy Cooper,M,91.98,0.0,,91.98,0,Wikipedia
 2026-S-NC-00,2026,S,NC,0,0,party,R,contested,7,3,4,0,0,,Michael Whatley,M,64.57,0.0,5.59,64.57,1,Wikipedia
-2026-S-NE-00,2026,S,NE,0,0,party,D,contested,2,1,1,0,0,,Cindy Burbank,F,89.5,1.0,89.5,10.5,1,Wikipedia
-2026-S-NE-00,2026,S,NE,0,0,party,R,contested,5,1,4,0,1,M,Pete Ricketts,M,81.5,0.0,6.0,81.5,1,Wikipedia
+2026-S-NE-00,2026,S,NE,0,0,party,D,contested,2,1,1,0,0,,Cindy Burbank,F,89.55,1.0,89.55,10.45,1,Wikipedia
+2026-S-NE-00,2026,S,NE,0,0,party,R,contested,5,1,4,0,1,M,Pete Ricketts,M,81.47,0.0,5.95,81.47,1,Wikipedia
 2026-S-NH-00,2026,S,NH,0,0,party,D,contested,5,1,4,0,0,,Chris Pappas,M,65.0,0.0,32.7,65.0,1,Wikipedia
 2026-S-NH-00,2026,S,NH,0,0,party,R,contested,8,2,5,1,0,,John E. Sununu,M,68.4,0.0,0.9,68.4,1,Wikipedia
 2026-S-NJ-00,2026,S,NJ,0,0,party,D,convention,3,1,2,0,1,M,Cory Booker,M,100.0,0.0,,100.0,1,Wikipedia
