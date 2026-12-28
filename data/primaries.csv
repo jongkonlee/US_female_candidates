@@ -16936,16 +16936,16 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2026-S-NC-00,2026,S,NC,0,0,party,R,contested,7,3,4,0,0,,Michael Whatley,M,64.57,0.0,5.59,64.57,1,Wikipedia
 2026-S-NE-00,2026,S,NE,0,0,party,D,contested,2,1,1,0,0,,Cindy Burbank,F,89.55,1.0,89.55,10.45,1,Wikipedia
 2026-S-NE-00,2026,S,NE,0,0,party,R,contested,5,1,4,0,1,M,Pete Ricketts,M,81.47,0.0,5.95,81.47,1,Wikipedia
-2026-S-NH-00,2026,S,NH,0,0,party,D,contested,5,1,4,0,0,,Chris Pappas,M,65.0,0.0,32.7,65.0,1,Wikipedia
-2026-S-NH-00,2026,S,NH,0,0,party,R,contested,8,2,5,1,0,,John E. Sununu,M,68.4,0.0,0.9,68.4,1,Wikipedia
+2026-S-NH-00,2026,S,NH,0,0,party,D,contested,5,1,4,0,0,,Chris Pappas,M,65.05,0.0,32.7,65.05,1,Wikipedia
+2026-S-NH-00,2026,S,NH,0,0,party,R,contested,8,2,5,1,0,,John E. Sununu,M,68.37,0.0,0.86,68.37,1,Wikipedia
 2026-S-NJ-00,2026,S,NJ,0,0,party,D,convention,3,1,2,0,1,M,Cory Booker,M,100.0,0.0,,100.0,1,Wikipedia
 2026-S-NJ-00,2026,S,NJ,0,0,party,R,contested,5,1,4,0,0,,Justin Murphy,M,33.36,0.0,,33.36,1,Wikipedia
 2026-S-NM-00,2026,S,NM,0,0,party,D,contested,2,0,2,0,1,M,Ben Ray Luján,M,84.17,0.0,,84.17,0,Wikipedia
 2026-S-NM-00,2026,S,NM,0,0,party,R,uncontested,1,0,1,0,0,,Larry Marker,M,100.0,0.0,,100.0,0,Wikipedia
 2026-S-OH-00-sp,2026,S,OH,0,1,party,D,contested,2,0,2,0,0,,Sherrod Brown,M,89.4,0.0,,89.4,0,Wikipedia
 2026-S-OH-00-sp,2026,S,OH,0,1,party,R,uncontested,1,0,1,0,1,M,Jon Husted,M,100.0,0.0,,100.0,0,Wikipedia
-2026-S-OK-00,2026,S,OK,0,0,party,D,runoff,5,1,4,0,0,,N'Kiyla Jasmine Thomas,F,61.2,1.0,45.2,23.9,1,Wikipedia
-2026-S-OK-00,2026,S,OK,0,0,party,R,contested,5,0,5,0,0,,Kevin Hern,M,69.8,0.0,,69.8,0,Wikipedia
+2026-S-OK-00,2026,S,OK,0,0,party,D,runoff,5,1,4,0,0,,N'Kiyla Jasmine Thomas,F,61.19,1.0,45.19,23.85,1,Wikipedia
+2026-S-OK-00,2026,S,OK,0,0,party,R,contested,5,0,5,0,0,,Kevin Hern,M,69.76,0.0,,69.76,0,Wikipedia
 2026-S-OR-00,2026,S,OR,0,0,party,D,contested,2,0,2,0,1,M,Jeff Merkley,M,93.18,0.0,,93.18,0,Wikipedia
 2026-S-OR-00,2026,S,OR,0,0,party,R,contested,7,2,5,0,0,,David Brock Smith,M,29.48,0.0,27.11,29.48,1,Wikipedia
 2026-S-RI-00,2026,S,RI,0,0,party,D,contested,3,0,3,0,1,M,Jack Reed,M,76.82,0.0,,76.82,0,Wikipedia
@@ -16960,7 +16960,7 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2026-S-TX-00,2026,S,TX,0,0,party,R,runoff,8,2,6,0,1,M,Ken Paxton,M,63.82,0.0,1.22,42.01,1,Wikipedia
 2026-S-VA-00,2026,S,VA,0,0,party,D,uncontested,1,0,1,0,1,M,Mark Warner,M,,0.0,,,0,
 2026-S-VA-00,2026,S,VA,0,0,party,R,contested,3,1,2,0,0,,Bert Mizusawa,M,51.49,0.0,19.62,51.49,1,Wikipedia
-2026-S-WV-00,2026,S,WV,0,0,party,D,contested,5,1,4,0,0,,Rachel Fetty Anderson,F,33.2,1.0,33.2,27.0,1,Wikipedia
-2026-S-WV-00,2026,S,WV,0,0,party,R,contested,6,2,4,0,1,F,Shelley Moore Capito,F,66.5,1.0,66.5,18.9,1,Wikipedia
+2026-S-WV-00,2026,S,WV,0,0,party,D,contested,5,1,4,0,0,,Rachel Fetty Anderson,F,33.15,1.0,33.15,27.04,1,Wikipedia
+2026-S-WV-00,2026,S,WV,0,0,party,R,contested,6,2,4,0,1,F,Shelley Moore Capito,F,66.49,1.0,66.49,18.88,1,Wikipedia
 2026-S-WY-00,2026,S,WY,0,0,party,D,contested,2,0,2,0,0,,James Byrd,M,79.3,0.0,,79.3,0,Wikipedia
 2026-S-WY-00,2026,S,WY,0,0,party,R,contested,5,2,3,0,0,,Harriet Hageman,F,64.9,1.0,64.9,27.8,1,Wikipedia
