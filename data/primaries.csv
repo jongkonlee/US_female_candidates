@@ -16910,8 +16910,8 @@ race_id,year,chamber,state,district,special,system,party,contest,n_cand,n_women,
 2026-S-GA-00,2026,S,GA,0,0,party,R,runoff,5,0,5,0,0,,Mike Collins,M,55.54,0.0,,40.5,0,Wikipedia
 2026-S-IA-00,2026,S,IA,0,0,party,D,contested,2,0,2,0,0,,Josh Turek,M,62.6,0.0,,62.6,0,Wikipedia
 2026-S-IA-00,2026,S,IA,0,0,party,R,contested,2,1,1,0,0,,Ashley Hinson,F,74.02,1.0,74.02,25.72,1,Wikipedia
-2026-S-ID-00,2026,S,ID,0,0,party,D,contested,3,0,3,0,0,,David Roth,M,61.9,0.0,,61.9,0,Wikipedia
-2026-S-ID-00,2026,S,ID,0,0,party,R,contested,4,0,4,0,1,M,Jim Risch,M,67.3,0.0,,67.3,0,Wikipedia
+2026-S-ID-00,2026,S,ID,0,0,party,D,contested,3,0,3,0,0,,David Roth,M,61.86,0.0,,61.86,0,Wikipedia
+2026-S-ID-00,2026,S,ID,0,0,party,R,contested,4,0,4,0,1,M,Jim Risch,M,67.26,0.0,,67.26,0,Wikipedia
 2026-S-IL-00,2026,S,IL,0,0,party,D,contested,11,3,8,0,0,,Juliana Stratton,F,40.39,1.0,40.39,32.71,1,Wikipedia
 2026-S-IL-00,2026,S,IL,0,0,party,R,contested,7,2,5,0,0,,Don Tracy,M,39.96,0.0,22.78,39.96,1,Wikipedia
 2026-S-KS-00,2026,S,KS,0,0,party,D,contested,11,3,8,0,0,,Adam Hamilton,M,34.6,0.0,14.2,34.6,1,Wikipedia
