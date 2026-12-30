@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T04:27:32Z",
+ "generated": "2026-12-30T03:02:08Z",
  "years": [
   1990,
   1992,
@@ -279,7 +279,7 @@
    "year": 2026,
    "chamber": "H",
    "source": "Wikipedia",
-   "rows": 2536,
+   "rows": 2537,
    "races": 435
   },
   {
@@ -1775,7 +1775,7 @@
   }
  ],
  "counts": {
-  "candidates": 43666,
+  "candidates": 43667,
   "primaries": 16965,
   "races": 8928
  },
